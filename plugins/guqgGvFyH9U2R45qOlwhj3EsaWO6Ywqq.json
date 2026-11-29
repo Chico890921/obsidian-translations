@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "codeblock-customizer",
-        "version": "1.4.7",
+        "version": "1.5.0",
         "title": "[zh-tw] Codeblock Customizer",
         "description": "Codeblock Customizer 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "1.4.7",
+        "supportedVersions": "1.5.0",
         "author": "Chico",
-        "updatedAt": 1784810499672
+        "updatedAt": 1795913060274
     },
     "dict": {
         "main.js": {
@@ -226,8 +226,8 @@
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
-                    "source": "If enabled, the code will be unwrapped in reading view.",
-                    "target": "啟用後，閱讀檢視中的程式碼不會自動換行。"
+                    "source": "If enabled, the code will be unwrapped in reading view and editing view.",
+                    "target": "啟用後，閱讀與編輯檢視中的程式碼都不會自動換行。"
                 },
                 {
                     "type": "CallExpression",
@@ -376,8 +376,8 @@
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
-                    "source": "If enabled, the background color, and the text color of inline code can be styled.",
-                    "target": "啟用後，可以設定行內程式碼的背景色與文字色樣式。"
+                    "source": "If enabled, the background color, text color, and text styles of inline code can be customized.",
+                    "target": "啟用後，可以自訂行內程式碼的背景顏色、文字顏色與文字樣式。"
                 },
                 {
                     "type": "CallExpression",
@@ -2268,28 +2268,178 @@
                     "name": "prompt-percent",
                     "source": "Percentage (%)",
                     "target": "百分比 (%)"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Error updating code block links:",
+                    "target": "更新程式碼區塊連結時發生錯誤："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Leave blank to inherit.",
+                    "target": "留空以沿用原有字型。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Smaller text, slightly below the baseline. Only applies to highlighted text (e.g. hlt:word).",
+                    "target": "縮小文字並略微下移。只適用於高亮文字（例如 hlt:word）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "When enabled, no syntax highlighting is applied to code blocks or inline code in editing mode. Reading mode is unaffected.",
+                    "target": "啟用後，編輯模式下的程式碼區塊與行內程式碼不會套用語法高亮。閱讀模式不受影響。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Comma-separated list of languages to support in addition to the built-in Execute Code languages (e.g. languages added by a fork of Execute Code). If the run button disappears for a language, add it here.",
+                    "target": "用逗號分隔 Execute Code 內建清單以外的語言，例如分支版本新增的語言。若某個語言未顯示執行按鈕，可在此加入。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Use background color",
+                    "target": "使用背景顏色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Background color",
+                    "target": "背景顏色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Use text color",
+                    "target": "使用文字顏色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Text color",
+                    "target": "文字顏色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Font family",
+                    "target": "字型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Bold",
+                    "target": "粗體"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Italic",
+                    "target": "斜體"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Underline",
+                    "target": "底線"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Strikethrough",
+                    "target": "刪除線"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Subscript",
+                    "target": "下標"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Enable HTML code blocks",
+                    "target": "啟用 HTML 程式碼區塊"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable syntax highlighting in editor",
+                    "target": "停用編輯器中的語法高亮"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Additional Execute Code languages",
+                    "target": "Execute Code 額外支援的語言"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "e.g. monospace",
+                    "target": "例如 monospace"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "e.g. tcl, perl",
+                    "target": "例如 tcl, perl"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "Reload the plugin after changing this option.",
+                    "target": "變更此選項後，請重新載入插件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Default highlight style (hl / hlt)",
+                    "target": "預設高亮樣式（hl / hlt）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If enabled, code blocks (<pre><code class=\"language-xxx\">...</code></pre>) and inline code (<code>...</code>) written as HTML are styled as well. Parameters can be specified in the data-cbc attribute of the code element e.g.: <code class=\"language-python\" data-cbc=\"title:example.py hl:2\">. For inline code the {language parameters} prefix can be used as well.",
+                    "target": "啟用後，也會為以 HTML 撰寫的程式碼區塊（<pre><code class=\"language-xxx\">...</code></pre>）與行內程式碼（<code>...</code>）套用樣式。參數可寫在 code 元素的 data-cbc 屬性中，例如 <code class=\"language-python\" data-cbc=\"title:example.py hl:2\">。行內程式碼也可使用 {language parameters} 前綴。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "btn:toggle",
+                    "source": "select background color",
+                    "target": "選擇背景顏色"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "btn:toggle",
+                    "source": "select text color",
+                    "target": "選擇文字顏色"
                 }
             ],
             "regex": [
                 {
-                    "source": "Notice(`Invalid regex \"${t}\" in ${D1}: ${e}`)",
-                    "target": "Notice(`regex 無效 \"${t}\" in ${D1}: ${e}`)"
+                    "source": "Notice(`Invalid regex \"${n}\" in ${_1}: ${String(e)}`)",
+                    "target": "Notice(`regex 無效 \"${n}\" in ${_1}: ${String(e)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to read ${D1}: ${l}`)",
-                    "target": "Notice(`讀取失敗 ${D1}: ${l}`)"
+                    "source": "Notice(`Failed to read ${_1}: ${String(r)}`)",
+                    "target": "Notice(`讀取失敗 ${_1}: ${String(r)}`)"
                 },
                 {
-                    "source": "Notice(`Invalid JSON in ${D1}: ${l}`)",
-                    "target": "Notice(`JSON 無效： ${D1}: ${l}`)"
+                    "source": "Notice(`Invalid JSON in ${_1}: ${String(r)}`)",
+                    "target": "Notice(`JSON 無效： ${_1}: ${String(r)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to parse language \"${l}\": ${a}`)",
-                    "target": "Notice(`語言解析失敗 \"${l}\": ${a}`)"
+                    "source": "Notice(`Failed to parse language \"${r}\": ${String(a)}`)",
+                    "target": "Notice(`語言解析失敗 \"${r}\": ${String(a)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to register language \"${o}\": ${i}`)",
-                    "target": "Notice(`語言註冊失敗 \"${o}\": ${i}`)"
+                    "source": "Notice(`Failed to register language \"${o}\": ${String(t)}`)",
+                    "target": "Notice(`語言註冊失敗 \"${o}\": ${String(t)}`)"
                 },
                 {
                     "source": "Notice(\"Copied to your clipboard\")",
@@ -2304,8 +2454,8 @@
                     "target": "error(`找不到檔案： ${o}`)"
                 },
                 {
-                    "source": "error(`Error reading file: ${l.message}`)",
-                    "target": "error(`讀取檔案時發生錯誤： ${l.message}`)"
+                    "source": "error(`Error reading file: ${r instanceof Error?r.message:String(r)}`)",
+                    "target": "error(`讀取檔案時發生錯誤： ${r instanceof Error?r.message:String(r)}`)"
                 },
                 {
                     "source": "Notice(\"Snapshot copied to clipboard!\")",
@@ -2324,16 +2474,16 @@
                     "target": "setName(\"選擇要設定的顏色\")"
                 },
                 {
-                    "source": "setDesc(`Select which color you would like to set for ${i.settings.languageSpecificLanguageName} specifically.`)",
-                    "target": "setDesc(`選擇要為 ${i.settings.languageSpecificLanguageName} 特別設定哪個顏色。`)"
+                    "source": "setDesc(`Select which color you would like to set for ${t.settings.languageSpecificLanguageName} specifically.`)",
+                    "target": "setDesc(`選擇要為 ${t.settings.languageSpecificLanguageName} 特別設定哪個顏色。`)"
                 },
                 {
                     "source": "setTooltip(`Add the selected property to customize it for code block language ${o} specifically`)",
                     "target": "setTooltip(`新增選取的屬性，以便針對程式碼區塊語言 ${o} specifically`)"
                 },
                 {
-                    "source": "Notice(`${r} is already defined for code block language \"${o}\"`)",
-                    "target": "Notice(`${r} 已為程式碼區塊語言定義 \"${o}\"`)"
+                    "source": "Notice(`${l} is already defined for code block language \"${o}\"`)",
+                    "target": "Notice(`${l} 已為程式碼區塊語言定義 \"${o}\"`)"
                 },
                 {
                     "source": "error(\"Selected color not found.\")",
@@ -2416,8 +2566,8 @@
                     "target": "setText(`正在編輯： ${e}`)"
                 },
                 {
-                    "source": "setTooltip(`Add color for ${f}`)",
-                    "target": "setTooltip(`新增 color for ${f}`)"
+                    "source": "setTooltip(`Add color for ${g}`)",
+                    "target": "setTooltip(`新增 color for ${g}`)"
                 },
                 {
                     "source": "setName(\"Enable editor active line highlight\")",
@@ -2456,8 +2606,8 @@
                     "target": "setName(\"取消程式碼換行\")"
                 },
                 {
-                    "source": "setDesc(\"If enabled, the code will be unwrapped in reading view.\")",
-                    "target": "setDesc(\"啟用後，閱讀檢視中的程式碼不會自動換行。\")"
+                    "source": "setDesc(\"If enabled, the code will be unwrapped in reading view and editing view.\")",
+                    "target": "setDesc(\"啟用後，閱讀與編輯檢視中的程式碼都不會自動換行。\")"
                 },
                 {
                     "source": "setName(\"Line number jump separator style\")",
@@ -2676,8 +2826,8 @@
                     "target": "setName(\"啟用行內程式碼樣式\")"
                 },
                 {
-                    "source": "setDesc(\"If enabled, the background color, and the text color of inline code can be styled.\")",
-                    "target": "setDesc(\"啟用後，可以設定行內程式碼的背景色與文字色樣式。\")"
+                    "source": "setDesc(\"If enabled, the background color, text color, and text styles of inline code can be customized.\")",
+                    "target": "setDesc(\"啟用後，可以自訂行內程式碼的背景顏色、文字顏色與文字樣式。\")"
                 },
                 {
                     "source": "setName(\"Enable codeblock active line highlight\")",
@@ -2936,8 +3086,8 @@
                     "target": "setTooltip(\"將預設提示字元還原為原始狀態\")"
                 },
                 {
-                    "source": "Notice(`All settings and colors of prompt \"${i}\" restored to its original state!`)",
-                    "target": "Notice(`提示字元 \"${i}\" 的所有設定與顏色已還原為原始狀態！`)"
+                    "source": "Notice(`All settings and colors of prompt \"${t}\" restored to its original state!`)",
+                    "target": "Notice(`提示字元 \"${t}\" 的所有設定與顏色已還原為原始狀態！`)"
                 },
                 {
                     "source": "setTooltip(\"Delete prompt\")",
@@ -2956,8 +3106,8 @@
                     "target": "Notice(\"找不到提示字元。\")"
                 },
                 {
-                    "source": "Notice(`Prompt \"${i}\" deleted successfully!`)",
-                    "target": "Notice(`Prompt \"${i}\" 已成功刪除！`)"
+                    "source": "Notice(`Prompt \"${t}\" deleted successfully!`)",
+                    "target": "Notice(`Prompt \"${t}\" 已成功刪除！`)"
                 },
                 {
                     "source": "setName(\"Create your custom prompt\")",
@@ -3112,8 +3262,8 @@
                     "target": "Notice(\"\\u26A0\\uFE0F 已啟用自動使用，但未指定語言。正在停用功能。\")"
                 },
                 {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${b}' is already set for auto-use by prompt '${P.name}'.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${b}' 已由提示字元設為自動使用 '${P.name}'.`)"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${m}' is already set for auto-use by prompt '${A.name}'.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${m}' 已由提示字元設為自動使用 '${A.name}'.`)"
                 },
                 {
                     "source": "Notice(\"Auto-use settings saved.\")",
@@ -3140,12 +3290,12 @@
                     "target": "Notice(\"\\u26A0\\uFE0F 已啟用自動解析，但未指定語言。正在停用功能。\")"
                 },
                 {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${P}' is already set for 'Auto-use' by this same prompt.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${P}' 已由同一提示字元設為「自動使用」。`)"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${v}' is already set for 'Auto-use' by this same prompt.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${v}' 已由同一提示字元設為「自動使用」。`)"
                 },
                 {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${P}' is already in use by prompt '${A.name}'.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${P}' 已被提示字元使用 '${A.name}'.`)"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${v}' is already in use by prompt '${b.name}'.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${v}' 已被提示字元使用 '${b.name}'.`)"
                 },
                 {
                     "source": "Notice(\"Auto-parse settings saved.\")",
@@ -3248,8 +3398,8 @@
                     "target": "Notice(\"已清除儲存的分頁位置！\")"
                 },
                 {
-                    "source": "Notice(`Updated ${n} code block links in ${l} files.`)",
-                    "target": "Notice(`已更新 ${n} 個程式碼區塊連結，位於 ${l} 個檔案。`)"
+                    "source": "Notice(`Updated ${s} code block links in ${r} files.`)",
+                    "target": "Notice(`已更新 ${s} 個程式碼區塊連結，位於 ${r} 個檔案。`)"
                 },
                 {
                     "source": "error(\"Error modifying file:\",r),r}}getDisplayNameAndReference(e){let n=e.lastIndexOf(\"|\")",
@@ -3268,8 +3418,8 @@
                     "target": "text:\"純文字\""
                 },
                 {
-                    "source": "text:`${l} specific color settings`",
-                    "target": "text:`${l} 專用顏色設定`"
+                    "source": "text:`${r} specific color settings`",
+                    "target": "text:`${r} 專用顏色設定`"
                 },
                 {
                     "source": "text:\"Gutter Settings\"",
@@ -3332,8 +3482,8 @@
                     "target": "text:\"腳本已執行，沒有輸出。\""
                 },
                 {
-                    "source": "text:`${t} ${t===1?\"line\":\"lines\"} hidden - Click to reveal`",
-                    "target": "text:`${t} ${t===1?\"行\":\"行\"} 已隱藏 - 點擊以顯示`"
+                    "source": "text:`${n} ${n===1?\"line\":\"lines\"} hidden - Click to reveal`",
+                    "target": "text:`已隱藏 ${n} ${n===1?\"行\":\"行\"}，點擊以顯示`"
                 },
                 {
                     "source": "name:\"Fold all code blocks\"",
@@ -3508,8 +3658,8 @@
                     "target": "setDesc(\"僅在 Windows 提示字元啟用，其他情況應保持關閉。\")"
                 },
                 {
-                    "source": "Notice(`Error: Could not create snapshot. ${c.message||c}`)",
-                    "target": "Notice(`錯誤：無法建立快照。${c.message||c}`)"
+                    "source": "Notice(`Error: Could not create snapshot. ${c.message||String(c)}`)",
+                    "target": "Notice(`錯誤：無法建立快照。${c.message||String(c)}`)"
                 },
                 {
                     "source": "Notice(\"Error: Could not create snapshot. ${c.message||c}\")",
@@ -3556,8 +3706,8 @@
                     "target": "Notice(\"語法主題「${i}」已更新。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${i}\" restored to defaults.`)",
-                    "target": "Notice(`語法主題「${i}」已還原為預設值。`)"
+                    "source": "Notice(`Syntax theme \"${t}\" restored to defaults.`)",
+                    "target": "Notice(`語法主題「${t}」已還原為預設值。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${i}\\\" restored to defaults.\")",
@@ -3572,8 +3722,8 @@
                     "target": "Notice(\"無法刪除內建語法主題。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${i}\" deleted.`)",
-                    "target": "Notice(`語法主題「${i}」已刪除。`)"
+                    "source": "Notice(`Syntax theme \"${t}\" deleted.`)",
+                    "target": "Notice(`語法主題「${t}」已刪除。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${i}\\\" deleted.\")",
@@ -3596,24 +3746,24 @@
                     "target": "Notice(\"不能覆寫內建語法主題。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${s}\" updated.`)",
-                    "target": "Notice(`語法主題「${s}」已更新。`)"
+                    "source": "Notice(`Syntax theme \"${t}\" updated.`)",
+                    "target": "Notice(`語法主題「${t}」已更新。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${s}\\\" updated.\")",
                     "target": "Notice(\"語法主題「${s}」已更新。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${s}\" saved.`)",
-                    "target": "Notice(`語法主題「${s}」已儲存。`)"
+                    "source": "Notice(`Syntax theme \"${i}\" saved.`)",
+                    "target": "Notice(`語法主題「${i}」已儲存。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${s}\\\" saved.\")",
                     "target": "Notice(\"語法主題「${s}」已儲存。\")"
                 },
                 {
-                    "source": "Notice(`Language \"${r}\" already has a syntax theme assigned. Remove it first to change.`)",
-                    "target": "Notice(`語言「${r}」已指定語法主題。請先移除後再變更。`)"
+                    "source": "Notice(`Language \"${l}\" already has a syntax theme assigned. Remove it first to change.`)",
+                    "target": "Notice(`語言「${l}」已指定語法主題。請先移除後再變更。`)"
                 },
                 {
                     "source": "Notice(\"Language \\\"${r}\\\" already has a syntax theme assigned. Remove it first to change.\")",
@@ -3908,24 +4058,24 @@
                     "target": "\"語法主題\""
                 },
                 {
-                    "source": "i.setText('Note: Syntax themes apply to reading mode only. To also apply it for editor mode, enable the \"Use PrismJS syntax highlighting in editor mode\" setting above.')",
-                    "target": "i.setText('注意：語法主題只會套用到閱讀模式。若也要套用到編輯器模式，請啟用上方「在編輯器模式使用 PrismJS 語法醒目提示」設定。')"
+                    "source": "setText(\"Note: Syntax themes apply to reading mode only. To also apply it for editor mode, enable the \\\"Use PrismJS syntax highlighting in editor mode\\\" setting above.\")",
+                    "target": "setText(\"注意：語法主題只會套用到閱讀模式。若也要套用到編輯器模式，請啟用上方「在編輯器模式使用 PrismJS 語法醒目提示」設定。\")"
                 },
                 {
                     "source": "\"Per-Language Overrides\"",
                     "target": "\"個別語言覆寫\""
                 },
                 {
-                    "source": "i.setText(\"Assign a different syntax theme for specific languages. These override the global syntax theme.\")",
-                    "target": "i.setText(\"為特定語言指定不同的語法主題，這些設定會覆寫全域語法主題。\")"
+                    "source": "setText(\"Assign a different syntax theme for specific languages. These override the global syntax theme.\")",
+                    "target": "setText(\"為特定語言指定不同的語法主題，這些設定會覆寫全域語法主題。\")"
                 },
                 {
-                    "source": "setTooltip(`Remove override for ${i}`)",
-                    "target": "setTooltip(`移除 ${i} 的覆寫設定`)"
+                    "source": "setTooltip(`Remove override for ${t}`)",
+                    "target": "setTooltip(`移除 ${t} 的覆寫設定`)"
                 },
                 {
-                    "source": "setTooltip(`新增 color for ${f}`)",
-                    "target": "setTooltip(`新增 ${f} 的顏色`)"
+                    "source": "setTooltip(`新增 color for ${g}`)",
+                    "target": "setTooltip(`新增 ${g} 的顏色`)"
                 },
                 {
                     "source": "`新增選取的屬性，以便針對程式碼區塊語言 ${o} specifically`",
@@ -3992,24 +4142,24 @@
                     "target": "addOptions({hide:\"隱藏\",middle:\"中間\",right:\"右側\"})"
                 },
                 {
-                    "source": "[Te.Chevrons]:\"Chevrons\"",
-                    "target": "[Te.Chevrons]:\"雙箭頭\""
+                    "source": "[De.Chevrons]:\"Chevrons\"",
+                    "target": "[De.Chevrons]:\"雙箭頭\""
                 },
                 {
-                    "source": "[Te.Arrows]:\"Arrows\"",
-                    "target": "[Te.Arrows]:\"箭頭\""
+                    "source": "[De.Arrows]:\"Arrows\"",
+                    "target": "[De.Arrows]:\"箭頭\""
                 },
                 {
-                    "source": "[Te.PlusMinus]:\"Plus/Minus\"",
-                    "target": "[Te.PlusMinus]:\"加號/減號\""
+                    "source": "[De.PlusMinus]:\"Plus/Minus\"",
+                    "target": "[De.PlusMinus]:\"加號/減號\""
                 },
                 {
-                    "source": "[Te.CirclePlusMinus]:\"Circle (+/-)\"",
-                    "target": "[Te.CirclePlusMinus]:\"圓形 (+/-)\""
+                    "source": "[De.CirclePlusMinus]:\"Circle (+/-)\"",
+                    "target": "[De.CirclePlusMinus]:\"圓形 (+/-)\""
                 },
                 {
-                    "source": "[Te.SquarePlusMinus]:\"Square (+/-)\"",
-                    "target": "[Te.SquarePlusMinus]:\"方形 (+/-)\""
+                    "source": "[De.SquarePlusMinus]:\"Square (+/-)\"",
+                    "target": "[De.SquarePlusMinus]:\"方形 (+/-)\""
                 },
                 {
                     "source": "\"Codeblock language text color\"",
@@ -4024,8 +4174,8 @@
                     "target": "\"註記設定\""
                 },
                 {
-                    "source": "`'${y}' icon color`",
-                    "target": "`「${y}」圖示顏色`"
+                    "source": "`'${m}' icon color`",
+                    "target": "`「${m}」圖示顏色`"
                 },
                 {
                     "source": "\"Language Specific Color Overrides\"",
@@ -4320,8 +4470,8 @@
                     "target": ".addOption(ut.DoubleLine,\"雙線\")"
                 },
                 {
-                    "source": "`regex 無效 \"${t}\" in ${D1}: ${e}`",
-                    "target": "`regex 無效「${t}」，位於 ${D1}: ${e}`"
+                    "source": "`regex 無效 \"${n}\" in ${_1}: ${String(e)}`",
+                    "target": "`regex 無效「${n}」，位於 ${_1}: ${String(e)}`"
                 },
                 {
                     "source": "\"Gutter 設定\"",
@@ -4352,8 +4502,8 @@
                     "target": "setName(\"Fence 行動作的輔助鍵\")"
                 },
                 {
-                    "source": "`Prompt \"${i}\" 已成功刪除！`",
-                    "target": "`提示字元「${i}」已成功刪除！`"
+                    "source": "`Prompt \"${t}\" 已成功刪除！`",
+                    "target": "`提示字元「${t}」已成功刪除！`"
                 },
                 {
                     "source": "`Prompt \"${this.plugin.settings.newPromptName}\" 已成功更新！`",
@@ -4370,6 +4520,14 @@
                 {
                     "source": "setDesc(\"啟用以編輯此提示字元的 root 專用顏色。\")",
                     "target": "setDesc(\"啟用後可編輯此提示字元的 root 專用顏色。\")"
+                },
+                {
+                    "source": "Notice(`Code block links in \"${t.path}\" were not updated, because the file changed in the meantime.`)",
+                    "target": "Notice(`「${t.path}」已變更，未更新其中的程式碼區塊連結。`)"
+                },
+                {
+                    "source": "a(\"aria:opacity\",\"opacity selection slider\")",
+                    "target": "a(\"aria:opacity\",\"不透明度滑桿\")"
                 }
             ]
         },
@@ -4378,14 +4536,14 @@
                 {
                     "type": "ObjectProperty",
                     "name": "description",
-                    "source": "This Obsidian plugin lets you customize your codeblocks in editing, and reading mode as well.",
-                    "target": "這款 Obsidian 插件可讓你在編輯模式與閱讀模式中自訂程式碼區塊。"
+                    "source": "Customize your code blocks and inline code in both editing and reading modes.",
+                    "target": "在編輯和閱讀模式中自訂程式碼區塊與行內程式碼。"
                 }
             ],
             "regex": [
                 {
-                    "source": "\"description\": \"This Obsidian plugin lets you customize your codeblocks in editing, and reading mode as well.\"",
-                    "target": "\"description\": \"這款 Obsidian 插件可讓你在編輯模式與閱讀模式中自訂程式碼區塊。\""
+                    "source": "\"description\": \"Customize your code blocks and inline code in both editing and reading modes.\"",
+                    "target": "\"description\": \"在編輯和閱讀模式中自訂程式碼區塊與行內程式碼。\""
                 }
             ]
         }
