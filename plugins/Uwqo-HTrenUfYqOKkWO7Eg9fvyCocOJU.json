@@ -1,0 +1,231 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "sidenotes",
+        "version": "1.0.3",
+        "title": "[zh-tw] Live Sidenotes",
+        "description": "Live Sidenotes 繁體中文翻譯",
+        "language": "zh-tw",
+        "supportedVersions": "1.0.3",
+        "author": "Chico",
+        "updatedAt": 1796229798134
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Live Sidenotes: could not render a note",
+                    "target": "Live Sidenotes：無法算繪旁註。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Characters after [^ or ^[ that mark a footnote as a sidenote. Changing this makes existing sidenotes render as plain footnotes until edited.",
+                    "target": "在 [^ 或 ^[ 後加上這些字元，將註腳標記為旁註。變更標記後，舊旁註會顯示為一般註腳，直到修改其標記。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Which margin holds the notes. Alternate uses both, switching sides in order.",
+                    "target": "選擇旁註要顯示在哪一側邊界。「左右交替」會依序將旁註排在兩側。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Notes that don't fit in the main margin try the opposite margin before collapsing.",
+                    "target": "主要邊界放不下的旁註，會先嘗試移到另一側，再視需要收合。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Width of the sidenote column, in px.",
+                    "target": "旁註欄的寬度，單位為像素。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "In notes with sidenotes, reserve the margin, moving the text as little as possible.",
+                    "target": "在含有旁註的筆記中預留邊界空間，盡量減少本文移動。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Live Preview only. The note nearest the cursor gets layout priority.",
+                    "target": "僅適用於即時預覽。最靠近游標的旁註會優先配置位置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "How far a note may be pushed from its reference before it collapses.",
+                    "target": "旁註可偏離參照位置的最大距離，超過就會收合。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Minimum space between notes, in px.",
+                    "target": "旁註之間的最小間距，單位為像素。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Notes taller than this are cut off and scroll (% of view height).",
+                    "target": "超過此高度的旁註會截短，並可在旁註內捲動（以檢視高度的百分比計）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Sidenote marker",
+                    "target": "旁註標記"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Create definitions automatically",
+                    "target": "自動建立旁註定義"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Margin side",
+                    "target": "旁註顯示位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Overflow to the other side",
+                    "target": "空間不足時移到另一側"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Note width",
+                    "target": "旁註寬度"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Make room for sidenotes",
+                    "target": "為旁註預留空間"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Prioritize note at cursor",
+                    "target": "優先顯示游標附近的旁註"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Max drift (lines)",
+                    "target": "最大偏移（行）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Minimum gap",
+                    "target": "最小間距"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Long-note max height",
+                    "target": "長旁註高度上限"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "After you type a new [^~label] reference and move on, add an empty [^~label]: definition in order among the others. Click the margin note to write it.",
+                    "target": "輸入新的 [^~label] 參照後，會依順序新增空白的 [^~label]: 定義。點擊邊界上的旁註即可填寫內容。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "right",
+                    "source": "Right",
+                    "target": "右側"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "left",
+                    "source": "Left",
+                    "target": "左側"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "alternate",
+                    "source": "Alternate (both sides)",
+                    "target": "左右交替"
+                },
+                {
+                    "type": "VariableDeclarator",
+                    "name": "rt",
+                    "source": "Use 1–8 characters, no spaces or ], not starting with a digit or a markdown symbol.",
+                    "target": "請使用 1 到 8 個字元，不可包含空格或 ]，也不可用數字或 Markdown 符號開頭。"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "name:\"Sidenote marker\"",
+                    "target": "name:\"旁註標記\""
+                },
+                {
+                    "source": "name:\"Create definitions automatically\"",
+                    "target": "name:\"自動建立旁註定義\""
+                },
+                {
+                    "source": "name:\"Margin side\"",
+                    "target": "name:\"旁註顯示位置\""
+                },
+                {
+                    "source": "name:\"Overflow to the other side\"",
+                    "target": "name:\"空間不足時移到另一側\""
+                },
+                {
+                    "source": "name:\"Note width\"",
+                    "target": "name:\"旁註寬度\""
+                },
+                {
+                    "source": "name:\"Make room for sidenotes\"",
+                    "target": "name:\"為旁註預留空間\""
+                },
+                {
+                    "source": "name:\"Prioritize note at cursor\"",
+                    "target": "name:\"優先顯示游標附近的旁註\""
+                },
+                {
+                    "source": "name:\"Max drift (lines)\"",
+                    "target": "name:\"最大偏移（行）\""
+                },
+                {
+                    "source": "name:\"Minimum gap\"",
+                    "target": "name:\"最小間距\""
+                },
+                {
+                    "source": "name:\"Long-note max height\"",
+                    "target": "name:\"長旁註高度上限\""
+                },
+                {
+                    "source": "return`Use a number from ${e} to ${n}.`",
+                    "target": "return`請輸入 ${e} 到 ${n} 之間的數值。`"
+                }
+            ]
+        },
+        "manifest.json": {
+            "ast": [
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Tufte-style sidenotes in the margin, written as footnotes. Edit them live in Live Preview; use the left, right or both margins; notes collapse when crowded and make room as needed. Layout based on sidenotes.js.",
+                    "target": "將註腳顯示為頁邊的 Tufte 風格旁註。可在即時預覽中直接編輯，並選擇左側、右側或兩側；空間不足時會收合旁註，也能視需要預留空間。版面配置以 sidenotes.js 為基礎。"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "\"description\": \"Tufte-style sidenotes in the margin, written as footnotes. Edit them live in Live Preview; use the left, right or both margins; notes collapse when crowded and make room as needed. Layout based on sidenotes.js.\"",
+                    "target": "\"description\": \"將註腳顯示為頁邊的 Tufte 風格旁註。可在即時預覽中直接編輯，並選擇左側、右側或兩側；空間不足時會收合旁註，也能視需要預留空間。版面配置以 sidenotes.js 為基礎。\""
+                }
+            ]
+        }
+    }
+}
