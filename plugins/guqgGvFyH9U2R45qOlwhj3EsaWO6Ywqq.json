@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "codeblock-customizer",
-        "version": "1.5.0",
+        "version": "1.5.1",
         "title": "[zh-tw] Codeblock Customizer",
         "description": "Codeblock Customizer 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "1.5.0",
+        "supportedVersions": "1.5.1",
         "author": "Chico",
-        "updatedAt": 1795913060274
+        "updatedAt": 1796229640337
     },
     "dict": {
         "main.js": {
@@ -2422,16 +2422,16 @@
             ],
             "regex": [
                 {
-                    "source": "Notice(`Invalid regex \"${n}\" in ${_1}: ${String(e)}`)",
-                    "target": "Notice(`regex 無效 \"${n}\" in ${_1}: ${String(e)}`)"
+                    "source": "Notice(`Invalid regex \"${n}\" in ${q1}: ${String(e)}`)",
+                    "target": "Notice(`regex 無效 \"${n}\" in ${q1}: ${String(e)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to read ${_1}: ${String(r)}`)",
-                    "target": "Notice(`讀取失敗 ${_1}: ${String(r)}`)"
+                    "source": "Notice(`Failed to read ${q1}: ${String(r)}`)",
+                    "target": "Notice(`讀取失敗 ${q1}: ${String(r)}`)"
                 },
                 {
-                    "source": "Notice(`Invalid JSON in ${_1}: ${String(r)}`)",
-                    "target": "Notice(`JSON 無效： ${_1}: ${String(r)}`)"
+                    "source": "Notice(`Invalid JSON in ${q1}: ${String(r)}`)",
+                    "target": "Notice(`JSON 無效： ${q1}: ${String(r)}`)"
                 },
                 {
                     "source": "Notice(`Failed to parse language \"${r}\": ${String(a)}`)",
@@ -4470,8 +4470,8 @@
                     "target": ".addOption(ut.DoubleLine,\"雙線\")"
                 },
                 {
-                    "source": "`regex 無效 \"${n}\" in ${_1}: ${String(e)}`",
-                    "target": "`regex 無效「${n}」，位於 ${_1}: ${String(e)}`"
+                    "source": "`regex 無效 \"${n}\" in ${q1}: ${String(e)}`",
+                    "target": "`regex 無效「${n}」，位於 ${q1}: ${String(e)}`"
                 },
                 {
                     "source": "\"Gutter 設定\"",
