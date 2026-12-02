@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-auto-hide",
-        "version": "0.4.9",
+        "version": "0.4.10",
         "title": "[zh-tw] Auto Hide",
         "description": "Auto Hide 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.4.9",
+        "supportedVersions": "0.4.10",
         "author": "Chico",
-        "updatedAt": 1795864659855
+        "updatedAt": 1796229689889
     },
     "dict": {
         "main.js": {
