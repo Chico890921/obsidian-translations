@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "codeblock-customizer",
-        "version": "1.5.1",
+        "version": "1.5.2",
         "title": "[zh-tw] Codeblock Customizer",
         "description": "Codeblock Customizer 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "1.5.1",
+        "supportedVersions": "1.5.2",
         "author": "Chico",
-        "updatedAt": 1796229640337
+        "updatedAt": 1796660586457
     },
     "dict": {
         "main.js": {
@@ -2422,24 +2422,24 @@
             ],
             "regex": [
                 {
-                    "source": "Notice(`Invalid regex \"${n}\" in ${q1}: ${String(e)}`)",
-                    "target": "Notice(`regex 無效 \"${n}\" in ${q1}: ${String(e)}`)"
+                    "source": "Notice(`Invalid regex \"${i}\" in ${Xi}: ${String(e)}`)",
+                    "target": "Notice(`regex 無效 \"${i}\" in ${Xi}: ${String(e)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to read ${q1}: ${String(r)}`)",
-                    "target": "Notice(`讀取失敗 ${q1}: ${String(r)}`)"
+                    "source": "Notice(`Failed to read ${Xi}: ${String(r)}`)",
+                    "target": "Notice(`讀取失敗 ${Xi}: ${String(r)}`)"
                 },
                 {
-                    "source": "Notice(`Invalid JSON in ${q1}: ${String(r)}`)",
-                    "target": "Notice(`JSON 無效： ${q1}: ${String(r)}`)"
+                    "source": "Notice(`Invalid JSON in ${Xi}: ${String(r)}`)",
+                    "target": "Notice(`JSON 無效： ${Xi}: ${String(r)}`)"
                 },
                 {
                     "source": "Notice(`Failed to parse language \"${r}\": ${String(a)}`)",
                     "target": "Notice(`語言解析失敗 \"${r}\": ${String(a)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to register language \"${o}\": ${String(t)}`)",
-                    "target": "Notice(`語言註冊失敗 \"${o}\": ${String(t)}`)"
+                    "source": "Notice(`Failed to register language \"${t}\": ${String(o)}`)",
+                    "target": "Notice(`語言註冊失敗 \"${t}\": ${String(o)}`)"
                 },
                 {
                     "source": "Notice(\"Copied to your clipboard\")",
@@ -2450,8 +2450,8 @@
                     "target": "Notice(\"無法複製到剪貼簿\")"
                 },
                 {
-                    "source": "error(`File not found: ${o}`)",
-                    "target": "error(`找不到檔案： ${o}`)"
+                    "source": "error(`File not found: ${t}`)",
+                    "target": "error(`找不到檔案： ${t}`)"
                 },
                 {
                     "source": "error(`Error reading file: ${r instanceof Error?r.message:String(r)}`)",
@@ -2474,24 +2474,24 @@
                     "target": "setName(\"選擇要設定的顏色\")"
                 },
                 {
-                    "source": "setDesc(`Select which color you would like to set for ${t.settings.languageSpecificLanguageName} specifically.`)",
-                    "target": "setDesc(`選擇要為 ${t.settings.languageSpecificLanguageName} 特別設定哪個顏色。`)"
+                    "source": "setDesc(`Select which color you would like to set for ${o.settings.languageSpecificLanguageName} specifically.`)",
+                    "target": "setDesc(`選擇要為 ${o.settings.languageSpecificLanguageName} 特別設定哪個顏色。`)"
                 },
                 {
-                    "source": "setTooltip(`Add the selected property to customize it for code block language ${o} specifically`)",
-                    "target": "setTooltip(`新增選取的屬性，以便針對程式碼區塊語言 ${o} specifically`)"
+                    "source": "setTooltip(`Add the selected property to customize it for code block language ${t} specifically`)",
+                    "target": "setTooltip(`新增選取的屬性，以便針對程式碼區塊語言 ${t} specifically`)"
                 },
                 {
-                    "source": "Notice(`${l} is already defined for code block language \"${o}\"`)",
-                    "target": "Notice(`${l} 已為程式碼區塊語言定義 \"${o}\"`)"
+                    "source": "Notice(`${l} is already defined for code block language \"${t}\"`)",
+                    "target": "Notice(`${l} 已為程式碼區塊語言定義 \"${t}\"`)"
                 },
                 {
                     "source": "error(\"Selected color not found.\")",
                     "target": "error(\"找不到選取的顏色。\")"
                 },
                 {
-                    "source": "setTooltip(`Delete all language specific colors for code block language ${o}`)",
-                    "target": "setTooltip(`刪除程式碼區塊語言的所有語言專用顏色 ${o}`)"
+                    "source": "setTooltip(`Delete all language specific colors for code block language ${t}`)",
+                    "target": "setTooltip(`刪除程式碼區塊語言的所有語言專用顏色 ${t}`)"
                 },
                 {
                     "source": "setName(\"Enable plugin in source mode\")",
@@ -3086,8 +3086,8 @@
                     "target": "setTooltip(\"將預設提示字元還原為原始狀態\")"
                 },
                 {
-                    "source": "Notice(`All settings and colors of prompt \"${t}\" restored to its original state!`)",
-                    "target": "Notice(`提示字元 \"${t}\" 的所有設定與顏色已還原為原始狀態！`)"
+                    "source": "Notice(`All settings and colors of prompt \"${o}\" restored to its original state!`)",
+                    "target": "Notice(`提示字元 \"${o}\" 的所有設定與顏色已還原為原始狀態！`)"
                 },
                 {
                     "source": "setTooltip(\"Delete prompt\")",
@@ -3106,8 +3106,8 @@
                     "target": "Notice(\"找不到提示字元。\")"
                 },
                 {
-                    "source": "Notice(`Prompt \"${t}\" deleted successfully!`)",
-                    "target": "Notice(`Prompt \"${t}\" 已成功刪除！`)"
+                    "source": "Notice(`Prompt \"${o}\" deleted successfully!`)",
+                    "target": "Notice(`Prompt \"${o}\" 已成功刪除！`)"
                 },
                 {
                     "source": "setName(\"Create your custom prompt\")",
@@ -3262,8 +3262,8 @@
                     "target": "Notice(\"\\u26A0\\uFE0F 已啟用自動使用，但未指定語言。正在停用功能。\")"
                 },
                 {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${m}' is already set for auto-use by prompt '${A.name}'.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${m}' 已由提示字元設為自動使用 '${A.name}'.`)"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${x}' is already set for auto-use by prompt '${E.name}'.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${x}' 已由提示字元設為自動使用 '${E.name}'.`)"
                 },
                 {
                     "source": "Notice(\"Auto-use settings saved.\")",
@@ -3290,12 +3290,12 @@
                     "target": "Notice(\"\\u26A0\\uFE0F 已啟用自動解析，但未指定語言。正在停用功能。\")"
                 },
                 {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${v}' is already set for 'Auto-use' by this same prompt.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${v}' 已由同一提示字元設為「自動使用」。`)"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${w}' is already set for 'Auto-use' by this same prompt.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${w}' 已由同一提示字元設為「自動使用」。`)"
                 },
                 {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${v}' is already in use by prompt '${b.name}'.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${v}' 已被提示字元使用 '${b.name}'.`)"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${w}' is already in use by prompt '${h.name}'.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${w}' 已被提示字元使用 '${h.name}'.`)"
                 },
                 {
                     "source": "Notice(\"Auto-parse settings saved.\")",
@@ -3482,8 +3482,8 @@
                     "target": "text:\"腳本已執行，沒有輸出。\""
                 },
                 {
-                    "source": "text:`${n} ${n===1?\"line\":\"lines\"} hidden - Click to reveal`",
-                    "target": "text:`已隱藏 ${n} ${n===1?\"行\":\"行\"}，點擊以顯示`"
+                    "source": "text:`${i} ${i===1?\"line\":\"lines\"} hidden - Click to reveal`",
+                    "target": "text:`已隱藏 ${i} ${i===1?\"行\":\"行\"}，點擊以顯示`"
                 },
                 {
                     "source": "name:\"Fold all code blocks\"",
@@ -3698,16 +3698,16 @@
                     "target": "Notice(\"找不到語法主題。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${i}\" updated.`)",
-                    "target": "Notice(`語法主題「${i}」已更新。`)"
+                    "source": "Notice(`Syntax theme \"${o}\" updated.`)",
+                    "target": "Notice(`語法主題「${o}」已更新。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${i}\\\" updated.\")",
                     "target": "Notice(\"語法主題「${i}」已更新。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${t}\" restored to defaults.`)",
-                    "target": "Notice(`語法主題「${t}」已還原為預設值。`)"
+                    "source": "Notice(`Syntax theme \"${o}\" restored to defaults.`)",
+                    "target": "Notice(`語法主題「${o}」已還原為預設值。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${i}\\\" restored to defaults.\")",
@@ -3722,8 +3722,8 @@
                     "target": "Notice(\"無法刪除內建語法主題。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${t}\" deleted.`)",
-                    "target": "Notice(`語法主題「${t}」已刪除。`)"
+                    "source": "Notice(`Syntax theme \"${o}\" deleted.`)",
+                    "target": "Notice(`語法主題「${o}」已刪除。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${i}\\\" deleted.\")",
@@ -3746,16 +3746,16 @@
                     "target": "Notice(\"不能覆寫內建語法主題。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${t}\" updated.`)",
-                    "target": "Notice(`語法主題「${t}」已更新。`)"
+                    "source": "Notice(`Syntax theme \"${n}\" updated.`)",
+                    "target": "Notice(`語法主題「${n}」已更新。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${s}\\\" updated.\")",
                     "target": "Notice(\"語法主題「${s}」已更新。\")"
                 },
                 {
-                    "source": "Notice(`Syntax theme \"${i}\" saved.`)",
-                    "target": "Notice(`語法主題「${i}」已儲存。`)"
+                    "source": "Notice(`Syntax theme \"${n}\" saved.`)",
+                    "target": "Notice(`語法主題「${n}」已儲存。`)"
                 },
                 {
                     "source": "Notice(\"Syntax theme \\\"${s}\\\" saved.\")",
@@ -4070,16 +4070,16 @@
                     "target": "setText(\"為特定語言指定不同的語法主題，這些設定會覆寫全域語法主題。\")"
                 },
                 {
-                    "source": "setTooltip(`Remove override for ${t}`)",
-                    "target": "setTooltip(`移除 ${t} 的覆寫設定`)"
+                    "source": "setTooltip(`Remove override for ${o}`)",
+                    "target": "setTooltip(`移除 ${o} 的覆寫設定`)"
                 },
                 {
                     "source": "setTooltip(`新增 color for ${g}`)",
                     "target": "setTooltip(`新增 ${g} 的顏色`)"
                 },
                 {
-                    "source": "`新增選取的屬性，以便針對程式碼區塊語言 ${o} specifically`",
-                    "target": "`新增選取的屬性，以便針對程式碼區塊語言 ${o} 使用`"
+                    "source": "`新增選取的屬性，以便針對程式碼區塊語言 ${t} specifically`",
+                    "target": "`新增選取的屬性，以便針對程式碼區塊語言 ${t} 使用`"
                 },
                 {
                     "source": "\"select color for light theme\"",
@@ -4142,24 +4142,24 @@
                     "target": "addOptions({hide:\"隱藏\",middle:\"中間\",right:\"右側\"})"
                 },
                 {
-                    "source": "[De.Chevrons]:\"Chevrons\"",
-                    "target": "[De.Chevrons]:\"雙箭頭\""
+                    "source": "[Ne.Chevrons]:\"Chevrons\"",
+                    "target": "[Ne.Chevrons]:\"雙箭頭\""
                 },
                 {
-                    "source": "[De.Arrows]:\"Arrows\"",
-                    "target": "[De.Arrows]:\"箭頭\""
+                    "source": "[Ne.Arrows]:\"Arrows\"",
+                    "target": "[Ne.Arrows]:\"箭頭\""
                 },
                 {
-                    "source": "[De.PlusMinus]:\"Plus/Minus\"",
-                    "target": "[De.PlusMinus]:\"加號/減號\""
+                    "source": "[Ne.PlusMinus]:\"Plus/Minus\"",
+                    "target": "[Ne.PlusMinus]:\"加號/減號\""
                 },
                 {
-                    "source": "[De.CirclePlusMinus]:\"Circle (+/-)\"",
-                    "target": "[De.CirclePlusMinus]:\"圓形 (+/-)\""
+                    "source": "[Ne.CirclePlusMinus]:\"Circle (+/-)\"",
+                    "target": "[Ne.CirclePlusMinus]:\"圓形 (+/-)\""
                 },
                 {
-                    "source": "[De.SquarePlusMinus]:\"Square (+/-)\"",
-                    "target": "[De.SquarePlusMinus]:\"方形 (+/-)\""
+                    "source": "[Ne.SquarePlusMinus]:\"Square (+/-)\"",
+                    "target": "[Ne.SquarePlusMinus]:\"方形 (+/-)\""
                 },
                 {
                     "source": "\"Codeblock language text color\"",
@@ -4174,8 +4174,8 @@
                     "target": "\"註記設定\""
                 },
                 {
-                    "source": "`'${m}' icon color`",
-                    "target": "`「${m}」圖示顏色`"
+                    "source": "`'${x}' icon color`",
+                    "target": "`「${x}」圖示顏色`"
                 },
                 {
                     "source": "\"Language Specific Color Overrides\"",
@@ -4470,8 +4470,8 @@
                     "target": ".addOption(ut.DoubleLine,\"雙線\")"
                 },
                 {
-                    "source": "`regex 無效 \"${n}\" in ${q1}: ${String(e)}`",
-                    "target": "`regex 無效「${n}」，位於 ${q1}: ${String(e)}`"
+                    "source": "`regex 無效 \"${i}\" in ${Xi}: ${String(e)}`",
+                    "target": "`regex 無效「${i}」，位於 ${Xi}: ${String(e)}`"
                 },
                 {
                     "source": "\"Gutter 設定\"",
@@ -4502,8 +4502,8 @@
                     "target": "setName(\"Fence 行動作的輔助鍵\")"
                 },
                 {
-                    "source": "`Prompt \"${t}\" 已成功刪除！`",
-                    "target": "`提示字元「${t}」已成功刪除！`"
+                    "source": "`Prompt \"${o}\" 已成功刪除！`",
+                    "target": "`提示字元「${o}」已成功刪除！`"
                 },
                 {
                     "source": "`Prompt \"${this.plugin.settings.newPromptName}\" 已成功更新！`",
@@ -4522,8 +4522,8 @@
                     "target": "setDesc(\"啟用後可編輯此提示字元的 root 專用顏色。\")"
                 },
                 {
-                    "source": "Notice(`Code block links in \"${t.path}\" were not updated, because the file changed in the meantime.`)",
-                    "target": "Notice(`「${t.path}」已變更，未更新其中的程式碼區塊連結。`)"
+                    "source": "Notice(`Code block links in \"${o.path}\" were not updated, because the file changed in the meantime.`)",
+                    "target": "Notice(`「${o.path}」已變更，未更新其中的程式碼區塊連結。`)"
                 },
                 {
                     "source": "a(\"aria:opacity\",\"opacity selection slider\")",
