@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "editing-toolbar",
-        "version": "4.1.15",
+        "version": "4.1.16",
         "title": "[zh-tw] Editing Toolbar",
         "description": "Editing Toolbar 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "4.1.15",
+        "supportedVersions": "4.1.16",
         "author": "Chico",
-        "updatedAt": 1796660648348
+        "updatedAt": 1796935219156
     },
     "dict": {
         "main.js": {
