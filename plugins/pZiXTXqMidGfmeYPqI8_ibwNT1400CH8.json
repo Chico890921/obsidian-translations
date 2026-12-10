@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "cmdr",
-        "version": "0.7.1",
+        "version": "0.7.3",
         "title": "[zh-tw] Commander",
         "description": "Commander 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.7.1",
+        "supportedVersions": "0.7.3",
         "author": "Chico",
-        "updatedAt": 1795434919154
+        "updatedAt": 1796935138717
     },
     "dict": {
         "main.js": {
