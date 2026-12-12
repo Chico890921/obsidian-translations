@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "media-extended",
-        "version": "4.2.9",
+        "version": "4.2.13",
         "title": "[zh-tw] Media Extended",
         "description": "Media Extended 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "4.2.9",
+        "supportedVersions": "4.2.13",
         "author": "Chico",
-        "updatedAt": 1791994431840
+        "updatedAt": 1797068533566
     },
     "dict": {
         "main.js": {
@@ -8634,6 +8634,66 @@
                 {
                     "source": "Tot=()=>`关闭搜索`",
                     "target": "Tot=()=>`關閉搜尋`"
+                },
+                {
+                    "source": "`Copying timestamped link...`",
+                    "target": "`正在複製帶有時間戳的連結…`"
+                },
+                {
+                    "source": "`Timestamped link copied to clipboard`",
+                    "target": "`已將帶有時間戳的連結複製到剪貼簿`"
+                },
+                {
+                    "source": "`Failed to copy timestamped link: ${e}`",
+                    "target": "`無法複製帶有時間戳的連結：${e}`"
+                },
+                {
+                    "source": "`Inserting timestamp...`",
+                    "target": "`正在插入時間戳…`"
+                },
+                {
+                    "source": "`Inserting timestamp embed...`",
+                    "target": "`正在插入嵌入式時間戳…`"
+                },
+                {
+                    "source": "`Failed to insert screenshot embed: ${e}`",
+                    "target": "`無法插入嵌入式截圖：${e}`"
+                },
+                {
+                    "source": "`Failed to insert timestamp: ${e}`",
+                    "target": "`無法插入時間戳：${e}`"
+                },
+                {
+                    "source": "`Failed to insert timestamp embed: ${e}`",
+                    "target": "`無法插入嵌入式時間戳：${e}`"
+                },
+                {
+                    "source": "`Failed to load track \"${t}\" from YouTube: ${e}`",
+                    "target": "`無法從 YouTube 載入字幕軌「${t}」：${e}`"
+                },
+                {
+                    "source": "`Failed to delete task: ${e}`",
+                    "target": "`無法刪除任務：${e}`"
+                },
+                {
+                    "source": "`Failed to import transcript: ${e}`",
+                    "target": "`無法匯入逐字稿：${e}`"
+                },
+                {
+                    "source": "`Clipping imported to library`",
+                    "target": "`已將剪輯匯入媒體庫`"
+                },
+                {
+                    "source": "`Migrating media notes from old format...`",
+                    "target": "`正在轉換舊格式的媒體筆記…`"
+                },
+                {
+                    "source": "`Migrated ${e.length} media notes`",
+                    "target": "`已轉換 ${e.length} 則媒體筆記`"
+                },
+                {
+                    "source": "`Error migrating media notes from old format: ${e}`",
+                    "target": "`轉換舊格式的媒體筆記時發生錯誤：${e}`"
                 }
             ]
         },
@@ -8641,8 +8701,8 @@
             "ast": [],
             "regex": [
                 {
-                    "source": "\"description\":\"Media(Video/Audio) Playback Enhancement for Obsidian.md\"",
-                    "target": "\"description\":\"強化 Obsidian.md 的媒體（影片/音訊）播放體驗。\""
+                    "source": "\"description\":\"Enhanced video and audio playback.\"",
+                    "target": "\"description\":\"強化影片和音訊的播放功能。\""
                 }
             ]
         },
