@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "side-notes",
-        "version": "0.6.2",
+        "version": "0.6.3",
         "title": "[zh-tw] Side-Notes",
         "description": "Side-Notes Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "0.6.2",
+        "supportedVersions": "0.6.3",
         "author": "Chico",
-        "updatedAt": 1795284238450
+        "updatedAt": 1797382125427
     },
     "dict": {
         "main.js": {
