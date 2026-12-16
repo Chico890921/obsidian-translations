@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "notebook-navigator",
-        "version": "3.6.1",
+        "version": "3.6.2",
         "title": "[zh-tw] Notebook Navigator",
         "description": "Notebook Navigator Style Settings 繁體中文補充翻譯",
         "language": "zh-tw",
-        "supportedVersions": "3.6.1",
+        "supportedVersions": "3.6.2",
         "author": "Chico",
-        "updatedAt": 1796660791873
+        "updatedAt": 1797382174364
     },
     "dict": {
         "styles.css": {
