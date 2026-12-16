@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-outliner",
-        "version": "4.13.1",
+        "version": "4.16.2",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "4.13.1",
+        "supportedVersions": "4.16.2",
         "author": "Chico",
-        "updatedAt": 1796660904150
+        "updatedAt": 1797385749521
     },
     "dict": {
         "main.js": {
@@ -182,12 +182,6 @@
                     "target": "無法移動此項目。移動期間頁面內容已變更。"
                 },
                 {
-                    "type": "NewExpression",
-                    "name": "Notice",
-                    "source": "Unable to ${type} because folding is disabled. Please enable \"Fold indent\" in Obsidian settings.",
-                    "target": "無法摺疊或展開，因為摺疊功能已停用。請在 Obsidian 設定中啟用「摺疊縮排」。"
-                },
-                {
                     "type": "ObjectProperty",
                     "name": "never",
                     "source": "Never",
@@ -242,12 +236,6 @@
                     "target": "無法解析清單：預期清單項目，但得到空白行"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "error",
-                    "source": "Unable to parse list: expected list item or note, got \"${line}\"",
-                    "target": "無法解析清單：預期清單項目或註記，得到「${line}」"
-                },
-                {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Outdent empty items with Enter",
@@ -296,164 +284,16 @@
                     "target": "error(`無法解析清單：預期縮排「${expected}」，得到「${got}」`)"
                 },
                 {
-                    "source": "error(`Unable to parse list: expected some indent, got no indent`)",
-                    "target": "error(`無法解析清單：預期有縮排，但沒有縮排`)"
-                },
-                {
                     "source": "name = \"SuppressedError\"",
                     "target": "name = \"SuppressedError\""
-                },
-                {
-                    "source": "name: \"Fold the list\"",
-                    "target": "name: \"摺疊清單\""
-                },
-                {
-                    "source": "name: \"Unfold the list\"",
-                    "target": "name: \"展開清單\""
-                },
-                {
-                    "source": "name: \"Move list and sublists up\"",
-                    "target": "name: \"將清單與子清單上移\""
-                },
-                {
-                    "source": "name: \"Move list and sublists down\"",
-                    "target": "name: \"將清單與子清單下移\""
-                },
-                {
-                    "source": "name: \"Indent the list and sublists\"",
-                    "target": "name: \"縮排清單與子清單\""
-                },
-                {
-                    "source": "name: \"Outdent the list and sublists\"",
-                    "target": "name: \"減少清單與子清單縮排\""
                 },
                 {
                     "source": "text: \"normal\"",
                     "target": "text: \"normal\""
                 },
                 {
-                    "source": "new obsidian.Notice(`The item cannot be moved. The page content changed during the move.`, 5000);",
-                    "target": "new obsidian.Notice(`無法移動此項目。移動期間頁面內容已變更。`, 5000);"
-                },
-                {
                     "source": "`Unable to ${type} because folding is disabled. Please enable \"Fold indent\" in Obsidian settings.`",
                     "target": "`無法${type===\"fold\"?\"摺疊\":\"展開\"}，因為摺疊功能已停用。請在 Obsidian 設定中啟用「摺疊縮排」。`"
-                },
-                {
-                    "source": "name: \"Stick the cursor to the content\"",
-                    "target": "name: \"讓游標貼齊內容\""
-                },
-                {
-                    "source": "desc: \"Don't let the cursor move to the bullet position.\"",
-                    "target": "desc: \"不要讓游標移到項目符號位置。\""
-                },
-                {
-                    "source": "never: \"Never\"",
-                    "target": "never: \"永不\""
-                },
-                {
-                    "source": "\"bullet-only\": \"Stick cursor out of bullets\"",
-                    "target": "\"bullet-only\": \"讓游標停在項目符號外\""
-                },
-                {
-                    "source": "\"bullet-and-checkbox\": \"Stick cursor out of bullets and checkboxes\"",
-                    "target": "\"bullet-and-checkbox\": \"讓游標停在項目符號與核取方塊外\""
-                },
-                {
-                    "source": "name: \"Enhance the Tab key\"",
-                    "target": "name: \"增強 Tab 鍵\""
-                },
-                {
-                    "source": "desc: \"Make Tab and Shift-Tab behave the same as other outliners.\"",
-                    "target": "desc: \"讓 Tab 和 Shift-Tab 的行為與其他大綱工具相同。\""
-                },
-                {
-                    "source": "name: \"Enhance the Enter key\"",
-                    "target": "name: \"增強 Enter 鍵\""
-                },
-                {
-                    "source": "desc: \"Make the Enter key behave the same as other outliners.\"",
-                    "target": "desc: \"讓 Enter 鍵的行為與其他大綱工具相同。\""
-                },
-                {
-                    "source": "name: \"Vim-mode o/O inserts bullets\"",
-                    "target": "name: \"Vim 模式下 o/O 插入項目符號\""
-                },
-                {
-                    "source": "desc: \"Create a bullet when pressing o or O in Vim mode.\"",
-                    "target": "desc: \"在 Vim 模式下按 o 或 O 時建立項目符號。\""
-                },
-                {
-                    "source": "name: \"Enhance the Ctrl+A or Cmd+A behavior\"",
-                    "target": "name: \"增強 Ctrl+A 或 Cmd+A 行為\""
-                },
-                {
-                    "source": "desc: \"Press the hotkey once to select the current list item. Press the hotkey twice to select the entire list.\"",
-                    "target": "desc: \"重複按快捷鍵，依序擴大選取至項目內容、子清單、上層項目及整份清單，最後選取整份文件；不會縮小既有選取範圍。\""
-                },
-                {
-                    "source": "name: \"Improve the style of your lists\"",
-                    "target": "name: \"改善清單樣式\""
-                },
-                {
-                    "source": "desc: \"Styles are only compatible with built-in Obsidian themes and may not be compatible with other themes.\"",
-                    "target": "desc: \"樣式僅與 Obsidian 內建主題相容，可能無法相容其他主題。\""
-                },
-                {
-                    "source": "name: \"Draw vertical indentation lines\"",
-                    "target": "name: \"繪製垂直縮排線\""
-                },
-                {
-                    "source": "name: \"Vertical indentation line click action\"",
-                    "target": "name: \"垂直縮排線點擊動作\""
-                },
-                {
-                    "source": "none: \"None\"",
-                    "target": "none: \"無\""
-                },
-                {
-                    "source": "\"zoom-in\": \"Zoom In\"",
-                    "target": "\"zoom-in\": \"放大\""
-                },
-                {
-                    "source": "\"toggle-folding\": \"Toggle Folding\"",
-                    "target": "\"toggle-folding\": \"切換摺疊\""
-                },
-                {
-                    "source": "name: \"Drag-and-Drop\"",
-                    "target": "name: \"拖放\""
-                },
-                {
-                    "source": "name: \"Debug mode\"",
-                    "target": "name: \"除錯模式\""
-                },
-                {
-                    "source": "desc: \"Open DevTools (Command+Option+I or Control+Shift+I) to copy the debug logs.\"",
-                    "target": "desc: \"開啟 DevTools（Command+Option+I 或 Control+Shift+I）以複製除錯記錄。\""
-                },
-                {
-                    "source": "this.titleEl.setText(\"System Information\");",
-                    "target": "this.titleEl.setText(\"系統資訊\");"
-                },
-                {
-                    "source": "button.setText(\"Copy and Close\");",
-                    "target": "button.setText(\"複製並關閉\");"
-                },
-                {
-                    "source": "name: \"Show System Info\"",
-                    "target": "name: \"顯示系統資訊\""
-                },
-                {
-                    "source": "console.error(\"Vim adapter not found\")",
-                    "target": "console.error(\"找不到 Vim adapter\")"
-                },
-                {
-                    "source": "new obsidian.Notice(`To fully unload obsidian-outliner plugin, please restart the app`, 5000);",
-                    "target": "new obsidian.Notice(`若要完全卸載 obsidian-outliner 插件，請重新啟動應用程式`, 5000);"
-                },
-                {
-                    "source": "error(`Unable to parse list: expected list item, got empty line`)",
-                    "target": "error(`無法解析清單：預期清單項目，但得到空白行`)"
                 },
                 {
                     "source": "error(`Unable to parse list: expected list item or note, got \"${line}\"`)",
