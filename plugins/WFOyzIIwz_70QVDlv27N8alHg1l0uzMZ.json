@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "quickadd",
-        "version": "2.35.0",
+        "version": "2.35.1",
         "title": "[zh-tw] QuickAdd",
         "description": "QuickAdd 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "2.35.0",
+        "supportedVersions": "2.35.1",
         "author": "Chico",
-        "updatedAt": 1797382295878
+        "updatedAt": 1797500149332
     },
     "dict": {
         "main.js": {
@@ -3776,8 +3776,8 @@
                     "target": "textContent=`執行 AI 工具「${this.toolName}」？`"
                 },
                 {
-                    "source": "`Aliases (${y.length})`",
-                    "target": "`別名（${y.length}）`"
+                    "source": "`Aliases (${b.length})`",
+                    "target": "`別名（${b.length}）`"
                 },
                 {
                     "source": "textContent=`QuickAdd couldn't display ${i}.`",
@@ -3800,8 +3800,8 @@
                     "target": "name=`開啟檔案：${this.filePath}`"
                 },
                 {
-                    "source": "`If ${ic(e)}`",
-                    "target": "`如果 ${ic(e)}`"
+                    "source": "`If ${cc(e)}`",
+                    "target": "`如果 ${cc(e)}`"
                 },
                 {
                     "source": "`If ${r}`",
@@ -4260,8 +4260,8 @@
                     "target": "label:\"在頂部插入範本\""
                 },
                 {
-                    "source": "`Duplicated \"${y.name}\".`",
-                    "target": "`已建立「${y.name}」的複本。`"
+                    "source": "`Duplicated \"${b.name}\".`",
+                    "target": "`已建立「${b.name}」的複本。`"
                 },
                 {
                     "source": "`Add files for ${e.label}`",
@@ -4420,11 +4420,11 @@
                     "target": "`刪除 ${e.command.name}`"
                 },
                 {
-                    "source": "`Delete ${Xu(t.type)}`",
+                    "source": "`Delete ${Zu(t.type)}`",
                     "target": "`刪除${t.type===\"Multi\"?\"資料夾\":\"選項\"}`"
                 },
                 {
-                    "source": "`Could not clear user script secrets. The ${Xu(t.type)} was not deleted.`",
+                    "source": "`Could not clear user script secrets. The ${Zu(t.type)} was not deleted.`",
                     "target": "`無法清除使用者指令碼密鑰，因此未刪除${t.type===\"Multi\"?\"資料夾\":\"選項\"}。`"
                 },
                 {
@@ -4440,32 +4440,32 @@
                     "target": "`複製失敗：${de?.message??String(de)}`"
                 },
                 {
-                    "source": "`Overwrote package (${Kt}) at '${de}'.`",
-                    "target": "`已覆寫「${de}」的套件（${Kt}）。`"
+                    "source": "`Overwrote package (${jt}) at '${de}'.`",
+                    "target": "`已覆寫「${de}」的套件（${jt}）。`"
                 },
                 {
-                    "source": "`Saved package (${Kt}) to '${de}'.`",
-                    "target": "`已將套件（${Kt}）儲存至「${de}」。`"
+                    "source": "`Saved package (${jt}) to '${de}'.`",
+                    "target": "`已將套件（${jt}）儲存至「${de}」。`"
                 },
                 {
-                    "source": "`Save failed: ${at}`",
-                    "target": "`儲存失敗：${at}`"
+                    "source": "`Save failed: ${ut}`",
+                    "target": "`儲存失敗：${ut}`"
                 },
                 {
-                    "source": "`The following choice IDs were referenced but not found:\n\t\t\t\t\t\t${et??\"\"}`",
-                    "target": "`以下選項 ID 已被參照，但找不到對應項目：\n${et??\"\"}`"
+                    "source": "`The following choice IDs were referenced but not found:\n\t\t\t\t\t\t${rt??\"\"}`",
+                    "target": "`以下選項 ID 已被參照，但找不到對應項目：\n${rt??\"\"}`"
                 },
                 {
-                    "source": "`Missing choices:\n\t\t\t\t\t\t\t${En??\"\"}`",
-                    "target": "`缺少的選項：\n${En??\"\"}`"
+                    "source": "`Missing choices:\n\t\t\t\t\t\t\t${In??\"\"}`",
+                    "target": "`缺少的選項：\n${In??\"\"}`"
                 },
                 {
                     "source": "`Package content is not valid JSON: ${o?.message??o}`",
                     "target": "`套件內容不是有效的 JSON：${o?.message??o}`"
                 },
                 {
-                    "source": "`Package schema version ${e.schemaVersion} is newer than this plugin supports (${Zg}).`",
-                    "target": "`套件結構版本 ${e.schemaVersion} 高於此外掛支援的版本（${Zg}）。`"
+                    "source": "`Package schema version ${e.schemaVersion} is newer than this plugin supports (${av}).`",
+                    "target": "`套件結構版本 ${e.schemaVersion} 高於此外掛支援的版本（${av}）。`"
                 },
                 {
                     "source": "`Package contains duplicate asset path \"${r}\". Each asset must have a unique path.`",
@@ -4500,8 +4500,8 @@
                     "target": "`拒絕將資源匯入設定目錄：「${n}」。`"
                 },
                 {
-                    "source": "`Refusing to import: assets \"${H.originalPath}\" and \"${k.originalPath}\" resolve to the same destination (\"${V}\"). Rename one so each imported file is unique.`",
-                    "target": "`拒絕匯入：資源「${H.originalPath}」與「${k.originalPath}」指向相同的目標路徑（「${V}」）。請重新命名其中一個，確保每個匯入檔案的路徑不同。`"
+                    "source": "`Refusing to import: assets \"${z.originalPath}\" and \"${k.originalPath}\" resolve to the same destination (\"${B}\"). Rename one so each imported file is unique.`",
+                    "target": "`拒絕匯入：資源「${z.originalPath}」與「${k.originalPath}」指向相同的目標路徑（「${B}」）。請重新命名其中一個，確保每個匯入檔案的路徑不同。`"
                 },
                 {
                     "source": "`Preview unavailable: ${e.content.error??\"\"}`",
@@ -4544,8 +4544,8 @@
                     "target": "`匯入失敗：${K?.message??K}`"
                 },
                 {
-                    "source": "`Version ${f(i).pkg.quickAddVersion??\"\"} \\xB7 Created ${_r??\"\"} \\xB7 ${f(o).choiceConflicts.length??\"\"} choice${f(o).choiceConflicts.length===1?\"\":\"s\"} \\xB7 ${f(i).pkg.assets.length??\"\"} file${f(i).pkg.assets.length===1?\"\":\"s\"}`",
-                    "target": "`版本 ${f(i).pkg.quickAddVersion??\"\"} · 建立於 ${_r??\"\"} · ${f(o).choiceConflicts.length??\"\"} 個選項 · ${f(i).pkg.assets.length??\"\"} 個檔案`"
+                    "source": "`Version ${f(i).pkg.quickAddVersion??\"\"} \\xB7 Created ${Sr??\"\"} \\xB7 ${f(o).choiceConflicts.length??\"\"} choice${f(o).choiceConflicts.length===1?\"\":\"s\"} \\xB7 ${f(i).pkg.assets.length??\"\"} file${f(i).pkg.assets.length===1?\"\":\"s\"}`",
+                    "target": "`版本 ${f(i).pkg.quickAddVersion??\"\"} · 建立於 ${Sr??\"\"} · ${f(o).choiceConflicts.length??\"\"} 個選項 · ${f(i).pkg.assets.length??\"\"} 個檔案`"
                 },
                 {
                     "source": "`\\u2713 Connected. The provider lists ${`${t.modelCount} model${t.modelCount===1?\"\":\"s\"}`}.`",
@@ -4576,8 +4576,8 @@
                     "target": "`上次同步於${n}失敗：${r.error}`"
                 },
                 {
-                    "source": "`Last synced ${n} \\xB7 ${cv(t.models.length)}.`",
-                    "target": "`上次同步於${n} · ${cv(t.models.length)}。`"
+                    "source": "`Last synced ${n} \\xB7 ${vv(t.models.length)}.`",
+                    "target": "`上次同步於${n} · ${vv(t.models.length)}。`"
                 },
                 {
                     "source": "`Context: ${t.maxTokens.toLocaleString()} tokens`",
@@ -4616,16 +4616,16 @@
                     "target": "`同步失敗：${s.message??String(s)}`"
                 },
                 {
-                    "source": "`Imported ${cv(i.length)}${o===\"replace\"?\" (replaced the list)\":\"\"}.`",
-                    "target": "`已匯入 ${cv(i.length)}${o===\"replace\"?\"（已取代清單）\":\"\"}。`"
+                    "source": "`Imported ${vv(i.length)}${o===\"replace\"?\" (replaced the list)\":\"\"}.`",
+                    "target": "`已匯入 ${vv(i.length)}${o===\"replace\"?\"（已取代清單）\":\"\"}。`"
                 },
                 {
-                    "source": "`${cv(i.length)} retired by the provider`",
-                    "target": "`提供者已停用 ${cv(i.length)}`"
+                    "source": "`${vv(i.length)} retired by the provider`",
+                    "target": "`提供者已停用 ${vv(i.length)}`"
                 },
                 {
-                    "source": "`Remove ${cv(a.size)} retired by the provider from ${n.name}?`",
-                    "target": "`從 ${n.name} 移除提供者已停用的 ${cv(a.size)}？`"
+                    "source": "`Remove ${vv(a.size)} retired by the provider from ${n.name}?`",
+                    "target": "`從 ${n.name} 移除提供者已停用的 ${vv(a.size)}？`"
                 },
                 {
                     "source": "`No models match \"${this.modelFilter.trim()}\".`",
@@ -4652,8 +4652,8 @@
                     "target": "`${o} 個已停用`"
                 },
                 {
-                    "source": "`QuickAdd: Open the ${Lx} page under \"AI & online\" below.`",
-                    "target": "`QuickAdd：請開啟下方「AI 與線上功能」中的「${Lx}」頁面。`"
+                    "source": "`QuickAdd: Open the ${Bx} page under \"AI & online\" below.`",
+                    "target": "`QuickAdd：請開啟下方「AI 與線上功能」中的「${Bx}」頁面。`"
                 },
                 {
                     "source": "`Created and captured to ${o}`",
@@ -4664,12 +4664,12 @@
                     "target": "`已擷取至「${a.basename}」中的「${p}」`"
                 },
                 {
-                    "source": "`Property '${n}' is ${fE(s)}. 'Add to list' requires a list.`",
-                    "target": "`屬性「${n}」是 ${fE(s)}。「新增至清單」需要清單類型。`"
+                    "source": "`Property '${n}' is ${yE(s)}. 'Add to list' requires a list.`",
+                    "target": "`屬性「${n}」是 ${yE(s)}。「新增至清單」需要清單類型。`"
                 },
                 {
-                    "source": "`Property '${n}' contains ${fE(s)}. Set a list only after correcting the existing property to a list.`",
-                    "target": "`屬性「${n}」包含 ${fE(s)}。請先將既有屬性修正為清單，再設定清單值。`"
+                    "source": "`Property '${n}' contains ${yE(s)}. Set a list only after correcting the existing property to a list.`",
+                    "target": "`屬性「${n}」包含 ${yE(s)}。請先將既有屬性修正為清單，再設定清單值。`"
                 },
                 {
                     "source": "`Remove ${C.label}`",
@@ -5108,16 +5108,16 @@
                     "target": ">取消<"
                 },
                 {
-                    "source": "for(let o of AA.keys())i.addOption(o,o)",
-                    "target": "for(let o of AA.keys())i.addOption(o,({\"Move cursor to line end\":\"將游標移至行尾\",\"Move cursor to line start\":\"將游標移至行首\",\"Move cursor to file end\":\"將游標移至檔案結尾\",\"Move cursor to file start\":\"將游標移至檔案開頭\",\"Select link on active line\":\"選取作用中行的連結\",\"Select active line\":\"選取作用中行\",\"Paste with format\":\"以指定格式貼上\",\"Paste\":\"貼上\",\"Cut\":\"剪下\",\"Copy\":\"複製\"})[o]??o)"
+                    "source": "for(let o of UA.keys())i.addOption(o,o)",
+                    "target": "for(let o of UA.keys())i.addOption(o,({\"Move cursor to line end\":\"將游標移至行尾\",\"Move cursor to line start\":\"將游標移至行首\",\"Move cursor to file end\":\"將游標移至檔案結尾\",\"Move cursor to file start\":\"將游標移至檔案開頭\",\"Select link on active line\":\"選取作用中行的連結\",\"Select active line\":\"選取作用中行\",\"Paste with format\":\"以指定格式貼上\",\"Paste\":\"貼上\",\"Cut\":\"剪下\",\"Copy\":\"複製\"})[o]??o)"
                 },
                 {
-                    "source": "addChoiceButton(e,r,n){new Fi.ButtonComponent(e).setButtonText(r)",
-                    "target": "addChoiceButton(e,r,n){new Fi.ButtonComponent(e).setButtonText(r===\"Capture\"?\"擷取\":r===\"Template\"?\"範本\":r)"
+                    "source": "addChoiceButton(e,r,n){new Ai.ButtonComponent(e).setButtonText(r)",
+                    "target": "addChoiceButton(e,r,n){new Ai.ButtonComponent(e).setButtonText(r===\"Capture\"?\"擷取\":r===\"Template\"?\"範本\":r)"
                 },
                 {
-                    "source": "Lx=\"AI Assistant\"",
-                    "target": "Lx=\"AI 助理\""
+                    "source": "Bx=\"AI Assistant\"",
+                    "target": "Bx=\"AI 助理\""
                 },
                 {
                     "source": "\"Select one or more\"",
@@ -5328,8 +5328,8 @@
                     "target": "`已辨識的屬性目標：${i}${s}。`"
                 },
                 {
-                    "source": "`Recognized filtered picker: ${WN(n.filter)}.`",
-                    "target": "`已辨識的篩選選擇器：${WN(n.filter)}。`"
+                    "source": "`Recognized filtered picker: ${s1(n.filter)}.`",
+                    "target": "`已辨識的篩選選擇器：${s1(n.filter)}。`"
                 },
                 {
                     "source": "`Lucide/Obsidian icon id. Leave empty to use ${f(n)}.`",
@@ -5424,16 +5424,16 @@
                     "target": "`QuickAdd：「${w.name}」已在其他地方刪除，因此未儲存你的變更。`"
                 },
                 {
-                    "source": "`QuickAdd: \\u201C${y.name}\\u201D was deleted elsewhere, so it was not renamed.`",
-                    "target": "`QuickAdd：「${y.name}」已在其他地方刪除，因此未重新命名。`"
+                    "source": "`QuickAdd: \\u201C${b.name}\\u201D was deleted elsewhere, so it was not renamed.`",
+                    "target": "`QuickAdd：「${b.name}」已在其他地方刪除，因此未重新命名。`"
                 },
                 {
                     "source": "`The \"choices\" value in data.json is ${r()===null?\"null\":`of type \"${typeof r()}\"`}, but QuickAdd expects a list.`",
                     "target": "`data.json 中的「choices」值為 ${r()===null?\"null\":`類型「${typeof r()}」`}，但 QuickAdd 需要的是清單。`"
                 },
                 {
-                    "source": "`A file already exists at '${Rt}'. Saving the package will overwrite it.`",
-                    "target": "`檔案「${Rt}」已存在，儲存套件將會覆寫它。`"
+                    "source": "`A file already exists at '${Ot}'. Saving the package will overwrite it.`",
+                    "target": "`檔案「${Ot}」已存在，儲存套件將會覆寫它。`"
                 },
                 {
                     "source": "`View ${f(P)} script${f(P)===1?\"\":\"s\"} above to import.`",
@@ -5492,36 +5492,36 @@
                     "target": "`「${u.basename}」已存在。`"
                 },
                 {
-                    "source": "headless:ia(\"an input prompt\",",
-                    "target": "headless:ia(\"輸入提示\","
+                    "source": "headless:ra(\"an input prompt\",",
+                    "target": "headless:ra(\"輸入提示\","
                 },
                 {
-                    "source": "headless:ia(\"a date prompt\",",
-                    "target": "headless:ia(\"日期提示\","
+                    "source": "headless:ra(\"a date prompt\",",
+                    "target": "headless:ra(\"日期提示\","
                 },
                 {
-                    "source": "headless:ia(\"a wide input prompt\",",
-                    "target": "headless:ia(\"寬版輸入提示\","
+                    "source": "headless:ra(\"a wide input prompt\",",
+                    "target": "headless:ra(\"寬版輸入提示\","
                 },
                 {
-                    "source": "headless:ia(\"a yes/no prompt\",",
-                    "target": "headless:ia(\"是非選擇提示\","
+                    "source": "headless:ra(\"a yes/no prompt\",",
+                    "target": "headless:ra(\"是非選擇提示\","
                 },
                 {
-                    "source": "headless:ia(\"an info dialog\",",
-                    "target": "headless:ia(\"資訊對話框\","
+                    "source": "headless:ra(\"an info dialog\",",
+                    "target": "headless:ra(\"資訊對話框\","
                 },
                 {
-                    "source": "headless:ia(\"a suggester\",",
-                    "target": "headless:ia(\"建議選單\","
+                    "source": "headless:ra(\"a suggester\",",
+                    "target": "headless:ra(\"建議選單\","
                 },
                 {
-                    "source": "headless:ia(\"a checkbox prompt\",",
-                    "target": "headless:ia(\"核取方塊提示\","
+                    "source": "headless:ra(\"a checkbox prompt\",",
+                    "target": "headless:ra(\"核取方塊提示\","
                 },
                 {
-                    "source": "headless:ia(\"an input form\",",
-                    "target": "headless:ia(\"輸入表單\","
+                    "source": "headless:ra(\"an input form\",",
+                    "target": "headless:ra(\"輸入表單\","
                 },
                 {
                     "source": "\"Re-run with the ui flag.\"",
@@ -5620,16 +5620,16 @@
                     "target": "\"輸入筆記名稱以建立連結\""
                 },
                 {
-                    "source": "`QuickAdd: Could not read data.json. Loaded ${AE} in memory without overwriting data.json.`",
-                    "target": "`QuickAdd：無法讀取 data.json。已將 ${AE} 載入記憶體，未覆寫 data.json。`"
+                    "source": "`QuickAdd: Could not read data.json. Loaded ${ME} in memory without overwriting data.json.`",
+                    "target": "`QuickAdd：無法讀取 data.json。已將 ${ME} 載入記憶體，未覆寫 data.json。`"
                 },
                 {
                     "source": "\"QuickAdd: Could not read data.json and no valid backup was found. Settings will not be overwritten so your file stays intact.\"",
                     "target": "\"QuickAdd：無法讀取 data.json，也找不到有效的備份。為保留原始檔案，系統不會覆寫設定。\""
                 },
                 {
-                    "source": "`QuickAdd: data.json ${o.status===\"missing\"?\"was missing\":\"could not be parsed\"} and was automatically recovered from ${AE}.`",
-                    "target": "`QuickAdd：${o.status===\"missing\"?\"找不到 data.json\":\"無法解析 data.json\"}，已從 ${AE} 自動還原。`"
+                    "source": "`QuickAdd: data.json ${o.status===\"missing\"?\"was missing\":\"could not be parsed\"} and was automatically recovered from ${ME}.`",
+                    "target": "`QuickAdd：${o.status===\"missing\"?\"找不到 data.json\":\"無法解析 data.json\"}，已從 ${ME} 自動還原。`"
                 },
                 {
                     "source": "\"QuickAdd: Could not parse data.json and no valid backup was found. Settings will not be overwritten so your file stays intact for recovery.\"",
