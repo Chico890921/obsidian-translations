@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-outliner",
-        "version": "4.16.3",
+        "version": "4.16.4",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "4.16.3",
+        "supportedVersions": "4.16.4",
         "author": "Chico",
-        "updatedAt": 1797426021454
+        "updatedAt": 1797506651412
     },
     "dict": {
         "main.js": {
@@ -128,10 +128,10 @@
                     "target": "除錯模式"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setText",
-                    "source": "Copy and Close",
-                    "target": "複製並關閉"
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Press Cmd+C (macOS) or Ctrl+C to copy.",
+                    "target": "請按 Cmd+C（macOS）或 Ctrl+C 複製。"
                 },
                 {
                     "type": "NewExpression",
@@ -258,12 +258,6 @@
                     "name": "desc",
                     "source": "When selecting across multiple list items, include their full content and children. Selections within one item stay unchanged.",
                     "target": "跨多個清單項目選取時，會一併選取完整內容與子項目。在單一項目內的選取範圍則維持不變。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "error",
-                    "source": "Failed to copy system information",
-                    "target": "無法複製系統資訊"
                 },
                 {
                     "type": "CallExpression",
