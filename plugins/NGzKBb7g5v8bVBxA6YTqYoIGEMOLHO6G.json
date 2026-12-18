@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-outliner",
-        "version": "4.16.5",
+        "version": "4.16.6",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "4.16.5",
+        "supportedVersions": "4.16.6",
         "author": "Chico",
-        "updatedAt": 1797590540524
+        "updatedAt": 1797597944103
     },
     "dict": {
         "main.js": {
@@ -270,6 +270,12 @@
                     "name": "error",
                     "source": "Failed to unload Outliner feature",
                     "target": "無法卸載 Outliner 功能"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Outliner cannot drag this list structure. Check indented text or code blocks, or move the item with cut and paste.",
+                    "target": "Outliner 無法拖曳這種結構的清單。請檢查縮排文字或程式碼區塊，或改用剪下和貼上來移動項目。"
                 }
             ],
             "regex": [
