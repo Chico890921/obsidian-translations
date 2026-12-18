@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-outliner",
-        "version": "4.16.4",
+        "version": "4.16.5",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "4.16.4",
+        "supportedVersions": "4.16.5",
         "author": "Chico",
-        "updatedAt": 1797506651412
+        "updatedAt": 1797590540524
     },
     "dict": {
         "main.js": {
@@ -17,7 +17,7 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Vim adapter not found",
-                    "target": "找不到 Vim adapter"
+                    "target": "找不到 Vim 轉接器"
                 },
                 {
                     "type": "CallExpression",
@@ -137,7 +137,7 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "To fully unload obsidian-outliner plugin, please restart the app",
-                    "target": "若要完全卸載 obsidian-outliner 插件，請重新啟動應用程式"
+                    "target": "若要完全卸載 obsidian-outliner 外掛，請重新啟動 Obsidian。"
                 },
                 {
                     "type": "ObjectProperty",
