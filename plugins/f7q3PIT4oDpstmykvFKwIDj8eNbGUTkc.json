@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-git",
-        "version": "2.44.0",
+        "version": "2.45.0",
         "title": "[zh-tw] Git",
         "description": "Git 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "2.44.0",
+        "supportedVersions": "2.45.0",
         "author": "Chico",
-        "updatedAt": 1795577601934
+        "updatedAt": 1797554044776
     },
     "dict": {
         "main.js": {
@@ -766,8 +766,8 @@
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
-                    "source": "Removing previous variables requires an Obsidian restart.",
-                    "target": "移除先前的環境變數後，需要重新啟動 Obsidian。"
+                    "source": "Refresh the shell environment and apply the configured variables to Git.",
+                    "target": "重新整理 Shell 環境，並將設定的環境變數套用至 Git。"
                 },
                 {
                     "type": "CallExpression",
@@ -1682,28 +1682,10 @@
                     "target": "輸入遠端 URL"
                 },
                 {
-                    "type": "VariableDeclarator",
-                    "name": "t",
-                    "source": "Vault Root",
-                    "target": "儲存庫根目錄"
-                },
-                {
                     "type": "ObjectProperty",
-                    "name": "placeholder",
-                    "source": "Enter directory for clone. It needs to be empty or not existent.",
-                    "target": "輸入複製儲存庫的目錄。該目錄必須為空或尚未存在。"
-                },
-                {
-                    "type": "VariableDeclarator",
-                    "name": "c",
-                    "source": "DELETE ALL YOUR LOCAL CONFIG AND PLUGINS",
-                    "target": "刪除所有本機設定與插件"
-                },
-                {
-                    "type": "ObjectProperty",
-                    "name": "placeholder",
-                    "source": "Specify depth of clone. Leave empty for full clone.",
-                    "target": "指定複製深度。留空以完整複製。"
+                    "name": "text",
+                    "source": "Choose an empty or new folder inside the vault.",
+                    "target": "請在 Obsidian 儲存庫中選擇一個空資料夾，或指定新資料夾。"
                 },
                 {
                     "type": "CallExpression",
@@ -1719,18 +1701,6 @@
                 },
                 {
                     "type": "CallExpression",
-                    "name": "displayMessage",
-                    "source": "Aborted clone",
-                    "target": "已中止 clone"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "displayMessage",
-                    "source": "Invalid depth. Aborting clone.",
-                    "target": "無效深度。正在中止 clone。"
-                },
-                {
-                    "type": "CallExpression",
                     "name": "displayError",
                     "source": "Too many changes to display",
                     "target": "變更過多，無法全部顯示"
@@ -1740,12 +1710,6 @@
                     "name": "displayMessage",
                     "source": "Pull: Everything is up-to-date",
                     "target": "拉取：所有內容皆為最新"
-                },
-                {
-                    "type": "NewExpression",
-                    "name": "Notice",
-                    "source": "Auto backup: Please enter a custom commit message. Leave empty to abort",
-                    "target": "自動備份：請輸入自訂提交訊息。留空以中止"
                 },
                 {
                     "type": "CallExpression",
@@ -1970,12 +1934,6 @@
                     "target": "正在變基"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setText",
-                    "source": "Commit message",
-                    "target": "提交訊息"
-                },
-                {
                     "type": "ObjectProperty",
                     "name": "aria-label",
                     "source": "Commit message",
@@ -2008,8 +1966,8 @@
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
-                    "source": "Type your commit message",
-                    "target": "輸入提交訊息"
+                    "source": "Type your commit message or leave empty to cancel",
+                    "target": "請輸入提交訊息，留空即可取消"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2070,6 +2028,24 @@
                     "name": "displayError",
                     "source": "Did not commit automatically because a rebase is in progress. Finish it with `git rebase --continue` or cancel it with `git rebase --abort`.",
                     "target": "變基仍在進行，因此未自動提交。請使用 `git rebase --continue` 繼續，或使用 `git rebase --abort` 中止。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "toggle",
+                    "source": "Import shell environment",
+                    "target": "匯入 Shell 環境"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "toggle",
+                    "source": "Use your shell's exported variables to find installed tools and SSH agents. Bash, Zsh, and Fish on macOS and Linux.",
+                    "target": "使用 Shell 匯出的環境變數尋找已安裝的工具和 SSH 代理程式。支援 macOS 和 Linux 上的 Bash、Zsh 與 Fish。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "Clone repository",
+                    "target": "複製儲存庫"
                 }
             ],
             "regex": [
@@ -2182,10 +2158,6 @@
                     "target": "\"沒有可提交的變更\""
                 },
                 {
-                    "source": "\"Abort clone\"",
-                    "target": "\"中止複製\""
-                },
-                {
                     "source": "\"Discarded all files.\"",
                     "target": "\"已捨棄所有檔案。\""
                 },
@@ -2234,56 +2206,56 @@
                     "target": "`自動${s}時的提交訊息`"
                 },
                 {
-                    "source": "`Set to default: \"${Cn.commitMessage}\"`",
-                    "target": "`設為預設值：「${Cn.commitMessage}」`"
+                    "source": "`Set to default: \"${Fi.commitMessage}\"`",
+                    "target": "`設為預設值：「${Fi.commitMessage}」`"
                 },
                 {
-                    "source": "`Example: ${E0}. See `",
-                    "target": "`例如：${E0}。請參閱 `"
+                    "source": "`Example: ${o0}. See `",
+                    "target": "`例如：${o0}。請參閱 `"
                 },
                 {
-                    "source": "` and for matches (at least ${fp} characters) within the same (or all) commit(s), `",
-                    "target": "`，並針對同一個（或所有）提交中符合條件（至少 ${fp} 個字元）的內容，`"
+                    "source": "` and for matches (at least ${Jh} characters) within the same (or all) commit(s), `",
+                    "target": "`，並針對同一個（或所有）提交中符合條件（至少 ${Jh} 個字元）的內容，`"
                 },
                 {
                     "source": "`oldest (${this.settings.lineAuthor.coloringMaxAge} or older)`",
                     "target": "`最舊（${this.settings.lineAuthor.coloringMaxAge} 或更早）`"
                 },
                 {
-                    "source": "`Color for ${i} commits`",
-                    "target": "`${i}提交的顏色`"
+                    "source": "`Color for ${r} commits`",
+                    "target": "`${r}提交的顏色`"
                 },
                 {
-                    "source": "`abcdef Author Name ${a}`",
-                    "target": "`abcdef 作者名稱 ${a}`"
+                    "source": "`abcdef Author Name ${o}`",
+                    "target": "`abcdef 作者名稱 ${o}`"
                 },
                 {
-                    "source": "`Currently: ${i}`",
-                    "target": "`目前：${i}`"
+                    "source": "`Currently: ${r}`",
+                    "target": "`目前：${r}`"
                 },
                 {
-                    "source": "`${i.asDays()} days`",
-                    "target": "`${i.asDays()} 天`"
+                    "source": "`${r.asDays()} days`",
+                    "target": "`${r.asDays()} 天`"
                 },
                 {
-                    "source": "`${r?\"Offline: \":\"\"}Last Commit: ${i}`",
-                    "target": "`${r?\"離線：\":\"\"}最近提交：${i}`"
+                    "source": "`${n?\"Offline: \":\"\"}Last Commit: ${r}`",
+                    "target": "`${n?\"離線：\":\"\"}最近提交：${r}`"
                 },
                 {
                     "source": "`\n(${this.unPushedCommits} unpushed commits)`",
                     "target": "`\n（${this.unPushedCommits} 筆尚未推送的提交）`"
                 },
                 {
-                    "source": "`Commit ${R(D)} staged ${R(D)===1?\"file\":\"files\"}${ne}`",
-                    "target": "`提交 ${R(D)} 個已暫存${R(D)===1?\"檔案\":\"檔案\"}${ne}`"
+                    "source": "`Commit ${$(L)} staged ${$(L)===1?\"file\":\"files\"}${re}`",
+                    "target": "`提交 ${$(L)} 個已暫存${$(L)===1?\"檔案\":\"檔案\"}${re}`"
                 },
                 {
-                    "source": "`Stage and commit all ${R(P)} changed ${R(P)===1?\"file\":\"files\"}${ne}`",
-                    "target": "`暫存並提交全部 ${R(P)} 個已變更${R(P)===1?\"檔案\":\"檔案\"}${ne}`"
+                    "source": "`Stage and commit all ${$(R)} changed ${$(R)===1?\"file\":\"files\"}${re}`",
+                    "target": "`暫存並提交全部 ${$(R)} 個已變更${$(R)===1?\"檔案\":\"檔案\"}${re}`"
                 },
                 {
-                    "source": "`${r.length} conflict${r.length===1?\"\":\"s\"} in file`",
-                    "target": "`檔案中有 ${r.length} 個衝突${r.length===1?\"\":\"\"}`"
+                    "source": "`${n.length} conflict${n.length===1?\"\":\"s\"} in file`",
+                    "target": "`檔案中有 ${n.length} 個衝突${n.length===1?\"\":\"\"}`"
                 },
                 {
                     "source": "`Untracked | ${e.vaultPath}`",
@@ -2302,48 +2274,48 @@
                     "target": "`「${this.path}」中的檔案`"
                 },
                 {
-                    "source": "`Are you sure you want to DELETE the ${$f(this.deleteCount,\"untracked file\")}? They are deleted according to your Obsidian trash settting.`",
-                    "target": "`你確定要刪除 ${$f(this.deleteCount,\"個未追蹤檔案\",\"個未追蹤檔案\")} 嗎？它們會依照你的 Obsidian 垃圾桶設定刪除。`"
+                    "source": "`Are you sure you want to DELETE the ${Lf(this.deleteCount,\"untracked file\")}? They are deleted according to your Obsidian trash settting.`",
+                    "target": "`你確定要刪除 ${Lf(this.deleteCount,\"個未追蹤檔案\",\"個未追蹤檔案\")} 嗎？它們會依照你的 Obsidian 垃圾桶設定刪除。`"
                 },
                 {
-                    "source": "`Are you sure you want to discard ALL changes in ${$f(this.discardCount,\"tracked file\")}?`",
-                    "target": "`你確定要捨棄 ${$f(this.discardCount,\"個已追蹤檔案\",\"個已追蹤檔案\")} 中的所有變更嗎？`"
+                    "source": "`Are you sure you want to discard ALL changes in ${Lf(this.discardCount,\"tracked file\")}?`",
+                    "target": "`你確定要捨棄 ${Lf(this.discardCount,\"個已追蹤檔案\",\"個已追蹤檔案\")} 中的所有變更嗎？`"
                 },
                 {
-                    "source": "`${this.discardCount>0?\"Discard\":\"Delete\"} all ${$f(r,\"file\")}`",
-                    "target": "`${this.discardCount>0?\"捨棄\":\"刪除\"}所有 ${$f(r,\"個檔案\",\"個檔案\")}`"
+                    "source": "`${this.discardCount>0?\"Discard\":\"Delete\"} all ${Lf(n,\"file\")}`",
+                    "target": "`${this.discardCount>0?\"捨棄\":\"刪除\"}所有 ${Lf(n,\"個檔案\",\"個檔案\")}`"
                 },
                 {
-                    "source": "`Discard all ${$f(this.discardCount,\"tracked file\")}`",
-                    "target": "`捨棄所有 ${$f(this.discardCount,\"個已追蹤檔案\",\"個已追蹤檔案\")}`"
+                    "source": "`Discard all ${Lf(this.discardCount,\"tracked file\")}`",
+                    "target": "`捨棄所有 ${Lf(this.discardCount,\"個已追蹤檔案\",\"個已追蹤檔案\")}`"
                 },
                 {
-                    "source": "`Does your remote repo contain a ${this.plugin.app.vault.configDir} directory at the root?`",
-                    "target": "`你的遠端儲存庫根目錄是否包含 ${this.plugin.app.vault.configDir} 目錄？`"
+                    "source": "`Does the remote repository contain ${c} at its root?`",
+                    "target": "`遠端儲存庫的根目錄下有 ${c} 資料夾嗎？`"
                 },
                 {
-                    "source": "`To avoid conflicts, the local ${this.plugin.app.vault.configDir} directory needs to be deleted.`",
-                    "target": "`為避免衝突，需要刪除本機的 ${this.plugin.app.vault.configDir} 目錄。`"
+                    "source": "`Delete my local ${c} folder, including all settings and plugins, before cloning.`",
+                    "target": "`複製前，刪除本機的 ${c} 資料夾，包含其中的所有設定與外掛。`"
                 },
                 {
-                    "source": "`Cloning new repo into \"${n}\"`",
-                    "target": "`正在將新儲存庫複製到「${n}」`"
+                    "source": "`Cloning new repo into \"${i}\"`",
+                    "target": "`正在將新儲存庫複製到「${i}」`"
                 },
                 {
                     "source": "` (${e.files.length} in the vault, ${e.outsideVault} outside)`",
                     "target": "`（${e.files.length} 個位於儲存庫內，${e.outsideVault} 個位於儲存庫外）`"
                 },
                 {
-                    "source": "`Pulled ${r} ${r==1?\"file\":\"files\"} from remote${n}`",
-                    "target": "`已從遠端拉取 ${r} 個${r==1?\"檔案\":\"檔案\"}${n}`"
+                    "source": "`Pulled ${n} ${n==1?\"file\":\"files\"} from remote${i}`",
+                    "target": "`已從遠端拉取 ${n} 個${n==1?\"檔案\":\"檔案\"}${i}`"
                 },
                 {
                     "source": "`Cannot find sh.exe at ${s}. Please make sure Git is properly installed.`",
                     "target": "`在 ${s} 找不到 sh.exe。請確認 Git 已正確安裝。`"
                 },
                 {
-                    "source": "`Commit message script exited with code ${o.code}`",
-                    "target": "`提交訊息腳本已結束，結束代碼為 ${o.code}`"
+                    "source": "`Commit message script exited with code ${a.code}`",
+                    "target": "`提交訊息腳本已結束，結束代碼為 ${a.code}`"
                 },
                 {
                     "source": "`Committed ${e.files} ${e.files==1?\"file\":\"files\"}`",
@@ -2382,24 +2354,24 @@
                     "target": "`無法執行 Git 命令。嘗試執行的程式為：「${this.localStorage.getGitPath()||\"git\"}」。`"
                 },
                 {
-                    "source": "`Merge conflict in ${n} ${n==1?\"file\":\"files\"}. Resolve conflicts and commit manually.`",
-                    "target": "`${n} 個${n==1?\"檔案\":\"檔案\"}發生合併衝突。請解決衝突後手動提交。`"
+                    "source": "`Merge conflict in ${i} ${i==1?\"file\":\"files\"}. Resolve conflicts and commit manually.`",
+                    "target": "`${i} 個${i==1?\"檔案\":\"檔案\"}發生合併衝突。請解決衝突後手動提交。`"
                 },
                 {
-                    "source": "`Aborted commit, because the following files are too big:\n- ${s.map(a=>a.vaultPath).join(`\n- `)}\nPlease remove them or add to .gitignore.`",
-                    "target": "`提交已中止，下列檔案過大：\n- ${s.map(a=>a.vaultPath).join(`\n- `)}\n請移除這些檔案，或將它們加入 .gitignore。`"
+                    "source": "`Aborted commit, because the following files are too big:\n- ${s.map(o=>o.vaultPath).join(`\n- `)}\nPlease remove them or add to .gitignore.`",
+                    "target": "`提交已中止，下列檔案過大：\n- ${s.map(o=>o.vaultPath).join(`\n- `)}\n請移除這些檔案，或將它們加入 .gitignore。`"
                 },
                 {
                     "source": "get commitOrSync(){return this.settings.differentIntervalCommitAndPush?\"commit\":\"commit-and-sync\"}",
                     "target": "get commitOrSync(){return this.settings.differentIntervalCommitAndPush?\"提交\":\"提交並同步\"}"
                 },
                 {
-                    "source": "function fe(U){let ne=U?\" and sync\":\"\";",
-                    "target": "function fe(U){let ne=U?\"並同步\":\"\";"
+                    "source": "function Ve(G){let re=G?\" and sync\":\"\";",
+                    "target": "function Ve(G){let re=G?\"並同步\":\"\";"
                 },
                 {
-                    "source": "!r.startsWith(\"No changes\")",
-                    "target": "!(r.startsWith(\"No changes\")||r.startsWith(\"沒有可提交的變更\"))"
+                    "source": "!n.startsWith(\"No changes\")",
+                    "target": "!(n.startsWith(\"No changes\")||n.startsWith(\"沒有可提交的變更\"))"
                 },
                 {
                     "source": "{merge:\"Merge\",rebase:\"Rebase\",reset:",
@@ -2426,20 +2398,20 @@
                     "target": "`最舊（${this.settings.lineAuthor.coloringMaxAge} 或更早）`:\"最新\""
                 },
                 {
-                    "source": "`abcdef 作者名稱 ${a}`:\"invalid color\"",
-                    "target": "`abcdef 作者名稱 ${a}`:\"無效的顏色\""
+                    "source": "`abcdef 作者名稱 ${o}`:\"invalid color\"",
+                    "target": "`abcdef 作者名稱 ${o}`:\"無效的顏色\""
                 },
                 {
-                    "source": "`${i.asDays()} 天`:\"invalid!\"",
-                    "target": "`${i.asDays()} 天`:\"無效！\""
+                    "source": "`${r.asDays()} 天`:\"invalid!\"",
+                    "target": "`${r.asDays()} 天`:\"無效！\""
                 },
                 {
                     "source": "\"And \"+(e.files.length-500)+\" more files\"",
                     "target": "\"另有 \"+(e.files.length-500)+\" 個檔案\""
                 },
                 {
-                    "source": "`Open the developer console with ${Ye.Platform.isMacOS?\"CMD (⌘) + OPTION (⌥) + I\":\"CTRL + SHIFT + I\"}.`",
-                    "target": "`使用 ${Ye.Platform.isMacOS?\"CMD (⌘) + OPTION (⌥) + I\":\"CTRL + SHIFT + I\"} 開啟開發人員控制台。`"
+                    "source": "`Open the developer console with ${Qe.Platform.isMacOS?\"CMD (⌘) + OPTION (⌥) + I\":\"CTRL + SHIFT + I\"}.`",
+                    "target": "`使用 ${Qe.Platform.isMacOS?\"CMD (⌘) + OPTION (⌥) + I\":\"CTRL + SHIFT + I\"} 開啟開發人員控制台。`"
                 },
                 {
                     "source": "\"<div data-icon=\\\"file-clock\\\" aria-label=\\\"Open file at this commit\\\" class=\\\"clickable-icon\\\"></div>\"",
@@ -2542,8 +2514,156 @@
                     "target": "正在變基，點選以查看如何在終端機繼續或中止變基"
                 },
                 {
-                    "source": "`Git command timed out after ${h} second${h===1?\"\":\"s\"} without output. Check for pending authentication, a locked SSH agent, or an unreachable remote. Increase or disable the Git inactivity timeout in settings if needed.`",
-                    "target": "`Git 命令在 ${h} 秒內沒有輸出，已逾時。請檢查是否仍在等待驗證、SSH 代理程式是否鎖定，或遠端是否無法連線。必要時，可在設定中延長或停用 Git 無輸出逾時。`"
+                    "source": "`Git command timed out after ${p} second${p===1?\"\":\"s\"} without output. Check for pending authentication, a locked SSH agent, or an unreachable remote. Increase or disable the Git inactivity timeout in settings if needed.`",
+                    "target": "`Git 命令在 ${p} 秒內沒有輸出，已逾時。請檢查是否仍在等待驗證、SSH 代理程式是否鎖定，或遠端是否無法連線。必要時，可在設定中延長或停用 Git 無輸出逾時。`"
+                },
+                {
+                    "source": "\"Clone into the vault root\"",
+                    "target": "\"複製到 Obsidian 儲存庫根目錄\""
+                },
+                {
+                    "source": "\"Delete settings and clone\"",
+                    "target": "\"刪除設定並複製\""
+                },
+                {
+                    "source": "\"Leave blank for full history\"",
+                    "target": "\"留空即可複製完整歷史紀錄\""
+                },
+                {
+                    "source": "\"Clone depth must be a positive whole number.\"",
+                    "target": "\"複製深度必須是正整數。\""
+                },
+                {
+                    "source": "\"Automatic commit message\"",
+                    "target": "\"自動提交訊息\""
+                },
+                {
+                    "source": "\"Commit message\"",
+                    "target": "\"提交訊息\""
+                },
+                {
+                    "source": "`Changes to commit (${s})`",
+                    "target": "`即將提交的變更（${s}）`"
+                },
+                {
+                    "source": "`${this.stagedOutsideVault} staged file${this.stagedOutsideVault===1?\"\":\"s\"} outside the vault`",
+                    "target": "`另有 ${this.stagedOutsideVault} 個已暫存的檔案位於 Obsidian 儲存庫外`"
+                },
+                {
+                    "source": "\"Remote URL\"",
+                    "target": "\"遠端網址\""
+                },
+                {
+                    "source": "\"Destination folder\"",
+                    "target": "\"目的資料夾\""
+                },
+                {
+                    "source": "\"e.g. Projects/Notes\"",
+                    "target": "\"例如 Projects/Notes\""
+                },
+                {
+                    "source": "\"Clone depth\"",
+                    "target": "\"複製深度\""
+                },
+                {
+                    "source": "text:S||\"Choose an answer\"",
+                    "target": "text:S===\"Yes\"?\"是\":S===\"No\"?\"否\":S||\"請選擇\""
+                },
+                {
+                    "source": "\"Clone\"",
+                    "target": "\"複製\""
+                },
+                {
+                    "source": "\"Enter a vault-relative folder without '..'.\"",
+                    "target": "\"請輸入相對於 Obsidian 儲存庫根目錄的資料夾路徑，且不得包含「..」。\""
+                },
+                {
+                    "source": "\"Cannot pull because local and remote histories are unrelated. The remote may have been force-pushed after rewriting its history. Back up your local changes, then clone the remote repository into a new vault.\"",
+                    "target": "\"無法拉取，因為本機與遠端的提交歷史沒有共同祖先。遠端歷史可能已遭改寫並強制推送。請先備份本機變更，再將遠端儲存庫複製到新的 Obsidian 儲存庫。\""
+                },
+                {
+                    "source": "`Unsupported shell: ${i}. Supported shells: Bash, Zsh, Fish`",
+                    "target": "`不支援 ${i}。支援的 Shell 有 Bash、Zsh 和 Fish`"
+                },
+                {
+                    "source": "\"Shell import cancelled\"",
+                    "target": "\"已取消匯入 Shell 環境\""
+                },
+                {
+                    "source": "`Shell environment import timed out after ${r/1e3} seconds`",
+                    "target": "`匯入 Shell 環境時逾時，已等待 ${r/1e3} 秒`"
+                },
+                {
+                    "source": "`Could not start shell: ${i}`",
+                    "target": "`無法啟動 Shell「${i}」`"
+                },
+                {
+                    "source": "\"Shell environment import exceeded the output limit\"",
+                    "target": "\"匯入 Shell 環境時超出輸出上限\""
+                },
+                {
+                    "source": "`Shell environment import failed (${y!=null?y:E})`",
+                    "target": "`無法匯入 Shell 環境（${y!=null?y:E}）`"
+                },
+                {
+                    "source": "\"Shell did not return a valid environment\"",
+                    "target": "\"Shell 未傳回有效的環境變數\""
+                },
+                {
+                    "source": "\"Shell returned an empty environment\"",
+                    "target": "\"Shell 傳回的環境變數清單是空的\""
+                },
+                {
+                    "source": "\"Unknown shell error\"",
+                    "target": "\"發生未知的 Shell 錯誤\""
+                },
+                {
+                    "source": "`${a}. Using Obsidian's inherited environment for Git. You can disable Import shell environment in Git's Advanced settings.`",
+                    "target": "`${a}。Git 將改用 Obsidian 繼承的環境。你可以在 Git 的「進階」設定中停用「匯入 Shell 環境」。`"
+                },
+                {
+                    "source": "\"Git is unavailable. Check the Git executable and environment settings, then reload Git.\"",
+                    "target": "\"無法使用 Git。請檢查 Git 執行檔和環境設定，再重新載入 Git。\""
+                },
+                {
+                    "source": "`Cannot run Git executable '${this.plugin.localStorage.getGitPath()||\"git\"}' with the configured environment. Check Git's Advanced settings and reload.`",
+                    "target": "`目前的環境設定無法執行 Git 程式「${this.plugin.localStorage.getGitPath()||\"git\"}」。請檢查 Git 的「進階」設定，再重新載入 Git。`"
+                },
+                {
+                    "source": "\"Cannot run Git with the configured environment. Check Git's Advanced settings and reload.\"",
+                    "target": "\"目前的環境設定無法執行 Git。請檢查 Git 的「進階」設定，再重新載入 Git。\""
+                },
+                {
+                    "source": "\"Cannot find a Git repository at the configured location.\"",
+                    "target": "\"在指定位置找不到 Git 儲存庫。\""
+                },
+                {
+                    "source": "`Unexpected git rev-list count output: ${a}`",
+                    "target": "`git rev-list 傳回的提交數量不符合預期（${a}）`"
+                },
+                {
+                    "source": "`Diff: ${i}`",
+                    "target": "`差異比較（${i}）`"
+                },
+                {
+                    "source": "`Diff: ${i} ${r}`",
+                    "target": "`差異比較（${i}）${r}`"
+                },
+                {
+                    "source": "\" (Working Tree)\"",
+                    "target": "\"（工作目錄）\""
+                },
+                {
+                    "source": "\" (Index)\"",
+                    "target": "\"（索引）\""
+                },
+                {
+                    "source": "File without changes",
+                    "target": "檔案沒有變更"
+                },
+                {
+                    "source": "`${(y=e.count)!=null?y:\"\"} conflict(s) left`",
+                    "target": "`尚有 ${(y=e.count)!=null?y:\"\"} 個衝突`"
                 }
             ]
         },
