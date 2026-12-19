@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "quickadd",
-        "version": "2.35.1",
+        "version": "2.35.2",
         "title": "[zh-tw] QuickAdd",
         "description": "QuickAdd 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "2.35.1",
+        "supportedVersions": "2.35.2",
         "author": "Chico",
-        "updatedAt": 1797500149332
+        "updatedAt": 1797674751900
     },
     "dict": {
         "main.js": {
