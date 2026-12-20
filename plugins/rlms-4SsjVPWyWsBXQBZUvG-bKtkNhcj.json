@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-book-search-plugin",
-        "version": "0.7.5",
+        "version": "0.8.0",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.7.5",
+        "supportedVersions": "0.8.0",
         "author": "Chico",
-        "updatedAt": 1784807520000
+        "updatedAt": 1797777873566
     },
     "dict": {
         "main.js": {
@@ -342,208 +342,76 @@
                     "name": "text",
                     "source": "Search Book",
                     "target": "搜尋書籍"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "openlibrary (Global)",
+                    "target": "Open Library（全球）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Example: templates/template-file",
+                    "target": "範例：templates/template-file"
                 }
             ],
             "regex": [
-                {
-                    "source": "setName(\"Client ID\")",
-                    "target": "setName(\"用戶端 ID\")"
-                },
-                {
-                    "source": "setName(\"Client Secret\")",
-                    "target": "setName(\"用戶端密鑰\")"
-                },
-                {
-                    "source": "setName(\"New file location\")",
-                    "target": "setName(\"新檔案位置\")"
-                },
-                {
-                    "source": "setDesc(\"New book notes will be placed here.\")",
-                    "target": "setDesc(\"新書籍筆記會放在這裡。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"Example: folder1/folder2\")",
-                    "target": "setPlaceholder(\"範例：folder1/folder2\")"
-                },
-                {
-                    "source": "setName(\"New file name\")",
-                    "target": "setName(\"新檔案名稱\")"
-                },
-                {
-                    "source": "setDesc(\"Enter the file name format.\")",
-                    "target": "setDesc(\"輸入檔案名稱格式。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"Example: {{title}} - {{author}}\")",
-                    "target": "setPlaceholder(\"範例：{{title}} - {{author}}\")"
-                },
-                {
-                    "source": "setName(\"Template file\")",
-                    "target": "setName(\"範本檔案\")"
-                },
-                {
-                    "source": "setName(\"Service Provider\")",
-                    "target": "setName(\"服務提供者\")"
-                },
-                {
-                    "source": "setDesc(\"Choose the service provider you want to use to search your books.\")",
-                    "target": "setDesc(\"選擇要用來搜尋書籍的服務提供者。\")"
-                },
-                {
-                    "source": "setName(\"Preferred locale\")",
-                    "target": "setName(\"偏好區域設定\")"
-                },
-                {
-                    "source": "setDesc(\"Sets the preferred locale to use when searching for books.\")",
-                    "target": "setDesc(\"設定搜尋書籍時使用的偏好區域設定。\")"
-                },
-                {
-                    "source": "setName(\"Open New Book Note\")",
-                    "target": "setName(\"開啟新書籍筆記\")"
-                },
-                {
-                    "source": "setDesc(\"Enable or disable the automatic opening of the note on creation.\")",
-                    "target": "setDesc(\"啟用或停用建立時自動開啟筆記。\")"
-                },
-                {
-                    "source": "setName(\"Show Cover Images in Search\")",
-                    "target": "setName(\"在搜尋中顯示封面圖片\")"
-                },
-                {
-                    "source": "setDesc(\"Toggle to show or hide cover images in the search results.\")",
-                    "target": "setDesc(\"切換是否在搜尋結果中顯示封面圖片。\")"
-                },
-                {
-                    "source": "setName(\"Ask for Locale\")",
-                    "target": "setName(\"詢問區域設定\")"
-                },
-                {
-                    "source": "setDesc(\"Toggle to enable or disable asking for the locale every time a search is made.\")",
-                    "target": "setDesc(\"切換是否在每次搜尋時詢問區域設定。\")"
-                },
-                {
-                    "source": "setName(\"Enable Cover Image Edge Curl Effect\")",
-                    "target": "setName(\"啟用封面圖片頁角捲曲效果\")"
-                },
-                {
-                    "source": "setDesc(\"Toggle to show or hide page curl effect in cover images.\")",
-                    "target": "setDesc(\"切換是否在封面圖片中顯示頁角捲曲效果。\")"
-                },
-                {
-                    "source": "setName(\"Enable Cover Image Save\")",
-                    "target": "setName(\"啟用封面圖片儲存\")"
-                },
-                {
-                    "source": "setDesc(\"Toggle to enable or disable saving cover images in notes.\")",
-                    "target": "setDesc(\"切換是否在筆記中儲存封面圖片。\")"
-                },
-                {
-                    "source": "setName(\"Cover Image Path\")",
-                    "target": "setName(\"封面圖片路徑\")"
-                },
-                {
-                    "source": "setDesc(\"Specify the path where cover images should be saved.\")",
-                    "target": "setDesc(\"指定封面圖片的儲存路徑。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"Enter the path (e.g., Images/Covers)\")",
-                    "target": "setPlaceholder(\"輸入路徑（例如 Images/Covers）\")"
-                },
-                {
-                    "source": "setName(\"Description About Google API Settings\")",
-                    "target": "setName(\"關於 Google API 設定的說明\")"
-                },
-                {
-                    "source": "setDesc(\"**WARNING** please use this field after you must understand Google Cloud API, such as API key security.\")",
-                    "target": "setDesc(\"**警告** 請在了解 Google Cloud API（例如 API 金鑰安全性）後再使用此欄位。\")"
-                },
-                {
-                    "source": "setName(\"Status Check\")",
-                    "target": "setName(\"狀態檢查\")"
-                },
-                {
-                    "source": "setDesc(\"check whether API key is saved. It does not guarantee that the API key is valid or invalid.\")",
-                    "target": "setDesc(\"檢查 API 金鑰是否已儲存。這不保證 API 金鑰有效或無效。\")"
-                },
-                {
-                    "source": "setButtonText(\"API Check\")",
-                    "target": "setButtonText(\"檢查 API\")"
-                },
-                {
-                    "source": "Notice(\"API key exist.\")",
-                    "target": "Notice(\"API 金鑰已存在。\")"
-                },
-                {
-                    "source": "Notice(\"API key does not exist.\")",
-                    "target": "Notice(\"API 金鑰不存在。\")"
-                },
-                {
-                    "source": "setName(\"Set API Key\")",
-                    "target": "setName(\"設定 API 金鑰\")"
-                },
-                {
-                    "source": "setButtonText(\"Save Key\")",
-                    "target": "setButtonText(\"儲存金鑰\")"
-                },
-                {
-                    "source": "Notice(\"API key Saved\")",
-                    "target": "Notice(\"API 金鑰已儲存\")"
-                },
-                {
-                    "source": "Notice(\"No query entered.\")",
-                    "target": "Notice(\"尚未輸入查詢。\")"
-                },
                 {
                     "source": "Notice(`No results found for \"${this.query}\"`)",
                     "target": "Notice(`找不到「${this.query}」的搜尋結果`)"
                 },
                 {
-                    "source": "setPlaceholder(\"Search by keyword or ISBN\")",
-                    "target": "setPlaceholder(\"依關鍵字或 ISBN 搜尋\")"
+                    "source": "createHeader(\"General Settings\"",
+                    "target": "createHeader(\"一般設定\""
                 },
                 {
-                    "source": "setName(\"Locale\")",
-                    "target": "setName(\"區域設定\")"
+                    "source": "createHeader(\"Google API Settings\"",
+                    "target": "createHeader(\"Google API 設定\""
                 },
                 {
-                    "source": "error(\"Error downloading or saving image:\",n),\"\"}}async insertMetadata(){try{let e=this.app.workspace.getActiveViewOfType(oe.MarkdownView);if(!e){console.warn(\"Can not find an active markdown view\")",
-                    "target": "error(\"下載或儲存圖片時發生錯誤：\",n),\"\"}}async insertMetadata(){try{let e=this.app.workspace.getActiveViewOfType(oe.MarkdownView);if(!e){console.warn(\"找不到作用中的 Markdown 檢視\")"
+                    "source": "SEARCH_BUTTON_TEXT=\"Search\"",
+                    "target": "SEARCH_BUTTON_TEXT=\"搜尋\""
                 },
                 {
-                    "source": "text:\"Service Provider Setting\"",
-                    "target": "text:\"服務提供者設定\""
+                    "source": "REQUESTING_BUTTON_TEXT=\"Requesting...\"",
+                    "target": "REQUESTING_BUTTON_TEXT=\"搜尋中…\""
                 },
                 {
-                    "source": "text:\"reference\"",
-                    "target": "text:\"參考\""
+                    "source": "} (Default Locale)`",
+                    "target": "}（預設區域設定）`"
                 },
                 {
-                    "source": "text:\"Files will be available as templates.\"",
-                    "target": "text:\"檔案將作為範本提供。\""
+                    "source": "alt:`Cover Image for ${t.title}`",
+                    "target": "alt:`《${t.title}》的封面`"
                 },
                 {
-                    "source": "text:\"Example Template\"",
-                    "target": "text:\"範例範本\""
+                    "source": "`, p${t.totalPage}`",
+                    "target": "`，共 ${t.totalPage} 頁`"
                 },
                 {
-                    "source": "text:\"Set your Books API key.\"",
-                    "target": "text:\"設定圖書 API 金鑰。\""
+                    "source": "Error(\"Unsupported service provider.\")",
+                    "target": "Error(\"不支援此服務提供者。\")"
                 },
                 {
-                    "source": "text:\"For security reason, saved API key is not shown in this textarea after saved.\"",
-                    "target": "text:\"基於安全原因，已儲存的 API 金鑰在儲存後不會顯示於此文字區域。\""
+                    "source": "\"네이버 개발자센터에서 \\\"Client ID\\\"와 \\\"Client Secret\\\"를 발급받아 설정해주세요.\"",
+                    "target": "\"請至 Naver 開發人員中心申請用戶端 ID 和用戶端密鑰，並在設定中填入。\""
                 },
                 {
-                    "source": "text:\"Search Book\"",
-                    "target": "text:\"搜尋書籍\""
+                    "source": "Notice(\"Failed to read the daily note template\")",
+                    "target": "Notice(\"無法讀取每日筆記範本。\")"
                 },
                 {
-                    "source": "name:\"Create new book note\"",
-                    "target": "name:\"建立新的書籍筆記\""
+                    "source": "Error(\"Bad template syntax\")",
+                    "target": "Error(\"範本語法有誤。\")"
                 },
                 {
-                    "source": "name:\"Insert the metadata\"",
-                    "target": "name:\"插入中繼資料\""
+                    "source": "Error(`Request failed, status ${n.status}`)",
+                    "target": "Error(`請求失敗，狀態碼為 ${n.status}。`)"
+                },
+                {
+                    "source": "Error(`Failed to download image: ${n.status}`)",
+                    "target": "Error(`無法下載圖片，狀態碼為 ${n.status}。`)"
                 }
             ]
         },
