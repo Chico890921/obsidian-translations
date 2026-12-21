@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "codeblock-customizer",
-        "version": "1.5.2",
+        "version": "1.5.3",
         "title": "[zh-tw] Codeblock Customizer",
         "description": "Codeblock Customizer 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "1.5.2",
+        "supportedVersions": "1.5.3",
         "author": "Chico",
-        "updatedAt": 1796660586457
+        "updatedAt": 1797885845425
     },
     "dict": {
         "main.js": {
@@ -287,7 +287,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Overwrite the default \"Collapsed Code\" text in the header, when the file parameter is not defined.",
-                    "target": "未定義 file 參數時，覆寫標題列中的預設「Collapsed Code」文字。"
+                    "target": "未指定 `file` 參數時，以自訂文字取代標題列預設的「已收合的程式碼」。"
                 },
                 {
                     "type": "CallExpression",
@@ -1624,12 +1624,6 @@
                 {
                     "type": "ObjectProperty",
                     "name": "text",
-                    "source": "Codeblock Customizer Settings",
-                    "target": "Codeblock Customizer 設定"
-                },
-                {
-                    "type": "ObjectProperty",
-                    "name": "text",
                     "source": "No matching settings found.",
                     "target": "找不到相符設定。"
                 },
@@ -1785,12 +1779,6 @@
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setTooltip",
-                    "source": "Remove override for ${i}",
-                    "target": "移除 ${i} 的覆寫設定"
-                },
-                {
-                    "type": "CallExpression",
                     "name": "setDesc",
                     "source": "If enabled, the active tab for each group will be remembered based on the options below.",
                     "target": "啟用後，會根據下方選項記住每個群組的作用中分頁。"
@@ -1852,8 +1840,8 @@
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
-                    "source": "If enabled, code blocks longer than a specified number of lines will be semi-folded when a note is opened.",
-                    "target": "啟用後，開啟筆記時會自動半收合超過指定行數的程式碼區塊。"
+                    "source": "If enabled, code blocks longer than a specified number of lines will be semi-folded when a note is opened. Only applies to code blocks which have a header, e.g. with `file` or `title`, or if the language/icon is always displayed.",
+                    "target": "啟用後，開啟筆記時會自動半收合超過指定行數的程式碼區塊。這項設定只適用於有標題列的區塊，例如已指定 `file` 或 `title`，或已設定為一律顯示語言或圖示的區塊。"
                 },
                 {
                     "type": "CallExpression",
@@ -1876,18 +1864,6 @@
                 {
                     "type": "CallExpression",
                     "name": "Notice",
-                    "source": "Error: Could not create snapshot. ${c.message||c}",
-                    "target": "錯誤：無法建立快照。${c.message||c}"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Removed color \"${e}\".",
-                    "target": "已移除顏色「${e}」。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
                     "source": "Default themes restored to their original state!",
                     "target": "預設主題已還原為原始狀態！"
                 },
@@ -1906,26 +1882,8 @@
                 {
                     "type": "CallExpression",
                     "name": "Notice",
-                    "source": "Syntax theme \"${i}\" updated.",
-                    "target": "語法主題「${i}」已更新。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Syntax theme \"${i}\" restored to defaults.",
-                    "target": "語法主題「${i}」已還原為預設值。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
                     "source": "You cannot delete built-in syntax themes.",
                     "target": "無法刪除內建語法主題。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Syntax theme \"${i}\" deleted.",
-                    "target": "語法主題「${i}」已刪除。"
                 },
                 {
                     "type": "CallExpression",
@@ -1942,36 +1900,6 @@
                 {
                     "type": "CallExpression",
                     "name": "Notice",
-                    "source": "Syntax theme \"${s}\" updated.",
-                    "target": "語法主題「${s}」已更新。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Syntax theme \"${s}\" saved.",
-                    "target": "語法主題「${s}」已儲存。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Language \"${r}\" already has a syntax theme assigned. Remove it first to change.",
-                    "target": "語言「${r}」已指定語法主題。請先移除後再變更。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Theme \"${this.plugin.settings.ThemeName}\" updated successfully!",
-                    "target": "主題「${this.plugin.settings.ThemeName}」已成功更新！"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Theme \"${this.plugin.settings.ThemeName}\" restored to its original state!",
-                    "target": "主題「${this.plugin.settings.ThemeName}」已還原為原始狀態！"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
                     "source": "Select a theme first to delete",
                     "target": "請先選擇要刪除的主題"
                 },
@@ -1984,12 +1912,6 @@
                 {
                     "type": "CallExpression",
                     "name": "Notice",
-                    "source": "Theme \"${this.plugin.settings.ThemeName}\" deleted successfully!",
-                    "target": "主題「${this.plugin.settings.ThemeName}」已成功刪除！"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
                     "source": "Set a name for your theme!",
                     "target": "請設定主題名稱！"
                 },
@@ -1998,18 +1920,6 @@
                     "name": "Notice",
                     "source": "You can't overwrite default themes",
                     "target": "不能覆寫預設主題"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Theme \"${this.plugin.settings.newThemeName}\" updated successfully!",
-                    "target": "主題「${this.plugin.settings.newThemeName}」已成功更新！"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "Notice",
-                    "source": "Theme \"${this.plugin.settings.newThemeName}\" saved successfully!",
-                    "target": "主題「${this.plugin.settings.newThemeName}」已成功儲存！"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2422,32 +2332,24 @@
             ],
             "regex": [
                 {
-                    "source": "Notice(`Invalid regex \"${i}\" in ${Xi}: ${String(e)}`)",
-                    "target": "Notice(`regex 無效 \"${i}\" in ${Xi}: ${String(e)}`)"
+                    "source": "Notice(`Invalid regex \"${i}\" in ${sn}: ${String(e)}`)",
+                    "target": "Notice(`regex 無效 \"${i}\" in ${sn}: ${String(e)}`)"
                 },
                 {
-                    "source": "Notice(`Failed to read ${Xi}: ${String(r)}`)",
-                    "target": "Notice(`讀取失敗 ${Xi}: ${String(r)}`)"
+                    "source": "Notice(`Failed to read ${sn}: ${String(r)}`)",
+                    "target": "Notice(`無法讀取 ${sn}。${String(r)}`)"
                 },
                 {
-                    "source": "Notice(`Invalid JSON in ${Xi}: ${String(r)}`)",
-                    "target": "Notice(`JSON 無效： ${Xi}: ${String(r)}`)"
+                    "source": "Notice(`Invalid JSON in ${sn}: ${String(r)}`)",
+                    "target": "Notice(`${sn} 的 JSON 格式無效。${String(r)}`)"
                 },
                 {
                     "source": "Notice(`Failed to parse language \"${r}\": ${String(a)}`)",
-                    "target": "Notice(`語言解析失敗 \"${r}\": ${String(a)}`)"
+                    "target": "Notice(`無法解析語言「${r}」。${String(a)}`)"
                 },
                 {
                     "source": "Notice(`Failed to register language \"${t}\": ${String(o)}`)",
-                    "target": "Notice(`語言註冊失敗 \"${t}\": ${String(o)}`)"
-                },
-                {
-                    "source": "Notice(\"Copied to your clipboard\")",
-                    "target": "Notice(\"已複製到剪貼簿\")"
-                },
-                {
-                    "source": "Notice(\"Could not copy to your clipboard\")",
-                    "target": "Notice(\"無法複製到剪貼簿\")"
+                    "target": "Notice(`無法註冊語言「${t}」。${String(o)}`)"
                 },
                 {
                     "source": "error(`File not found: ${t}`)",
@@ -2456,22 +2358,6 @@
                 {
                     "source": "error(`Error reading file: ${r instanceof Error?r.message:String(r)}`)",
                     "target": "error(`讀取檔案時發生錯誤： ${r instanceof Error?r.message:String(r)}`)"
-                },
-                {
-                    "source": "Notice(\"Snapshot copied to clipboard!\")",
-                    "target": "Notice(\"快照已複製到剪貼簿！\")"
-                },
-                {
-                    "source": "setTooltip(\"restore default color\")",
-                    "target": "setTooltip(\"還原預設顏色\")"
-                },
-                {
-                    "source": "setTooltip(\"Delete color\")",
-                    "target": "setTooltip(\"刪除顏色\")"
-                },
-                {
-                    "source": "setName(\"Select color to set\")",
-                    "target": "setName(\"選擇要設定的顏色\")"
                 },
                 {
                     "source": "setDesc(`Select which color you would like to set for ${o.settings.languageSpecificLanguageName} specifically.`)",
@@ -2483,83 +2369,11 @@
                 },
                 {
                     "source": "Notice(`${l} is already defined for code block language \"${t}\"`)",
-                    "target": "Notice(`${l} 已為程式碼區塊語言定義 \"${t}\"`)"
-                },
-                {
-                    "source": "error(\"Selected color not found.\")",
-                    "target": "error(\"找不到選取的顏色。\")"
+                    "target": "Notice(`${l} 已在程式碼區塊語言「${t}」中定義。`)"
                 },
                 {
                     "source": "setTooltip(`Delete all language specific colors for code block language ${t}`)",
-                    "target": "setTooltip(`刪除程式碼區塊語言的所有語言專用顏色 ${t}`)"
-                },
-                {
-                    "source": "setName(\"Enable plugin in source mode\")",
-                    "target": "setName(\"在原始碼模式中啟用插件\")"
-                },
-                {
-                    "source": "setDesc(\"By default the plugin is disabled in source mode. You can enable it in source mode as well using this toggle.\")",
-                    "target": "setDesc(\"預設情況下，此插件在原始碼模式中停用。你也可以使用此開關在原始碼模式中啟用它。\")"
-                },
-                {
-                    "source": "setName(\"Exclude languages\")",
-                    "target": "setName(\"排除語言\")"
-                },
-                {
-                    "source": "setDesc(\"Define languages, separated by a comma, to which the plugin should not apply. You can use a wildcard (*) either at the beginning, or at the end. For example: ad-* will exclude codeblocks where the language starts with ad- e.g.: ad-info, ad-error etc.\")",
-                    "target": "setDesc(\"定義此插件不應套用的語言，請以逗號分隔。你可以在開頭或結尾使用萬用字元 (*)。例如：ad-* 會排除語言以 ad- 開頭的程式碼區塊，例如 ad-info、ad-error 等。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. dataview, python etc.\")",
-                    "target": "setPlaceholder(\"例如 dataview、python 等\")"
-                },
-                {
-                    "source": "setName(\"Enable print to PDF\")",
-                    "target": "setName(\"啟用列印為 PDF\")"
-                },
-                {
-                    "source": "setName(\"Force current color mode use\")",
-                    "target": "setName(\"強制使用目前色彩模式\")"
-                },
-                {
-                    "source": "setName(\"Avoid page breaks in code blocks\")",
-                    "target": "setName(\"避免程式碼區塊分頁\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the plugin will try to prevent code blocks from being split across multiple pages when printing.\")",
-                    "target": "setDesc(\"啟用後，列印時插件會嘗試避免程式碼區塊被分割到多個頁面。\")"
-                },
-                {
-                    "source": "setName(\"Expand all code blocks during printing\")",
-                    "target": "setName(\"列印時展開所有程式碼區塊\")"
-                },
-                {
-                    "source": "setDesc('If enabled, all collapsed code blocks specified by the \"fold\" parameter will be expanded when printing. This results in the printed document containing expanded code blocks where \"fold\" was used.')",
-                    "target": "setDesc('啟用後，列印時所有由「fold」參數指定為收合的程式碼區塊都會展開。這會讓列印文件中使用「fold」的程式碼區塊以展開狀態呈現。')"
-                },
-                {
-                    "source": "setName(\"Print annotations as raw comments\")",
-                    "target": "setName(\"將註記列印為原始註解\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, annotations will be printed as visible code comments instead of rendered icons.\")",
-                    "target": "setDesc(\"啟用後，註記會以可見程式碼註解列印，而不是渲染為圖示。\")"
-                },
-                {
-                    "source": "setName(\"Add language override\")",
-                    "target": "setName(\"新增語言覆寫\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. python\")",
-                    "target": "setPlaceholder(\"例如 python\")"
-                },
-                {
-                    "source": "setTooltip(\"Add language override\")",
-                    "target": "setTooltip(\"新增語言覆寫\")"
-                },
-                {
-                    "source": "Notice(\"Enter a language name.\")",
-                    "target": "Notice(\"請輸入語言名稱。\")"
+                    "target": "setTooltip(`刪除程式碼區塊語言 ${t} 的所有專用顏色`)"
                 },
                 {
                     "source": "setText(`Editing: ${e}`)",
@@ -2568,206 +2382,6 @@
                 {
                     "source": "setTooltip(`Add color for ${g}`)",
                     "target": "setTooltip(`新增 color for ${g}`)"
-                },
-                {
-                    "source": "setName(\"Enable editor active line highlight\")",
-                    "target": "setName(\"啟用編輯器作用中行醒目提示\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, you can set the color for the active line (including codeblocks).\")",
-                    "target": "setDesc(\"啟用後，你可以設定作用中行的顏色（包含程式碼區塊）。\")"
-                },
-                {
-                    "source": "setName(\"Use PrismJS syntax highlighting in editor mode\")",
-                    "target": "setName(\"在編輯器模式使用 PrismJS 語法醒目提示\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, editor mode will use PrismJS for syntax highlighting instead of CodeMirror's built-in highlighting. This makes editor mode syntax highlighting match reading mode syntax highlighting.\")",
-                    "target": "setDesc(\"啟用後，編輯器模式會使用 PrismJS 進行語法醒目提示，而不是 CodeMirror 內建的醒目提示。這會讓編輯器模式的語法醒目提示與閱讀模式一致。\")"
-                },
-                {
-                    "source": "setText(\"Experimental: This feature is still being tested. Please report any issues you encounter.\")",
-                    "target": "setText(\"實驗性：此功能仍在測試中。若遇到任何問題，請回報。\")"
-                },
-                {
-                    "source": "setName(\"Enable line numbers\")",
-                    "target": "setName(\"啟用行號\")"
-                },
-                {
-                    "source": "setName(\"Show indentation lines in reading view\")",
-                    "target": "setName(\"在閱讀檢視顯示縮排行\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, indentation lines will be shown in reading view.\")",
-                    "target": "setDesc(\"啟用後，閱讀檢視會顯示縮排行。\")"
-                },
-                {
-                    "source": "setName(\"Unwrap code\")",
-                    "target": "setName(\"取消程式碼換行\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the code will be unwrapped in reading view and editing view.\")",
-                    "target": "setDesc(\"啟用後，閱讀與編輯檢視中的程式碼都不會自動換行。\")"
-                },
-                {
-                    "source": "setName(\"Line number jump separator style\")",
-                    "target": "setName(\"行號跳躍分隔線樣式\")"
-                },
-                {
-                    "source": "setDesc(\"Select the style of the separator line shown when line number jumps are used.\")",
-                    "target": "setDesc(\"選擇使用行號跳躍時顯示的分隔線樣式。\")"
-                },
-                {
-                    "source": "setName(\"Hidden lines style\")",
-                    "target": "setName(\"隱藏行樣式\")"
-                },
-                {
-                    "source": "setDesc(\"Select the style of the separator line shown when code lines are hidden.\")",
-                    "target": "setDesc(\"選擇隱藏程式碼行時顯示的分隔線樣式。\")"
-                },
-                {
-                    "source": "setName(\"Highlight gutter\")",
-                    "target": "setName(\"醒目提示 gutter\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, highlighted lines will also highlight the gutter (line number), not just the line.\")",
-                    "target": "setDesc(\"啟用後，醒目提示行時也會醒目提示 gutter（行號），而不只是行本身。\")"
-                },
-                {
-                    "source": "setName(\"Highlight active line number\")",
-                    "target": "setName(\"醒目提示作用中行號\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the active line number will be highlighted with a separate color.\")",
-                    "target": "setDesc(\"啟用後，作用中行號會以獨立顏色醒目提示。\")"
-                },
-                {
-                    "source": "setName(\"Header bold text\")",
-                    "target": "setName(\"標題粗體文字\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the header text will be set to bold.\")",
-                    "target": "setDesc(\"啟用後，標題文字會設為粗體。\")"
-                },
-                {
-                    "source": "setName(\"Header italic text\")",
-                    "target": "setName(\"標題斜體文字\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the header text will be set to italic.\")",
-                    "target": "setDesc(\"啟用後，標題文字會設為斜體。\")"
-                },
-                {
-                    "source": "setName(\"Disable folding for code blocks without `fold` or `unfold` specified\")",
-                    "target": "setName(\"未指定 `fold` 或 `unfold` 的程式碼區塊停用收合\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, code blocks without `fold` or `unfold` specified will not collapse when clicking the header.\")",
-                    "target": "setDesc(\"啟用後，未指定 `fold` 或 `unfold` 的程式碼區塊，在點擊標題列時不會收合。\")"
-                },
-                {
-                    "source": "setName(\"Collapse icon position\")",
-                    "target": "setName(\"收合圖示位置\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled a collapse icon will be displayed in the header. Select the position of the collapse icon.\")",
-                    "target": "setDesc(\"啟用後，標題列會顯示收合圖示。請選擇收合圖示的位置。\")"
-                },
-                {
-                    "source": "setName(\"Collapse icon style\")",
-                    "target": "setName(\"收合圖示樣式\")"
-                },
-                {
-                    "source": "setDesc(\"Select the style of the collapse icon.\")",
-                    "target": "setDesc(\"選擇收合圖示的樣式。\")"
-                },
-                {
-                    "source": "setName(\"Collapsed code text\")",
-                    "target": "setName(\"收合程式碼文字\")"
-                },
-                {
-                    "source": "setDesc('Overwrite the default \"Collapsed Code\" text in the header, when the file parameter is not defined.')",
-                    "target": "setDesc('未定義 file 參數時，覆寫標題列中的預設「Collapsed Code」文字。')"
-                },
-                {
-                    "source": "setName(\"Display codeblock language (if language is defined)\")",
-                    "target": "setName(\"顯示程式碼區塊語言（若有定義）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the codeblock language will be displayed in the header.\")",
-                    "target": "setDesc(\"啟用後，程式碼區塊語言會顯示在標題列中。\")"
-                },
-                {
-                    "source": "setName(\"Bold text\")",
-                    "target": "setName(\"粗體文字\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the codeblock language text will be set to bold.\")",
-                    "target": "setDesc(\"啟用後，程式碼區塊語言文字會設為粗體。\")"
-                },
-                {
-                    "source": "setName(\"Italic text\")",
-                    "target": "setName(\"斜體文字\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the codeblock language text will be set to italic.\")",
-                    "target": "setDesc(\"啟用後，程式碼區塊語言文字會設為斜體。\")"
-                },
-                {
-                    "source": "setName(\"Always display codeblock language\")",
-                    "target": "setName(\"永遠顯示程式碼區塊語言\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the codeblock language will always be displayed (if a language is defined), even if the `file` parameter is not specified.\")",
-                    "target": "setDesc(\"啟用後，只要有定義語言，即使未指定 `file` 參數，也會永遠顯示程式碼區塊語言。\")"
-                },
-                {
-                    "source": "setName(\"Display codeblock language icon (if available)\")",
-                    "target": "setName(\"顯示程式碼區塊語言圖示（若可用）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the codeblock language icon will be displayed in the header.\")",
-                    "target": "setDesc(\"啟用後，程式碼區塊語言圖示會顯示在標題列中。\")"
-                },
-                {
-                    "source": "setName(\"Always display codeblock language icon (if available)\")",
-                    "target": "setName(\"永遠顯示程式碼區塊語言圖示（若可用）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the codeblock language icon will always be displayed (if a language is defined and it has an icon), even if the `file` parameter is not specified.\")",
-                    "target": "setDesc(\"啟用後，只要有定義語言且有對應圖示，即使未指定 `file` 參數，也會永遠顯示程式碼區塊語言圖示。\")"
-                },
-                {
-                    "source": "setName(\"Convert all comments to annotations\")",
-                    "target": "setName(\"將所有註解轉換為註記\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, every comment in a code block will be styled as a `note` annotation, even without the `[!note]` syntax. \")",
-                    "target": "setDesc(\"啟用後，程式碼區塊中的每個註解都會被樣式化為 `note` 註記，即使沒有 `[!note]` 語法也一樣。\")"
-                },
-                {
-                    "source": "setName(\"Exclude annotations from copying\")",
-                    "target": "setName(\"複製時排除註記\")"
-                },
-                {
-                    "source": "setDesc(\"Enable to exclude annotation comments (e.g., // [!note] ...) when using the copy code button. Regular comments will always be copied.\")",
-                    "target": "setDesc(\"啟用後，使用複製程式碼按鈕時會排除註記註解（例如 // [!note] ...）。一般註解仍會一律複製。\")"
-                },
-                {
-                    "source": "setName(\"Add languages to set colors\")",
-                    "target": "setName(\"新增要設定顏色的語言\")"
-                },
-                {
-                    "source": "setDesc('Add a language, to set the colors for this specific language. If you want to set colors for code blocks without a language, add \"nolang\" as a language.')",
-                    "target": "setDesc('新增語言，以便為該特定語言設定顏色。如果想設定沒有語言的程式碼區塊顏色，請新增「nolang」作為語言。')"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. cpp, csharp\")",
-                    "target": "setPlaceholder(\"例如 cpp、csharp\")"
-                },
-                {
-                    "source": "Notice(\"Please enter a language name.\")",
-                    "target": "Notice(\"請輸入語言名稱。\")"
                 },
                 {
                     "source": "Notice(`A language with the name \"${this.plugin.settings.languageSpecificLanguageName}\" already exists.`)",
@@ -2782,356 +2396,24 @@
                     "target": "Notice(`\"${this.plugin.settings.languageSpecificLanguageName}\" 不是有效的語言名稱。`)"
                 },
                 {
-                    "source": "setName(\"Code block border styling position\")",
-                    "target": "setName(\"程式碼區塊邊框樣式位置\")"
-                },
-                {
-                    "source": "setDesc(\"Select on which side the border should be displayed.\")",
-                    "target": "setDesc(\"選擇邊框應顯示在哪一側。\")"
-                },
-                {
-                    "source": "setName(\"Enable click-to-copy for inline code\")",
-                    "target": "setName(\"啟用行內程式碼點擊複製\")"
-                },
-                {
-                    "source": "setDesc(\"Allows you to copy inline code by clicking on it while holding a modifier key.\")",
-                    "target": "setDesc(\"允許你按住輔助鍵並點擊行內程式碼來複製。\")"
-                },
-                {
-                    "source": "setName(\"Modifier key for copy\")",
-                    "target": "setName(\"複製用輔助鍵\")"
-                },
-                {
-                    "source": "setDesc(\"Select the key to hold while clicking to copy.\")",
-                    "target": "setDesc(\"選擇點擊複製時要按住的按鍵。\")"
-                },
-                {
-                    "source": "setName(\"Enable inline code syntax highlighting\")",
-                    "target": "setName(\"啟用行內程式碼語法醒目提示\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, syntax highlighting will be added to inline code (if specified).\")",
-                    "target": "setDesc(\"啟用後，會為行內程式碼加入語法醒目提示（若有指定）。\")"
-                },
-                {
-                    "source": "setName(\"Show icons for syntax highlighted inline code (if available)\")",
-                    "target": "setName(\"顯示語法醒目提示行內程式碼的圖示（若可用）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, icons will be shown for syntax highlighted inline code.\")",
-                    "target": "setDesc(\"啟用後，會為語法醒目提示的行內程式碼顯示圖示。\")"
-                },
-                {
-                    "source": "setName(\"Enable inline code styling\")",
-                    "target": "setName(\"啟用行內程式碼樣式\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the background color, text color, and text styles of inline code can be customized.\")",
-                    "target": "setDesc(\"啟用後，可以自訂行內程式碼的背景顏色、文字顏色與文字樣式。\")"
-                },
-                {
-                    "source": "setName(\"Enable codeblock active line highlight\")",
-                    "target": "setName(\"啟用程式碼區塊作用中行醒目提示\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, you can set the color for the active line inside codeblocks only.\")",
-                    "target": "setDesc(\"啟用後，你可以只設定程式碼區塊內作用中行的顏色。\")"
-                },
-                {
-                    "source": "setName(\"Enable bracket highlight for matching brackets\")",
-                    "target": "setName(\"啟用相符括號醒目提示\")"
-                },
-                {
-                    "source": "setDesc(\"Highlights a bracket and its matching pair when you click next to one.\")",
-                    "target": "setDesc(\"點擊括號旁邊時，醒目提示該括號及其配對。\")"
-                },
-                {
-                    "source": "setName(\"Enable bracket highlight for non matching brackets\")",
-                    "target": "setName(\"啟用不相符括號醒目提示\")"
-                },
-                {
-                    "source": "setDesc('If you click next to a bracket, and it doesn\\'t have a corresponding pair, or the pair does not match the opening/closing bracket (e.g: `print(\"hello\"]` ), they will be highlighted.')",
-                    "target": "setDesc('如果你點擊括號旁邊，而它沒有對應的配對，或配對不符合開啟/關閉括號（例如：`print(\"hello\"]`），它們會被醒目提示。')"
-                },
-                {
-                    "source": "setName(\"Enable selection matching\")",
-                    "target": "setName(\"啟用選取內容比對\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, all occurrences of the selected text will be highlighted for easy identification.\")",
-                    "target": "setDesc(\"啟用後，選取文字的所有出現位置都會醒目提示，方便辨識。\")"
-                },
-                {
-                    "source": "setName(\"Line separator\")",
-                    "target": "setName(\"行分隔符\")"
-                },
-                {
-                    "source": "setDesc(\"Override the default line separator `|` globally for text highlighting. You can also specify it for specific code blocks using the `lsep` parameter. The separator can only be one character long!\")",
-                    "target": "setDesc(\"全域覆寫文字醒目提示使用的預設行分隔符 `|`。你也可以用 `lsep` 參數為特定程式碼區塊指定。分隔符只能是一個字元！\")"
-                },
-                {
-                    "source": "setName(\"Text separator\")",
-                    "target": "setName(\"文字分隔符\")"
-                },
-                {
-                    "source": "setDesc(\"Override the default text separator `:` globally for text highlighting. You can also specify it for specific code blocks using the `tsep` parameter. The separator can only be one character long!\")",
-                    "target": "setDesc(\"全域覆寫文字醒目提示使用的預設文字分隔符 `:`。你也可以用 `tsep` 參數為特定程式碼區塊指定。分隔符只能是一個字元！\")"
-                },
-                {
-                    "source": "setName(\"Add alternative highlight color\")",
-                    "target": "setName(\"新增替代醒目提示顏色\")"
-                },
-                {
-                    "source": "setDesc(\"Define a name, by which you will reference the color. You can set the color itself after adding it to the list.\")",
-                    "target": "setDesc(\"定義用來引用此顏色的名稱。新增到清單後即可設定顏色本身。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. error, warn\")",
-                    "target": "setPlaceholder(\"例如 error、warn\")"
-                },
-                {
-                    "source": "Notice(\"Please enter a color name.\")",
-                    "target": "Notice(\"請輸入顏色名稱。\")"
-                },
-                {
                     "source": "Notice(`\"${this.plugin.settings.alternateHighlightColorName}\" is not a valid color name.`)",
                     "target": "Notice(`\"${this.plugin.settings.alternateHighlightColorName}\" 不是有效的顏色名稱。`)"
                 },
                 {
-                    "source": "Notice(\"You cannot override the default hl parameter.\")",
-                    "target": "Notice(\"你不能覆寫預設的 hl 參數。\")"
-                },
-                {
-                    "source": "Notice(\"You cannot override the fold parameter.\")",
-                    "target": "Notice(\"你不能覆寫 fold 參數。\")"
-                },
-                {
                     "source": "Notice(`A color with the name \"${this.plugin.settings.alternateHighlightColorName}\" already exists.`)",
-                    "target": "Notice(`名稱為 \"${this.plugin.settings.alternateHighlightColorName}\" 的語言已存在。`)"
+                    "target": "Notice(`名為「${this.plugin.settings.alternateHighlightColorName}」的顏色已存在。`)"
                 },
                 {
                     "source": "Notice(`Added color \"${this.plugin.settings.alternateHighlightColorName}\".`)",
                     "target": "Notice(`已新增顏色 \"${this.plugin.settings.alternateHighlightColorName}\".`)"
                 },
                 {
-                    "source": "setName(\"Enable frontmatter syntax coloring\")",
-                    "target": "setName(\"啟用 frontmatter 語法上色\")"
-                },
-                {
-                    "source": "setDesc(\"Colors frontmatter properties using token-based syntax highlighting.\")",
-                    "target": "setDesc(\"使用基於 token 的語法醒目提示為 frontmatter 屬性上色。\")"
-                },
-                {
-                    "source": "setName(\"Enable links usage\")",
-                    "target": "setName(\"啟用連結使用\")"
-                },
-                {
-                    "source": "setName(\"Enable automatically updating links on file rename\")",
-                    "target": "setName(\"檔案重新命名時自動更新連結\")"
-                },
-                {
-                    "source": "setDesc(\"To enable this setting, enable links usage option first! If enabled, code block links will be automatically updated, when a file is renamed. Please read the README for more information!\")",
-                    "target": "setDesc(\"若要啟用此設定，請先啟用連結使用選項！啟用後，檔案重新命名時，程式碼區塊連結會自動更新。請閱讀 README 以取得更多資訊！\")"
-                },
-                {
-                    "source": "setName(\"Hide fence lines\")",
-                    "target": "setName(\"隱藏 fence 行\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the opening and closing ``` or ~~~ lines will be hidden, when the cursor is outside the code block. They will reappear, when you click inside, allowing for easy editing.\")",
-                    "target": "setDesc(\"啟用後，當游標位於程式碼區塊外時，開頭與結尾的 ``` 或 ~~~ 行會被隱藏。點擊區塊內部時它們會重新出現，方便編輯。\")"
-                },
-                {
-                    "source": "setName(\"Save active tab state\")",
-                    "target": "setName(\"儲存作用中分頁狀態\")"
-                },
-                {
-                    "source": "setName(\"Tab state persistence\")",
-                    "target": "setName(\"分頁狀態持久化\")"
-                },
-                {
-                    "source": "setName(\"Clear stored tab positions\")",
-                    "target": "setName(\"清除已儲存的分頁位置\")"
-                },
-                {
-                    "source": "setDesc(\"Clear all stored active tab states from disk and the current session.\")",
-                    "target": "setDesc(\"清除磁碟與目前工作階段中所有已儲存的作用中分頁狀態。\")"
-                },
-                {
-                    "source": "setButtonText(\"Clear cache\")",
-                    "target": "setButtonText(\"清除快取\")"
-                },
-                {
-                    "source": "setName(\"Inverse fold behavior\")",
-                    "target": "setName(\"反轉收合行為\")"
-                },
-                {
-                    "source": "setDesc('If enabled, all code blocks are folded by default when opening a document. To disable this behavior for a specific code block, use the \"unfold\" parameter.')",
-                    "target": "setDesc('啟用後，開啟文件時所有程式碼區塊預設都會收合。若要停用特定程式碼區塊的此行為，請使用「unfold」參數。')"
-                },
-                {
-                    "source": "setTooltip(\"Show additional uncollapse button\")",
-                    "target": "setTooltip(\"顯示額外的展開按鈕\")"
-                },
-                {
-                    "source": "setName(\"Save code blocks folded state\")",
-                    "target": "setName(\"儲存程式碼區塊收合狀態\")"
-                },
-                {
-                    "source": "setDesc(\"Toggles the entire feature on or off. When enabled, the folded or unfolded state of code blocks will be saved based on the options below.\")",
-                    "target": "setDesc(\"開啟或關閉整個功能。啟用後，程式碼區塊的收合或展開狀態會依下方選項儲存。\")"
-                },
-                {
-                    "source": "setDesc(\"Choose which code blocks are affected. 'Respect' only saves the state for blocks where `fold` wasn't explicitly set. 'All' saves the state for all blocks.\")",
-                    "target": "setDesc(\"選擇要影響哪些程式碼區塊。「遵循」只會儲存未明確設定 `fold` 的區塊狀態。「全部」會儲存所有區塊的狀態。\")"
-                },
-                {
-                    "source": "Notice(\"Cleared permanent fold data.\")",
-                    "target": "Notice(\"已清除永久收合資料。\")"
-                },
-                {
-                    "source": "Notice(\"Cleared session fold data.\")",
-                    "target": "Notice(\"已清除工作階段收合資料。\")"
-                },
-                {
-                    "source": "setName(\"Clear stored folded positions\")",
-                    "target": "setName(\"清除已儲存的收合位置\")"
-                },
-                {
-                    "source": "setDesc(\"Clear all stored folded code block state from disk and the current session.\")",
-                    "target": "setDesc(\"清除磁碟與目前工作階段中所有已儲存的程式碼區塊收合狀態。\")"
-                },
-                {
-                    "source": "Notice(\"Fold cache successfully cleared!\")",
-                    "target": "Notice(\"收合快取已成功清除！\")"
-                },
-                {
-                    "source": "setName(\"Modifier key for fence actions\")",
-                    "target": "setName(\"Fence 動作用輔助鍵\")"
-                },
-                {
-                    "source": "setDesc(\"Hold this key while clicking copy, select, or delete to include the fence lines in the action.\")",
-                    "target": "setDesc(\"點擊複製、選取或刪除時按住此鍵，即可在動作中包含 fence 行。\")"
-                },
-                {
-                    "source": "setName(\"Show 'Delete Code' button (only editing view)\")",
-                    "target": "setName(\"顯示「刪除程式碼」按鈕（僅編輯檢視）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, an additional button will be displayed on every code block. If clicked, the content of that code block is deleted. Be careful!\")",
-                    "target": "setDesc(\"啟用後，每個程式碼區塊都會顯示額外按鈕。點擊後會刪除該程式碼區塊內容。請小心！\")"
-                },
-                {
-                    "source": "setName(\"Show 'Select Code' button (only editing view)\")",
-                    "target": "setName(\"顯示「選取程式碼」按鈕（僅編輯檢視）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, an additional button will be displayed on every code block. If clicked, the content of that code block is selected (including the first and last lines of the code blocks which begin with three backticks).\")",
-                    "target": "setDesc(\"啟用後，每個程式碼區塊都會顯示額外按鈕。點擊後會選取該程式碼區塊內容（包含以三個反引號開始的第一行與最後一行）。\")"
-                },
-                {
-                    "source": "setName(\"Show 'Wrap Code' button\")",
-                    "target": "setName(\"顯示「程式碼換行」按鈕\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, an additional button will be displayed on every code block. If clicked, the content of that code block is wrapped/unwrapped.\")",
-                    "target": "setDesc(\"啟用後，每個程式碼區塊都會顯示額外按鈕。點擊後會將該程式碼區塊內容換行/取消換行。\")"
-                },
-                {
-                    "source": "setName(\"Show 'Copy as image' button\")",
-                    "target": "setName(\"顯示「複製為圖片」按鈕\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, an additional button will be displayed on every code block. If clicked, a snapshot is created from the code block and inserted on the clipboard.\")",
-                    "target": "setDesc(\"啟用後，每個程式碼區塊都會顯示額外按鈕。點擊後會從該程式碼區塊建立快照，並放入剪貼簿。\")"
-                },
-                {
-                    "source": "setName(\"Image max width (pixels)\")",
-                    "target": "setName(\"圖片最大寬度（像素）\")"
-                },
-                {
-                    "source": "setDesc(\"Set a maximum width for the generated image. Leave blank to capture the code block at its current displayed width.\")",
-                    "target": "setDesc(\"設定產生圖片的最大寬度。留空則以程式碼區塊目前顯示寬度擷取。\")"
-                },
-                {
-                    "source": "setName(\"Always show buttons (only editing view)\")",
-                    "target": "setName(\"永遠顯示按鈕（僅編輯檢視）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, all enabled buttons will always be displayed, even when you click inside the code block. Otherwise, they will only be shown when the cursor is outside the code block.\")",
-                    "target": "setDesc(\"啟用後，所有已啟用的按鈕會永遠顯示，即使你點擊程式碼區塊內部也一樣。否則只有在游標位於程式碼區塊外時才會顯示。\")"
-                },
-                {
-                    "source": "setName(\"Always show 'Copy Code' button for collapsed code blocks\")",
-                    "target": "setName(\"收合程式碼區塊永遠顯示「複製程式碼」按鈕\")"
-                },
-                {
-                    "source": "setName(\"Include prompts when copying\")",
-                    "target": "setName(\"複製時包含提示字元\")"
-                },
-                {
-                    "source": "setDesc('If enabled, the prompt text (e.g., \"$\") will be included with the command when copying.')",
-                    "target": "setDesc('啟用後，複製命令時會包含提示字元文字（例如「$」）。')"
-                },
-                {
-                    "source": "setName(\"Select Prompt\")",
-                    "target": "setName(\"選擇提示字元\")"
-                },
-                {
-                    "source": "setDesc(\"Choose a prompt to edit or preview.\")",
-                    "target": "setDesc(\"選擇要編輯或預覽的提示字元。\")"
-                },
-                {
-                    "source": "setTooltip(\"Restore default prompt to its original state\")",
-                    "target": "setTooltip(\"將預設提示字元還原為原始狀態\")"
-                },
-                {
                     "source": "Notice(`All settings and colors of prompt \"${o}\" restored to its original state!`)",
                     "target": "Notice(`提示字元 \"${o}\" 的所有設定與顏色已還原為原始狀態！`)"
                 },
                 {
-                    "source": "setTooltip(\"Delete prompt\")",
-                    "target": "setTooltip(\"刪除提示字元\")"
-                },
-                {
-                    "source": "Notice(\"Select a prompt first to delete.\")",
-                    "target": "Notice(\"請先選擇要刪除的提示字元。\")"
-                },
-                {
-                    "source": "Notice(\"You cannot delete default prompts.\")",
-                    "target": "Notice(\"你不能刪除預設提示字元。\")"
-                },
-                {
-                    "source": "Notice(\"Prompt not found.\")",
-                    "target": "Notice(\"找不到提示字元。\")"
-                },
-                {
                     "source": "Notice(`Prompt \"${o}\" deleted successfully!`)",
                     "target": "Notice(`Prompt \"${o}\" 已成功刪除！`)"
-                },
-                {
-                    "source": "setName(\"Create your custom prompt\")",
-                    "target": "setName(\"建立自訂提示字元\")"
-                },
-                {
-                    "source": "setDesc('Give your prompt a name and click the button to save it. You can use your prompt using this name e.g. \"prompt:myPromptName\".')",
-                    "target": "setDesc('為提示字元命名並點擊按鈕儲存。你可以用此名稱使用提示字元，例如「prompt:myPromptName」。')"
-                },
-                {
-                    "source": "setPlaceholder(\"Name for your prompt\")",
-                    "target": "setPlaceholder(\"提示字元名稱\")"
-                },
-                {
-                    "source": "setTooltip(\"Save prompt\")",
-                    "target": "setTooltip(\"儲存提示字元\")"
-                },
-                {
-                    "source": "Notice(\"Set a name for your prompt!\")",
-                    "target": "Notice(\"請為提示字元設定名稱！\")"
-                },
-                {
-                    "source": "Notice(\"You can't overwrite default prompts!\")",
-                    "target": "Notice(\"你不能覆寫預設提示字元！\")"
                 },
                 {
                     "source": "Notice(`Prompt \"${this.plugin.settings.newPromptName}\" updated successfully!`)",
@@ -3142,244 +2424,28 @@
                     "target": "Notice(`Prompt \"${this.plugin.settings.newPromptName}\" 已成功儲存！`)"
                 },
                 {
-                    "source": "setName(\"Prompt Name (for codeblock language)\")",
-                    "target": "setName(\"提示字元名稱（用於程式碼區塊語言）\")"
-                },
-                {
                     "source": "setDesc(`This is the identifier to use in your code block fence, e.g., prompt:${e}`)",
-                    "target": "setDesc(`這是在程式碼區塊 fence 中使用的識別符，例如 prompt:${e}`)"
-                },
-                {
-                    "source": "setName(\"Base Prompt\")",
-                    "target": "setName(\"基本提示字元\")"
-                },
-                {
-                    "source": "setName(\"Default User\")",
-                    "target": "setName(\"預設使用者\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. root, admin etc.\")",
-                    "target": "setPlaceholder(\"例如 root、admin 等\")"
-                },
-                {
-                    "source": "setName(\"Default Host\")",
-                    "target": "setName(\"預設主機\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. localhost\")",
-                    "target": "setPlaceholder(\"例如 localhost\")"
-                },
-                {
-                    "source": "setName(\"Default Directory\")",
-                    "target": "setName(\"預設目錄\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. /var/www/html\")",
-                    "target": "setPlaceholder(\"例如 /var/www/html\")"
-                },
-                {
-                    "source": "setName(\"Default Database\")",
-                    "target": "setName(\"預設資料庫\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. postgres\")",
-                    "target": "setPlaceholder(\"例如 postgres\")"
-                },
-                {
-                    "source": "setName(\"Default Branch\")",
-                    "target": "setName(\"預設分支\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. main, dev etc.\")",
-                    "target": "setPlaceholder(\"例如 main、dev 等\")"
-                },
-                {
-                    "source": "setName(\"Default Module\")",
-                    "target": "setName(\"預設模組\")"
-                },
-                {
-                    "source": "setPlaceholder(\"e.g. exploit/multi/handler\")",
-                    "target": "setPlaceholder(\"例如 exploit/multi/handler\")"
-                },
-                {
-                    "source": "setName(\"Highlight Groups\")",
-                    "target": "setName(\"醒目提示群組\")"
-                },
-                {
-                    "source": "setDesc('Define the named capture groups from your regex that should be styled. For example,\\nif your regex includes `(?<user>...)`, you would add a \"user\": \"user\" entry here to apply\\nthe `user` style.')",
-                    "target": "setDesc('定義 regex 中應套用樣式的命名擷取群組。例如，\\n如果 regex 包含 `(?<user>...)`，你可以在此新增 \"user\": \"user\" 項目，來套用\\n`user` 樣式。')"
-                },
-                {
-                    "source": "Notice(\"\\u26A0\\uFE0F Invalid JSON, not saved\")",
-                    "target": "Notice(\"\\u26A0\\uFE0F JSON 無效，未儲存\")"
-                },
-                {
-                    "source": "setName(\"Parse Prompt Regex\")",
-                    "target": "setName(\"解析提示字元 Regex\")"
-                },
-                {
-                    "source": "setDesc(\"Regex string for parsing the prompt.\")",
-                    "target": "setDesc(\"用於解析提示字元的 regex 字串。\")"
+                    "target": "setDesc(`請在程式碼區塊的起始標記中使用此識別碼，例如 prompt:${e}`)"
                 },
                 {
                     "source": "Notice(`Regex saved for prompt \"${e}\"`)",
-                    "target": "Notice(`已儲存提示字元的 regex \"${e}\"`)"
+                    "target": "Notice(`已儲存提示字元「${e}」的正規表示式。`)"
                 },
                 {
-                    "source": "Notice(\"\\u26A0\\uFE0F Invalid regex, not saved\")",
-                    "target": "Notice(\"\\u26A0\\uFE0F regex 無效，未儲存\")"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${L}' is already set for auto-use by prompt '${P.name}'.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言「${L}」已設為自動使用提示字元「${P.name}」。`)"
                 },
                 {
-                    "source": "setName(\"Is Windows Shell\")",
-                    "target": "setName(\"是 Windows Shell\")"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${x}' is already set for 'Auto-use' by this same prompt.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言「${x}」已設為自動使用這個提示字元。`)"
                 },
                 {
-                    "source": "setName(\"Supports root styling\")",
-                    "target": "setName(\"支援 root 樣式\")"
-                },
-                {
-                    "source": "setDesc(\"Only enable for prompts, when you want to set different colors for the root prompt (linux prompts only).\")",
-                    "target": "setDesc(\"只有在想為 root 提示字元設定不同顏色時才啟用（僅 Linux 提示字元）。\")"
-                },
-                {
-                    "source": "setName(\"Auto-use Prompt\")",
-                    "target": "setName(\"自動使用提示字元\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, this prompt will be used automatically for the specified languages.\")",
-                    "target": "setDesc(\"啟用後，此提示字元會自動用於指定語言。\")"
-                },
-                {
-                    "source": "setName(\"Languages for Auto-use\")",
-                    "target": "setName(\"自動使用的語言\")"
-                },
-                {
-                    "source": "setDesc(`Comma-separated list of code block languages for which the prompt should be used\n(e.g., bash, python etc.).`)",
-                    "target": "setDesc(`此提示字元應套用的程式碼區塊語言清單，請以逗號分隔\n（例如 bash、python 等）。`)"
-                },
-                {
-                    "source": "Notice(\"\\u26A0\\uFE0F Auto-use is enabled, but no languages are specified. Disabling feature.\")",
-                    "target": "Notice(\"\\u26A0\\uFE0F 已啟用自動使用，但未指定語言。正在停用功能。\")"
-                },
-                {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${x}' is already set for auto-use by prompt '${E.name}'.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${x}' 已由提示字元設為自動使用 '${E.name}'.`)"
-                },
-                {
-                    "source": "Notice(\"Auto-use settings saved.\")",
-                    "target": "Notice(\"自動使用設定已儲存。\")"
-                },
-                {
-                    "source": "setName(\"Auto-parse Prompt\")",
-                    "target": "setName(\"自動解析提示字元\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, this prompt's regex will be used to automatically find and style prompts in code blocks of the specified languages.\")",
-                    "target": "setDesc(\"啟用後，會使用此提示字元的 regex 自動尋找指定語言程式碼區塊中的提示字元並套用樣式。\")"
-                },
-                {
-                    "source": "setName(\"Languages for Auto-parse\")",
-                    "target": "setName(\"自動解析的語言\")"
-                },
-                {
-                    "source": "setDesc(`Comma-separated list of code block languages for which this prompt's parser should be used\n(e.g., bash, shell).\nWARNING: This could affect performance if you have a lot of code blocks with the specified languages.`)",
-                    "target": "setDesc(`此提示字元解析器應套用的程式碼區塊語言清單，請以逗號分隔\n（例如 bash、shell）。\n警告：如果有大量指定語言的程式碼區塊，這可能會影響效能。`)"
-                },
-                {
-                    "source": "Notice(\"\\u26A0\\uFE0F Auto-parse is enabled, but no languages are specified. Disabling feature.\")",
-                    "target": "Notice(\"\\u26A0\\uFE0F 已啟用自動解析，但未指定語言。正在停用功能。\")"
-                },
-                {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${w}' is already set for 'Auto-use' by this same prompt.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${w}' 已由同一提示字元設為「自動使用」。`)"
-                },
-                {
-                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${w}' is already in use by prompt '${h.name}'.`)",
-                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言 '${w}' 已被提示字元使用 '${h.name}'.`)"
-                },
-                {
-                    "source": "Notice(\"Auto-parse settings saved.\")",
-                    "target": "Notice(\"自動解析設定已儲存。\")"
-                },
-                {
-                    "source": "setName(\"Configure Root Colors\")",
-                    "target": "setName(\"設定 Root 顏色\")"
-                },
-                {
-                    "source": "setDesc(\"Enable to edit root-specific colors for this prompt.\")",
-                    "target": "setDesc(\"啟用以編輯此提示字元的 root 專用顏色。\")"
-                },
-                {
-                    "source": "setName(\"Enable Admonition support\")",
-                    "target": "setName(\"啟用 Admonition 支援\")"
-                },
-                {
-                    "source": "setDesc(\"Enable styling for code blocks inside Admonition blocks.\")",
-                    "target": "setDesc(\"啟用 Admonition 區塊內程式碼區塊的樣式。\")"
-                },
-                {
-                    "source": "setName(\"Use timer for admonition processing\")",
-                    "target": "setName(\"使用計時器處理 Admonition\")"
-                },
-                {
-                    "source": "setDesc(\"Adds a small, configurable delay before styling code blocks inside admonitions. This can resolve rendering issues in complex notes.\")",
-                    "target": "setDesc(\"在為 admonition 內的程式碼區塊套用樣式前加入一小段可設定延遲。這可以解決複雜筆記中的渲染問題。\")"
-                },
-                {
-                    "source": "setName(\"Admonition processing delay (ms)\")",
-                    "target": "setName(\"Admonition 處理延遲（毫秒）\")"
-                },
-                {
-                    "source": "setDesc(\"The delay in milliseconds to wait before processing.\")",
-                    "target": "setDesc(\"處理前等待的延遲時間，單位為毫秒。\")"
-                },
-                {
-                    "source": "setName(\"Enable Execute Code plugin support\")",
-                    "target": "setName(\"啟用 Execute Code 插件支援\")"
-                },
-                {
-                    "source": "setDesc(\"When disabled, this plugin completely ignores the Execute Code plugin, and does not apply any styling at all to run-* code blocks. Switch documents after changing this option, to refresh the view.\")",
-                    "target": "setDesc(\"停用後，此插件會完全忽略 Execute Code 插件，且不會對 run-* 程式碼區塊套用任何樣式。變更此選項後請切換文件以重新整理檢視。\")"
-                },
-                {
-                    "source": "setName(\"Style Execute Code output\")",
-                    "target": "setName(\"套用 Execute Code 輸出樣式\")"
-                },
-                {
-                    "source": "setDesc(\"When enabled, the plugin will add line numbers, highlighting, and other styles to the code output. Disable this to see the raw, default output.\")",
-                    "target": "setDesc(\"啟用後，插件會為程式碼輸出加入行號、醒目提示和其他樣式。停用此選項可查看原始預設輸出。\")"
-                },
-                {
-                    "source": "setName(\"Select settings page\")",
-                    "target": "setName(\"選擇設定頁\")"
-                },
-                {
-                    "source": "setDesc(\"Select which settings group you want to modify.\")",
-                    "target": "setDesc(\"選擇要修改的設定群組。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"Search settings...\")",
-                    "target": "setPlaceholder(\"搜尋設定...\")"
-                },
-                {
-                    "source": "error(\"Cannot dispatch tab selection: invalid group name.\")",
-                    "target": "error(\"無法分派分頁選取：群組名稱無效。\")"
-                },
-                {
-                    "source": "Notice(\"Error: Could not find code block container.\")",
-                    "target": "Notice(\"錯誤：找不到程式碼區塊容器。\")"
+                    "source": "Notice(`\\u26A0\\uFE0F Can't save. Language '${x}' is already in use by prompt '${f.name}'.`)",
+                    "target": "Notice(`\\u26A0\\uFE0F 無法儲存。語言「${x}」已由提示字元「${f.name}」使用。`)"
                 },
                 {
                     "source": "Notice(`Executing ${e.language} code...`)",
                     "target": "Notice(`正在執行 ${e.language} 程式碼...`)"
-                },
-                {
-                    "source": "Notice(\"Code wrapped\")",
-                    "target": "Notice(\"程式碼已換行\")"
-                },
-                {
-                    "source": "Notice(\"Code unwrapped\")",
-                    "target": "Notice(\"程式碼已取消換行\")"
                 },
                 {
                     "source": "error(`Failed to resolve source content for code block at line ${this.codeBlockSectionInfo.lineStart}.`)",
@@ -3390,660 +2456,72 @@
                     "target": "error(`檔案資料不一致： ${this.context.sourcePath}. 無法計算字元位置。`)"
                 },
                 {
-                    "source": "log(\"loading CodeBlock Customizer plugin\")",
-                    "target": "log(\"正在載入 CodeBlock Customizer 插件\")"
-                },
-                {
-                    "source": "Notice(\"Stored tab positions cleared!\")",
-                    "target": "Notice(\"已清除儲存的分頁位置！\")"
-                },
-                {
                     "source": "Notice(`Updated ${s} code block links in ${r} files.`)",
                     "target": "Notice(`已更新 ${s} 個程式碼區塊連結，位於 ${r} 個檔案。`)"
-                },
-                {
-                    "source": "error(\"Error modifying file:\",r),r}}getDisplayNameAndReference(e){let n=e.lastIndexOf(\"|\")",
-                    "target": "error(\"修改檔案時發生錯誤：\",r),r}}getDisplayNameAndReference(e){let n=e.lastIndexOf(\"|\")"
-                },
-                {
-                    "source": "log(\"Codeblock Customizer: Migrating settings to new structure.\")",
-                    "target": "log(\"Codeblock Customizer：正在將設定遷移到新結構。\")"
-                },
-                {
-                    "source": "log(\"Codeblock Customizer: Settigns migrated successfully.\")",
-                    "target": "log(\"Codeblock Customizer：設定已成功遷移。\")"
-                },
-                {
-                    "source": "text:\"Plain text\"",
-                    "target": "text:\"純文字\""
                 },
                 {
                     "source": "text:`${r} specific color settings`",
                     "target": "text:`${r} 專用顏色設定`"
                 },
                 {
-                    "source": "text:\"Gutter Settings\"",
-                    "target": "text:\"Gutter 設定\""
-                },
-                {
-                    "source": "text:\"Header Language Tag & Header Icon Settings\"",
-                    "target": "text:\"標題語言標籤與標題圖示設定\""
-                },
-                {
-                    "source": "name:\"Property key color\"",
-                    "target": "name:\"屬性鍵顏色\""
-                },
-                {
-                    "source": "name:\"Separator color\"",
-                    "target": "name:\"分隔符顏色\""
-                },
-                {
-                    "source": "name:\"String color\"",
-                    "target": "name:\"字串顏色\""
-                },
-                {
-                    "source": "name:\"Boolean color\"",
-                    "target": "name:\"布林值顏色\""
-                },
-                {
-                    "source": "name:\"Number color\"",
-                    "target": "name:\"數字顏色\""
-                },
-                {
-                    "source": "name:\"Comment color\"",
-                    "target": "name:\"註解顏色\""
-                },
-                {
-                    "source": "name:\"Value color\"",
-                    "target": "name:\"值顏色\""
-                },
-                {
-                    "source": "text:\"Prompt preview\"",
-                    "target": "text:\"提示字元預覽\""
-                },
-                {
-                    "source": "text:\"Codeblock Customizer Settings\"",
-                    "target": "text:\"Codeblock Customizer 設定\""
-                },
-                {
-                    "source": "text:\"No matching settings found.\"",
-                    "target": "text:\"找不到相符設定。\""
-                },
-                {
                     "source": "text:`${this.lineCount} ${this.lineCount===1?\"line\":\"lines\"} hidden - Click to reveal`",
                     "target": "text:`${this.lineCount} ${this.lineCount===1?\"行\":\"行\"} 已隱藏 - 點擊以顯示`"
-                },
-                {
-                    "source": "text:\"Execute code output\"",
-                    "target": "text:\"執行程式碼輸出\""
-                },
-                {
-                    "source": "text:\"Script executed with no output.\"",
-                    "target": "text:\"腳本已執行，沒有輸出。\""
                 },
                 {
                     "source": "text:`${i} ${i===1?\"line\":\"lines\"} hidden - Click to reveal`",
                     "target": "text:`已隱藏 ${i} ${i===1?\"行\":\"行\"}，點擊以顯示`"
                 },
                 {
-                    "source": "name:\"Fold all code blocks\"",
-                    "target": "name:\"收合所有程式碼區塊\""
-                },
-                {
-                    "source": "name:\"Unfold all code blocks\"",
-                    "target": "name:\"展開所有程式碼區塊\""
-                },
-                {
-                    "source": "name:\"Restore folding state of all code blocks to default\"",
-                    "target": "name:\"將所有程式碼區塊的收合狀態還原為預設\""
-                },
-                {
-                    "source": "name:\"Indent code block by one level\"",
-                    "target": "name:\"將程式碼區塊縮排一層\""
-                },
-                {
-                    "source": "name:\"Unindent code block by one level\"",
-                    "target": "name:\"將程式碼區塊取消縮排一層\""
-                },
-                {
-                    "source": "setName(\"Theme\")",
-                    "target": "setName(\"主題\")"
-                },
-                {
-                    "source": "setDesc(\"Select which theme to use\")",
-                    "target": "setDesc(\"選擇要使用的主題\")"
-                },
-                {
-                    "source": "setName(\"Create your theme\")",
-                    "target": "setName(\"建立你的主題\")"
-                },
-                {
-                    "source": "setDesc(\"Create your theme with the current colors and settings\")",
-                    "target": "setDesc(\"使用目前的顏色與設定建立你的主題\")"
-                },
-                {
-                    "source": "setPlaceholder(\"Name for your theme\")",
-                    "target": "setPlaceholder(\"主題名稱\")"
-                },
-                {
-                    "source": "setTooltip(\"Update theme\")",
-                    "target": "setTooltip(\"更新主題\")"
-                },
-                {
-                    "source": "setTooltip(\"Restore default theme to its original state\")",
-                    "target": "setTooltip(\"將預設主題還原為原始狀態\")"
-                },
-                {
-                    "source": "setTooltip(\"Delete theme\")",
-                    "target": "setTooltip(\"刪除主題\")"
-                },
-                {
-                    "source": "setTooltip(\"Save theme\")",
-                    "target": "setTooltip(\"儲存主題\")"
-                },
-                {
-                    "source": "setName(\"Restore default themes\")",
-                    "target": "setName(\"還原預設主題\")"
-                },
-                {
-                    "source": "setDesc(\"Restore all default themes to their original settings.\")",
-                    "target": "setDesc(\"將所有預設主題還原為原始設定。\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the styling is applied to documents when printed to PDF. By default PDF printing uses light theme colors.\")",
-                    "target": "setDesc(\"啟用後，列印為 PDF 時會將樣式套用到文件。PDF 列印預設使用亮色主題顏色。\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, PDF printing will use the dark theme colors when a dark theme is selected, and light theme colors when a light theme is selected.\")",
-                    "target": "setDesc(\"啟用後，PDF 列印會在選用暗色主題時使用暗色主題顏色，選用亮色主題時使用亮色主題顏色。\")"
-                },
-                {
-                    "source": "setName(\"Global syntax theme\")",
-                    "target": "setName(\"全域語法主題\")"
-                },
-                {
-                    "source": "setDesc(\"Select a syntax theme to apply to all code blocks.\")",
-                    "target": "setDesc(\"選擇要套用到所有程式碼區塊的語法主題。\")"
-                },
-                {
-                    "source": "setTooltip(\"Update syntax theme with current token colors\")",
-                    "target": "setTooltip(\"用目前的 token 顏色更新語法主題\")"
-                },
-                {
-                    "source": "setTooltip(\"Restore default syntax theme\")",
-                    "target": "setTooltip(\"還原預設語法主題\")"
-                },
-                {
-                    "source": "setTooltip(\"Delete syntax theme\")",
-                    "target": "setTooltip(\"刪除語法主題\")"
-                },
-                {
-                    "source": "setName(\"Create syntax theme\")",
-                    "target": "setName(\"建立語法主題\")"
-                },
-                {
-                    "source": "setDesc(\"Create a new syntax theme. The currently viewed syntax theme's colors will be copied as a starting point.\")",
-                    "target": "setDesc(\"建立新的語法主題。會複製目前檢視的語法主題顏色作為起點。\")"
-                },
-                {
-                    "source": "setPlaceholder(\"Name for your syntax theme\")",
-                    "target": "setPlaceholder(\"語法主題名稱\")"
-                },
-                {
-                    "source": "setTooltip(\"Save syntax theme\")",
-                    "target": "setTooltip(\"儲存語法主題\")"
-                },
-                {
-                    "source": "setDesc(\"Enter a language name to assign a specific syntax theme.\")",
-                    "target": "setDesc(\"輸入語言名稱以指定特定語法主題。\")"
-                },
-                {
-                    "source": "setTooltip(\"Remove override for ${i}\")",
-                    "target": "setTooltip(\"移除 ${i} 的覆寫設定\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, the active tab for each group will be remembered based on the options below.\")",
-                    "target": "setDesc(\"啟用後，會根據下方選項記住每個群組的作用中分頁。\")"
-                },
-                {
-                    "source": "setDesc(\"Choose how long the active tab state is remembered.\")",
-                    "target": "setDesc(\"選擇作用中分頁狀態要保留多久。\")"
-                },
-                {
-                    "source": "setName(\"Show tab \\\"Add\\\" and \\\"Remove\\\" buttons (only editing view)\")",
-                    "target": "setName(\"顯示分頁「新增」與「移除」按鈕（僅編輯檢視）\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, a \\\"+\\\" button will appear after the last tab to add a new block, and an \\\"x\\\" button will appear on each tab to remove it from the group.\")",
-                    "target": "setDesc(\"啟用後，最後一個分頁後會出現「+」按鈕以新增區塊，每個分頁上會出現「x」按鈕以從群組移除。\")"
-                },
-                {
-                    "source": "setName(\"Only apply inverse fold to semi-foldable blocks\")",
-                    "target": "setName(\"僅對可半收合區塊套用反向收合\")"
-                },
-                {
-                    "source": "setDesc(\"When `Inverse fold` and `Enable semi-fold` are both enabled, this prevents short code blocks (that cannot be semi-folded) from being fully folded by default.\")",
-                    "target": "setDesc(\"當「反向收合」與「啟用半收合」都啟用時，避免較短、無法半收合的程式碼區塊預設完全收合。\")"
-                },
-                {
-                    "source": "setName(\"Enable semi-fold\")",
-                    "target": "setName(\"啟用半收合\")"
-                },
-                {
-                    "source": "setName(\"Semi-fold effect\")",
-                    "target": "setName(\"半收合效果\")"
-                },
-                {
-                    "source": "setDesc(\"Select the visual effect for semi-folded code blocks.\")",
-                    "target": "setDesc(\"選擇半收合程式碼區塊的視覺效果。\")"
-                },
-                {
-                    "source": "setName(\"Auto semi-fold long code blocks\")",
-                    "target": "setName(\"自動半收合長程式碼區塊\")"
-                },
-                {
-                    "source": "setDesc(\"If enabled, code blocks longer than a specified number of lines will be semi-folded when a note is opened.\")",
-                    "target": "setDesc(\"啟用後，開啟筆記時會自動半收合超過指定行數的程式碼區塊。\")"
-                },
-                {
-                    "source": "setDesc(\"Choose how long the folding state is remembered. 'Permanent' saves the state even after you restart Obsidian. 'Session' remembers the state only until you close the app.\")",
-                    "target": "setDesc(\"選擇收合狀態要保留多久。「Permanent」會在重啟 Obsidian 後仍保留狀態；「Session」只會保留到關閉應用程式為止。\")"
-                },
-                {
-                    "source": "setDesc(\"Template for the prompt.\")",
-                    "target": "setDesc(\"提示字元模板。\")"
-                },
-                {
-                    "source": "setDesc(\"Only enable for Windows prompts, otherwise this should remain false.\")",
-                    "target": "setDesc(\"僅在 Windows 提示字元啟用，其他情況應保持關閉。\")"
-                },
-                {
                     "source": "Notice(`Error: Could not create snapshot. ${c.message||String(c)}`)",
                     "target": "Notice(`錯誤：無法建立快照。${c.message||String(c)}`)"
-                },
-                {
-                    "source": "Notice(\"Error: Could not create snapshot. ${c.message||c}\")",
-                    "target": "Notice(\"錯誤：無法建立快照。${c.message||c}\")"
                 },
                 {
                     "source": "Notice(`Removed color \"${e}\".`)",
                     "target": "Notice(`已移除顏色「${e}」。`)"
                 },
                 {
-                    "source": "Notice(\"Removed color \\\"${e}\\\".\")",
-                    "target": "Notice(\"已移除顏色「${e}」。\")"
-                },
-                {
-                    "source": "Notice(`Default themes restored to their original state!`)",
-                    "target": "Notice(`預設主題已還原為原始狀態！`)"
-                },
-                {
-                    "source": "Notice(\"Default themes restored to their original state!\")",
-                    "target": "Notice(\"預設主題已還原為原始狀態！\")"
-                },
-                {
-                    "source": "Notice(`Select a syntax theme first.`)",
-                    "target": "Notice(`請先選擇語法主題。`)"
-                },
-                {
-                    "source": "Notice(\"Select a syntax theme first.\")",
-                    "target": "Notice(\"請先選擇語法主題。\")"
-                },
-                {
-                    "source": "Notice(`Syntax theme not found.`)",
-                    "target": "Notice(`找不到語法主題。`)"
-                },
-                {
-                    "source": "Notice(\"Syntax theme not found.\")",
-                    "target": "Notice(\"找不到語法主題。\")"
-                },
-                {
                     "source": "Notice(`Syntax theme \"${o}\" updated.`)",
                     "target": "Notice(`語法主題「${o}」已更新。`)"
-                },
-                {
-                    "source": "Notice(\"Syntax theme \\\"${i}\\\" updated.\")",
-                    "target": "Notice(\"語法主題「${i}」已更新。\")"
                 },
                 {
                     "source": "Notice(`Syntax theme \"${o}\" restored to defaults.`)",
                     "target": "Notice(`語法主題「${o}」已還原為預設值。`)"
                 },
                 {
-                    "source": "Notice(\"Syntax theme \\\"${i}\\\" restored to defaults.\")",
-                    "target": "Notice(\"語法主題「${i}」已還原為預設值。\")"
-                },
-                {
-                    "source": "Notice(`You cannot delete built-in syntax themes.`)",
-                    "target": "Notice(`無法刪除內建語法主題。`)"
-                },
-                {
-                    "source": "Notice(\"You cannot delete built-in syntax themes.\")",
-                    "target": "Notice(\"無法刪除內建語法主題。\")"
-                },
-                {
                     "source": "Notice(`Syntax theme \"${o}\" deleted.`)",
                     "target": "Notice(`語法主題「${o}」已刪除。`)"
-                },
-                {
-                    "source": "Notice(\"Syntax theme \\\"${i}\\\" deleted.\")",
-                    "target": "Notice(\"語法主題「${i}」已刪除。\")"
-                },
-                {
-                    "source": "Notice(`Set a name for your syntax theme!`)",
-                    "target": "Notice(`請設定語法主題名稱！`)"
-                },
-                {
-                    "source": "Notice(\"Set a name for your syntax theme!\")",
-                    "target": "Notice(\"請設定語法主題名稱！\")"
-                },
-                {
-                    "source": "Notice(`You can't overwrite built-in syntax themes.`)",
-                    "target": "Notice(`不能覆寫內建語法主題。`)"
-                },
-                {
-                    "source": "Notice(\"You can't overwrite built-in syntax themes.\")",
-                    "target": "Notice(\"不能覆寫內建語法主題。\")"
                 },
                 {
                     "source": "Notice(`Syntax theme \"${n}\" updated.`)",
                     "target": "Notice(`語法主題「${n}」已更新。`)"
                 },
                 {
-                    "source": "Notice(\"Syntax theme \\\"${s}\\\" updated.\")",
-                    "target": "Notice(\"語法主題「${s}」已更新。\")"
-                },
-                {
                     "source": "Notice(`Syntax theme \"${n}\" saved.`)",
                     "target": "Notice(`語法主題「${n}」已儲存。`)"
-                },
-                {
-                    "source": "Notice(\"Syntax theme \\\"${s}\\\" saved.\")",
-                    "target": "Notice(\"語法主題「${s}」已儲存。\")"
                 },
                 {
                     "source": "Notice(`Language \"${l}\" already has a syntax theme assigned. Remove it first to change.`)",
                     "target": "Notice(`語言「${l}」已指定語法主題。請先移除後再變更。`)"
                 },
                 {
-                    "source": "Notice(\"Language \\\"${r}\\\" already has a syntax theme assigned. Remove it first to change.\")",
-                    "target": "Notice(\"語言「${r}」已指定語法主題。請先移除後再變更。\")"
-                },
-                {
                     "source": "Notice(`Theme \"${this.plugin.settings.ThemeName}\" updated successfully!`)",
                     "target": "Notice(`主題「${this.plugin.settings.ThemeName}」已成功更新！`)"
-                },
-                {
-                    "source": "Notice(\"Theme \\\"${this.plugin.settings.ThemeName}\\\" updated successfully!\")",
-                    "target": "Notice(\"主題「${this.plugin.settings.ThemeName}」已成功更新！\")"
                 },
                 {
                     "source": "Notice(`Theme \"${this.plugin.settings.ThemeName}\" restored to its original state!`)",
                     "target": "Notice(`主題「${this.plugin.settings.ThemeName}」已還原為原始狀態！`)"
                 },
                 {
-                    "source": "Notice(\"Theme \\\"${this.plugin.settings.ThemeName}\\\" restored to its original state!\")",
-                    "target": "Notice(\"主題「${this.plugin.settings.ThemeName}」已還原為原始狀態！\")"
-                },
-                {
-                    "source": "Notice(`Select a theme first to delete`)",
-                    "target": "Notice(`請先選擇要刪除的主題`)"
-                },
-                {
-                    "source": "Notice(\"Select a theme first to delete\")",
-                    "target": "Notice(\"請先選擇要刪除的主題\")"
-                },
-                {
-                    "source": "Notice(`You cannot delete the default themes`)",
-                    "target": "Notice(`無法刪除預設主題`)"
-                },
-                {
-                    "source": "Notice(\"You cannot delete the default themes\")",
-                    "target": "Notice(\"無法刪除預設主題\")"
-                },
-                {
                     "source": "Notice(`Theme \"${this.plugin.settings.ThemeName}\" deleted successfully!`)",
                     "target": "Notice(`主題「${this.plugin.settings.ThemeName}」已成功刪除！`)"
-                },
-                {
-                    "source": "Notice(\"Theme \\\"${this.plugin.settings.ThemeName}\\\" deleted successfully!\")",
-                    "target": "Notice(\"主題「${this.plugin.settings.ThemeName}」已成功刪除！\")"
-                },
-                {
-                    "source": "Notice(`Set a name for your theme!`)",
-                    "target": "Notice(`請設定主題名稱！`)"
-                },
-                {
-                    "source": "Notice(\"Set a name for your theme!\")",
-                    "target": "Notice(\"請設定主題名稱！\")"
-                },
-                {
-                    "source": "Notice(`You can't overwrite default themes`)",
-                    "target": "Notice(`不能覆寫預設主題`)"
-                },
-                {
-                    "source": "Notice(\"You can't overwrite default themes\")",
-                    "target": "Notice(\"不能覆寫預設主題\")"
                 },
                 {
                     "source": "Notice(`Theme \"${this.plugin.settings.newThemeName}\" updated successfully!`)",
                     "target": "Notice(`主題「${this.plugin.settings.newThemeName}」已成功更新！`)"
                 },
                 {
-                    "source": "Notice(\"Theme \\\"${this.plugin.settings.newThemeName}\\\" updated successfully!\")",
-                    "target": "Notice(\"主題「${this.plugin.settings.newThemeName}」已成功更新！\")"
-                },
-                {
                     "source": "Notice(`Theme \"${this.plugin.settings.newThemeName}\" saved successfully!`)",
                     "target": "Notice(`主題「${this.plugin.settings.newThemeName}」已成功儲存！`)"
-                },
-                {
-                    "source": "Notice(\"Theme \\\"${this.plugin.settings.newThemeName}\\\" saved successfully!\")",
-                    "target": "Notice(\"主題「${this.plugin.settings.newThemeName}」已成功儲存！\")"
-                },
-                {
-                    "source": "displayName:\"⚙️ General\"",
-                    "target": "displayName:\"⚙️ 一般\""
-                },
-                {
-                    "source": "displayName:\"🎨 Appearance & Styling\"",
-                    "target": "displayName:\"🎨 外觀與樣式\""
-                },
-                {
-                    "source": "displayName:\"🖌️ Highlighting\"",
-                    "target": "displayName:\"🖌️ 語法高亮\""
-                },
-                {
-                    "source": "displayName:\"👆 Behavior & Interaction\"",
-                    "target": "displayName:\"👆 行為與互動\""
-                },
-                {
-                    "source": "displayName:\"⌨️ Prompts\"",
-                    "target": "displayName:\"⌨️ 提示字元\""
-                },
-                {
-                    "source": "displayName:\"🧩 Plugin Compatibility\"",
-                    "target": "displayName:\"🧩 插件相容性\""
-                },
-                {
-                    "source": "\"Print to PDF Settings\"",
-                    "target": "\"列印為 PDF 設定\""
-                },
-                {
-                    "source": "\"codeblock.activeLineColor\":\"Code block active line color\"",
-                    "target": "\"codeblock.activeLineColor\":\"程式碼區塊作用中行顏色\""
-                },
-                {
-                    "source": "\"codeblock.backgroundColor\":\"Code block background color\"",
-                    "target": "\"codeblock.backgroundColor\":\"程式碼區塊背景顏色\""
-                },
-                {
-                    "source": "\"codeblock.borderColor\":\"Code block border color\"",
-                    "target": "\"codeblock.borderColor\":\"程式碼區塊邊框顏色\""
-                },
-                {
-                    "source": "\"codeblock.textColor\":\"Code block text color\"",
-                    "target": "\"codeblock.textColor\":\"程式碼區塊文字顏色\""
-                },
-                {
-                    "source": "\"codeblock.bracketHighlightColorMatch\":\"Matching bracket color\"",
-                    "target": "\"codeblock.bracketHighlightColorMatch\":\"配對括號顏色\""
-                },
-                {
-                    "source": "\"codeblock.bracketHighlightColorNoMatch\":\"Non-matching bracket color\"",
-                    "target": "\"codeblock.bracketHighlightColorNoMatch\":\"未配對括號顏色\""
-                },
-                {
-                    "source": "\"codeblock.bracketHighlightBackgroundColorMatch\":\"Matching bracket background color\"",
-                    "target": "\"codeblock.bracketHighlightBackgroundColorMatch\":\"配對括號背景顏色\""
-                },
-                {
-                    "source": "\"codeblock.bracketHighlightBackgroundColorNoMatch\":\"Non-matching bracket background color\"",
-                    "target": "\"codeblock.bracketHighlightBackgroundColorNoMatch\":\"未配對括號背景顏色\""
-                },
-                {
-                    "source": "\"codeblock.selectionMatchHighlightColor\":\"Selection match highlight color\"",
-                    "target": "\"codeblock.selectionMatchHighlightColor\":\"選取文字匹配高亮顏色\""
-                },
-                {
-                    "source": "\"header.backgroundColor\":\"Header background color\"",
-                    "target": "\"header.backgroundColor\":\"標頭背景顏色\""
-                },
-                {
-                    "source": "\"header.textColor\":\"Header text color\"",
-                    "target": "\"header.textColor\":\"標頭文字顏色\""
-                },
-                {
-                    "source": "\"header.lineColor\":\"Header line color\"",
-                    "target": "\"header.lineColor\":\"標頭分隔線顏色\""
-                },
-                {
-                    "source": "\"header.codeBlockLangTextColor\":\"Header language text color\"",
-                    "target": "\"header.codeBlockLangTextColor\":\"標頭語言文字顏色\""
-                },
-                {
-                    "source": "\"header.codeBlockLangBackgroundColor\":\"Header language background color\"",
-                    "target": "\"header.codeBlockLangBackgroundColor\":\"標頭語言背景顏色\""
-                },
-                {
-                    "source": "\"gutter.textColor\":\"Gutter text color\"",
-                    "target": "\"gutter.textColor\":\"行號欄文字顏色\""
-                },
-                {
-                    "source": "\"gutter.backgroundColor\":\"Gutter background color\"",
-                    "target": "\"gutter.backgroundColor\":\"行號欄背景顏色\""
-                },
-                {
-                    "source": "\"gutter.activeLineNrColor\":\"Gutter active line number color\"",
-                    "target": "\"gutter.activeLineNrColor\":\"行號欄作用中行號顏色\""
-                },
-                {
-                    "source": "\"prompt-msf\":\"Metasploit Prefix\"",
-                    "target": "\"prompt-msf\":\"Metasploit 前綴\""
-                },
-                {
-                    "source": "\"prompt-keyword\":\"Metasploit Keyword\"",
-                    "target": "\"prompt-keyword\":\"Metasploit 關鍵字\""
-                },
-                {
-                    "source": "\"prompt-module\":\"Metasploit Module\"",
-                    "target": "\"prompt-module\":\"Metasploit 模組\""
-                },
-                {
-                    "source": "\"prompt-symbol\":\"Symbol (fallback)\"",
-                    "target": "\"prompt-symbol\":\"符號（備用）\""
-                },
-                {
-                    "source": "\"prompt-dollar\":\"Dollar ($)\"",
-                    "target": "\"prompt-dollar\":\"美元符號 ($)\""
-                },
-                {
-                    "source": "\"prompt-at\":\"At (@)\"",
-                    "target": "\"prompt-at\":\"At 符號 (@)\""
-                },
-                {
-                    "source": "\"prompt-colon\":\"Colon (:)\"",
-                    "target": "\"prompt-colon\":\"冒號 (:)\""
-                },
-                {
-                    "source": "\"prompt-dash\":\"Dash (-)\"",
-                    "target": "\"prompt-dash\":\"破折號 (-)\""
-                },
-                {
-                    "source": "\"prompt-hash\":\"Hash (#)\"",
-                    "target": "\"prompt-hash\":\"井號 (#)\""
-                },
-                {
-                    "source": "\"prompt-greater-than\":\"Greater Than (>)\"",
-                    "target": "\"prompt-greater-than\":\"大於符號 (>)\""
-                },
-                {
-                    "source": "\"prompt-zsh-symbol\":\"ZSH Arrow (➜)\"",
-                    "target": "\"prompt-zsh-symbol\":\"ZSH 箭頭 (➜)\""
-                },
-                {
-                    "source": "\"prompt-zsh-status-error\":\"ZSH Error (✗)\"",
-                    "target": "\"prompt-zsh-status-error\":\"ZSH 錯誤 (✗)\""
-                },
-                {
-                    "source": "\"prompt-zsh-status-ok\":\"ZSH Ok (✓)\"",
-                    "target": "\"prompt-zsh-status-ok\":\"ZSH 正常 (✓)\""
-                },
-                {
-                    "source": "\"prompt-kali-symbol\":\"Kali Symbol (㉿)\"",
-                    "target": "\"prompt-kali-symbol\":\"Kali 符號 (㉿)\""
-                },
-                {
-                    "source": "\"prompt-square-open\":\"Square Bracket [\"",
-                    "target": "\"prompt-square-open\":\"方括號 [\""
-                },
-                {
-                    "source": "\"prompt-square-close\":\"Square Bracket ]\"",
-                    "target": "\"prompt-square-close\":\"方括號 ]\""
-                },
-                {
-                    "source": "\"prompt-bracket-open\":\"Round Bracket (\"",
-                    "target": "\"prompt-bracket-open\":\"圓括號 (\""
-                },
-                {
-                    "source": "\"prompt-bracket-close\":\"Round Bracket )\"",
-                    "target": "\"prompt-bracket-close\":\"圓括號 )\""
-                },
-                {
-                    "source": "\"prompt-percent\":\"Percentage (%)\"",
-                    "target": "\"prompt-percent\":\"百分比 (%)\""
-                },
-                {
-                    "source": "displayName:\"\\u2699\\uFE0F General\"",
-                    "target": "displayName:\"\\u2699\\uFE0F 一般\""
-                },
-                {
-                    "source": "displayName:\"\\u{1F3A8} Appearance & Styling\"",
-                    "target": "displayName:\"\\u{1F3A8} 外觀與樣式\""
-                },
-                {
-                    "source": "displayName:\"\\u{1F58C}\\uFE0F Highlighting\"",
-                    "target": "displayName:\"\\u{1F58C}\\uFE0F 語法高亮\""
-                },
-                {
-                    "source": "displayName:\"\\u{1F446} Behavior & Interaction\"",
-                    "target": "displayName:\"\\u{1F446} 行為與互動\""
-                },
-                {
-                    "source": "displayName:\"\\u2328\\uFE0F Prompts\"",
-                    "target": "displayName:\"\\u2328\\uFE0F 提示字元\""
-                },
-                {
-                    "source": "displayName:\"\\u{1F9E9} Plugin Compatibility\"",
-                    "target": "displayName:\"\\u{1F9E9} 插件相容性\""
-                },
-                {
-                    "source": "setButtonText(\"Restore\")",
-                    "target": "setButtonText(\"還原\")"
-                },
-                {
-                    "source": "setButtonText(\"Add\")",
-                    "target": "setButtonText(\"新增\")"
                 },
                 {
                     "source": "setButtonText(\"Clearing...\")",
@@ -4098,18 +2576,6 @@
                     "target": "\"程式碼區塊樣式\""
                 },
                 {
-                    "source": "\"Code block background color\"",
-                    "target": "\"程式碼區塊背景顏色\""
-                },
-                {
-                    "source": "\"Gutter text color\"",
-                    "target": "\"行號欄文字顏色\""
-                },
-                {
-                    "source": "\"Gutter background color\"",
-                    "target": "\"行號欄背景顏色\""
-                },
-                {
                     "source": "\"Active line number color\"",
                     "target": "\"作用中行號顏色\""
                 },
@@ -4124,14 +2590,6 @@
                 {
                     "source": "\"Sets the background color of the code block header.\"",
                     "target": "\"設定程式碼區塊標頭的背景顏色。\""
-                },
-                {
-                    "source": "\"Header text color\"",
-                    "target": "\"標頭文字顏色\""
-                },
-                {
-                    "source": "\"Header line color\"",
-                    "target": "\"標頭分隔線顏色\""
                 },
                 {
                     "source": "\"Sets the color of the separator line at the bottom of the header.\"",
@@ -4174,8 +2632,8 @@
                     "target": "\"註記設定\""
                 },
                 {
-                    "source": "`'${x}' icon color`",
-                    "target": "`「${x}」圖示顏色`"
+                    "source": "`'${L}' icon color`",
+                    "target": "`「${L}」圖示顏色`"
                 },
                 {
                     "source": "\"Language Specific Color Overrides\"",
@@ -4190,24 +2648,8 @@
                     "target": "\"行內程式碼設定\""
                 },
                 {
-                    "source": "\"Inline code background color\"",
-                    "target": "\"行內程式碼背景顏色\""
-                },
-                {
-                    "source": "\"Inline code text color\"",
-                    "target": "\"行內程式碼文字顏色\""
-                },
-                {
                     "source": "\"Codeblock active line color\"",
                     "target": "\"程式碼區塊作用中行顏色\""
-                },
-                {
-                    "source": "'Highlight color (used by the \"hl\" parameter)'",
-                    "target": "'高亮顏色（由「hl」參數使用）'"
-                },
-                {
-                    "source": "\"Sets the default color for highlighting lines using the `hl` parameter (e.g., `hl:5`).\"",
-                    "target": "\"設定使用 `hl` 參數高亮行時的預設顏色（例如 `hl:5`）。\""
                 },
                 {
                     "source": "\"Bracket Highlight & Selection Matching\"",
@@ -4230,10 +2672,6 @@
                     "target": "\"未配對括號的背景顏色\""
                 },
                 {
-                    "source": "\"Selection match highlight color\"",
-                    "target": "\"選取內容比對高亮顏色\""
-                },
-                {
                     "source": "\"Text Highlight\"",
                     "target": "\"文字高亮\""
                 },
@@ -4246,56 +2684,8 @@
                     "target": "\"Frontmatter 樣式\""
                 },
                 {
-                    "source": "\"Property names (e.g. title, tags)\"",
-                    "target": "\"屬性名稱（例如 title、tags）\""
-                },
-                {
-                    "source": "\"Colons, brackets, commas, and list markers (: [ ] , -)\"",
-                    "target": "\"冒號、括號、逗號與清單標記（: [ ] , -）\""
-                },
-                {
-                    "source": "'Quoted values (e.g. \"hello\")'",
-                    "target": "'加引號的值（例如 \"hello\"）'"
-                },
-                {
-                    "source": "\"true / false values\"",
-                    "target": "\"true / false 值\""
-                },
-                {
-                    "source": "\"Numeric values (e.g. 42, 3.14)\"",
-                    "target": "\"數值（例如 42、3.14）\""
-                },
-                {
-                    "source": "\"YAML comments (# ...)\"",
-                    "target": "\"YAML 註解（# ...）\""
-                },
-                {
-                    "source": "\"Unquoted text values (e.g. dates, plain text)\"",
-                    "target": "\"未加引號的文字值（例如日期、純文字）\""
-                },
-                {
-                    "source": "\"If enabled, you can use links in the header, and code blocks as well. For links to work inside code blocks, they must be part of a comment. Examples: [[Document1]], [[Document1|DisplayText]], [[Document1#Paragraph|DisplayText]], [[Document1#^<BlockId>|DisplayText]], [DisplayText](Link), http://example.com etc.\"",
-                    "target": "\"啟用後，你可以在標頭與程式碼區塊中使用連結。若要讓程式碼區塊內的連結生效，連結必須是註解的一部分。例如：[[Document1]]、[[Document1|顯示文字]]、[[Document1#段落|顯示文字]]、[[Document1#^<BlockId>|顯示文字]]、[顯示文字](連結)、http://example.com 等。\""
-                },
-                {
                     "source": "\"Grouped Code Block Settings\"",
                     "target": "\"群組程式碼區塊設定\""
-                },
-                {
-                    "source": "\"Session Only\"",
-                    "target": "\"僅本次工作階段\""
-                },
-                {
-                    "source": "\"Permanent\"",
-                    "target": "\"永久\""
-                },
-                {
-                    "source": "'Show tab \"Add\" and \"Remove\" buttons (only editing view)'",
-                    "target": "'顯示分頁「新增」與「移除」按鈕（僅編輯檢視）'"
-                },
-                {
-                    "source": "'If enabled, a \"+\" button will appear after the last tab to add a new block, and an \"x\" button will appear on each tab to remove it from the group.'",
-                    "target": "'啟用後，最後一個分頁後會出現「+」按鈕以新增區塊，每個分頁上會出現「x」按鈕以從群組移除。'"
                 },
                 {
                     "source": "\"Active tab background color\"",
@@ -4342,44 +2732,8 @@
                     "target": "\"啟用後，收合會使用半收合方式，只顯示前 X 行。請選擇可見行數，也可以啟用額外的展開按鈕。更多資訊請參閱 README。\""
                 },
                 {
-                    "source": "\"Opacity only\"",
-                    "target": "\"僅透明度\""
-                },
-                {
-                    "source": "\"Blur only\"",
-                    "target": "\"僅模糊\""
-                },
-                {
-                    "source": "\"Both\"",
-                    "target": "\"兩者\""
-                },
-                {
-                    "source": "setName(\"Scope\")",
-                    "target": "setName(\"範圍\")"
-                },
-                {
-                    "source": "'Respect \"fold\"'",
-                    "target": "'遵循「fold」'"
-                },
-                {
-                    "source": "\"All code blocks\"",
-                    "target": "\"所有程式碼區塊\""
-                },
-                {
-                    "source": "setName(\"Persistence\")",
-                    "target": "setName(\"保留方式\")"
-                },
-                {
                     "source": "\"Extra Button Settings\"",
                     "target": "\"額外按鈕設定\""
-                },
-                {
-                    "source": ".addOption(We.NONE,\"None\")",
-                    "target": ".addOption(We.NONE,\"無\")"
-                },
-                {
-                    "source": "\"If enabled, in editing mode the 'Copy Code' button will always be visible on collapsed code blocks in the header. In reading mode the 'Copy Code' button will always be visible on collapsed and uncollapsed code blocks as well. Otherwise, it will only appear when hovering over the header (in editing mode) or the code block (in reading mode).\"",
-                    "target": "\"啟用後，在編輯模式中，收合的程式碼區塊標頭會永遠顯示「複製程式碼」按鈕；在閱讀模式中，收合與未收合的程式碼區塊也會永遠顯示「複製程式碼」按鈕。否則，它只會在滑過標頭（編輯模式）或程式碼區塊（閱讀模式）時顯示。\""
                 },
                 {
                     "source": "\"Admonition Settings\"",
@@ -4392,18 +2746,6 @@
                 {
                     "source": "\"Error: Could not get contentDOM.parentElement.\"",
                     "target": "\"錯誤：無法取得 contentDOM.parentElement。\""
-                },
-                {
-                    "source": "\"Error: Could not find original run button.\"",
-                    "target": "\"錯誤：找不到原始執行按鈕。\""
-                },
-                {
-                    "source": "\"Error: Could not find original clear button.\"",
-                    "target": "\"錯誤：找不到原始清除按鈕。\""
-                },
-                {
-                    "source": "\"Error: Could not find original edit button.\"",
-                    "target": "\"錯誤：找不到原始編輯按鈕。\""
                 },
                 {
                     "source": "\"Uncollapse code block\"",
@@ -4446,32 +2788,8 @@
                     "target": "\"重新隱藏已顯示的行\""
                 },
                 {
-                    "source": ".addOption(pt.Zigzag,\"Zigzag\")",
-                    "target": ".addOption(pt.Zigzag,\"鋸齒線\")"
-                },
-                {
-                    "source": ".addOption(pt.Dashed,\"Dashed\")",
-                    "target": ".addOption(pt.Dashed,\"虛線\")"
-                },
-                {
-                    "source": ".addOption(pt.DoubleLine,\"Double Line\")",
-                    "target": ".addOption(pt.DoubleLine,\"雙線\")"
-                },
-                {
-                    "source": ".addOption(ut.Zigzag,\"Zigzag\")",
-                    "target": ".addOption(ut.Zigzag,\"鋸齒線\")"
-                },
-                {
-                    "source": ".addOption(ut.Dashed,\"Dashed\")",
-                    "target": ".addOption(ut.Dashed,\"虛線\")"
-                },
-                {
-                    "source": ".addOption(ut.DoubleLine,\"Double Line\")",
-                    "target": ".addOption(ut.DoubleLine,\"雙線\")"
-                },
-                {
-                    "source": "`regex 無效 \"${i}\" in ${Xi}: ${String(e)}`",
-                    "target": "`regex 無效「${i}」，位於 ${Xi}: ${String(e)}`"
+                    "source": "`regex 無效 \"${i}\" in ${sn}: ${String(e)}`",
+                    "target": "`正規表示式「${i}」無效，請檢查 ${sn}。${String(e)}`"
                 },
                 {
                     "source": "\"Gutter 設定\"",
@@ -4528,6 +2846,238 @@
                 {
                     "source": "a(\"aria:opacity\",\"opacity selection slider\")",
                     "target": "a(\"aria:opacity\",\"不透明度滑桿\")"
+                },
+                {
+                    "source": "\"Prompt Settings\"",
+                    "target": "\"提示字元設定\""
+                },
+                {
+                    "source": "\"Prompt Colors\"",
+                    "target": "\"提示字元顏色\""
+                },
+                {
+                    "source": "type:\"Default\"",
+                    "target": "type:\"預設\""
+                },
+                {
+                    "source": "type:\"Custom\"",
+                    "target": "type:\"自訂\""
+                },
+                {
+                    "source": "displayText:\"Select code\"",
+                    "target": "displayText:\"選取程式碼\""
+                },
+                {
+                    "source": "displayText:\"Delete code block content\"",
+                    "target": "displayText:\"刪除程式碼區塊內容\""
+                },
+                {
+                    "source": "?\"Code wrapped\":\"Code unwrapped\"",
+                    "target": "?\"程式碼已換行\":\"程式碼已取消換行\""
+                },
+                {
+                    "source": "=\"Collapsed Code\"",
+                    "target": "=\"已收合的程式碼\""
+                },
+                {
+                    "source": "`Tab ${y+1}`",
+                    "target": "`分頁 ${y+1}`"
+                },
+                {
+                    "source": "`Tab ${p+1}`",
+                    "target": "`分頁 ${p+1}`"
+                },
+                {
+                    "source": "a(\"ui:dialog\",\"color picker dialog\")",
+                    "target": "a(\"ui:dialog\",\"選色器對話方塊\")"
+                },
+                {
+                    "source": "a(\"aria:input\",\"color input field\")",
+                    "target": "a(\"aria:input\",\"顏色輸入欄位\")"
+                },
+                {
+                    "source": "note:\"Note\"",
+                    "target": "note:\"備註\""
+                },
+                {
+                    "source": "warn:\"Warning\"",
+                    "target": "warn:\"警告\""
+                },
+                {
+                    "source": "todo:\"Todo\"",
+                    "target": "todo:\"待辦事項\""
+                },
+                {
+                    "source": "question:\"Question\"",
+                    "target": "question:\"問題\""
+                },
+                {
+                    "source": "see:\"See Also\"",
+                    "target": "see:\"另請參閱\""
+                },
+                {
+                    "source": "keyword:\"Keyword\"",
+                    "target": "keyword:\"關鍵字\""
+                },
+                {
+                    "source": "string:\"String\"",
+                    "target": "string:\"字串\""
+                },
+                {
+                    "source": "comment:\"Comment\"",
+                    "target": "comment:\"註解\""
+                },
+                {
+                    "source": "function:\"Function\"",
+                    "target": "function:\"函式\""
+                },
+                {
+                    "source": "number:\"Number\"",
+                    "target": "number:\"數字\""
+                },
+                {
+                    "source": "operator:\"Operator\"",
+                    "target": "operator:\"運算子\""
+                },
+                {
+                    "source": "punctuation:\"Punctuation\"",
+                    "target": "punctuation:\"標點符號\""
+                },
+                {
+                    "source": "variable:\"Variable\"",
+                    "target": "variable:\"變數\""
+                },
+                {
+                    "source": "\"class-name\":\"Class Name\"",
+                    "target": "\"class-name\":\"類別名稱\""
+                },
+                {
+                    "source": "builtin:\"Built-in\"",
+                    "target": "builtin:\"內建項目\""
+                },
+                {
+                    "source": "boolean:\"Boolean\"",
+                    "target": "boolean:\"布林值\""
+                },
+                {
+                    "source": "constant:\"Constant\"",
+                    "target": "constant:\"常數\""
+                },
+                {
+                    "source": "property:\"Property\"",
+                    "target": "property:\"屬性\""
+                },
+                {
+                    "source": "tag:\"Tag\"",
+                    "target": "tag:\"標籤\""
+                },
+                {
+                    "source": "\"attr-name\":\"Attribute Name\"",
+                    "target": "\"attr-name\":\"屬性名稱\""
+                },
+                {
+                    "source": "\"attr-value\":\"Attribute Value\"",
+                    "target": "\"attr-value\":\"屬性值\""
+                },
+                {
+                    "source": "namespace:\"Namespace\"",
+                    "target": "namespace:\"命名空間\""
+                },
+                {
+                    "source": "entity:\"Entity\"",
+                    "target": "entity:\"實體\""
+                },
+                {
+                    "source": "doctype:\"Doctype\"",
+                    "target": "doctype:\"文件類型\""
+                },
+                {
+                    "source": "selector:\"Selector\"",
+                    "target": "selector:\"選擇器\""
+                },
+                {
+                    "source": "atrule:\"At-rule\"",
+                    "target": "atrule:\"@ 規則\""
+                },
+                {
+                    "source": "inserted:\"Inserted\"",
+                    "target": "inserted:\"插入內容\""
+                },
+                {
+                    "source": "deleted:\"Deleted\"",
+                    "target": "deleted:\"刪除內容\""
+                },
+                {
+                    "source": "regex:\"Regex\",url:\"URL\"",
+                    "target": "regex:\"正規表示式\",url:\"URL\""
+                },
+                {
+                    "source": "char:\"Character\"",
+                    "target": "char:\"字元\""
+                },
+                {
+                    "source": "symbol:\"Symbol\"",
+                    "target": "symbol:\"符號\""
+                },
+                {
+                    "source": "important:\"Important\"",
+                    "target": "important:\"重要項目\""
+                },
+                {
+                    "source": "\"ui:dialog\":\"color picker dialog\"",
+                    "target": "\"ui:dialog\":\"選色器對話方塊\""
+                },
+                {
+                    "source": "\"btn:toggle\":\"toggle color picker dialog\"",
+                    "target": "\"btn:toggle\":\"開啟或關閉選色器\""
+                },
+                {
+                    "source": "\"btn:swatch\":\"color swatch\"",
+                    "target": "\"btn:swatch\":\"色票\""
+                },
+                {
+                    "source": "\"btn:last-color\":\"use previous color\"",
+                    "target": "\"btn:last-color\":\"使用上一個顏色\""
+                },
+                {
+                    "source": "\"btn:save\":\"Save\"",
+                    "target": "\"btn:save\":\"儲存\""
+                },
+                {
+                    "source": "\"btn:cancel\":\"Cancel\"",
+                    "target": "\"btn:cancel\":\"取消\""
+                },
+                {
+                    "source": "\"btn:clear\":\"Clear\"",
+                    "target": "\"btn:clear\":\"清除\""
+                },
+                {
+                    "source": "\"aria:btn:save\":\"save and close\"",
+                    "target": "\"aria:btn:save\":\"儲存並關閉\""
+                },
+                {
+                    "source": "\"aria:btn:cancel\":\"cancel and close\"",
+                    "target": "\"aria:btn:cancel\":\"取消並關閉\""
+                },
+                {
+                    "source": "\"aria:btn:clear\":\"clear and close\"",
+                    "target": "\"aria:btn:clear\":\"清除並關閉\""
+                },
+                {
+                    "source": "\"aria:input\":\"color input field\"",
+                    "target": "\"aria:input\":\"顏色輸入欄位\""
+                },
+                {
+                    "source": "\"aria:palette\":\"color selection area\"",
+                    "target": "\"aria:palette\":\"顏色選取區\""
+                },
+                {
+                    "source": "\"aria:hue\":\"hue selection slider\"",
+                    "target": "\"aria:hue\":\"色相滑桿\""
+                },
+                {
+                    "source": "\"aria:opacity\":\"selection slider\"",
+                    "target": "\"aria:opacity\":\"不透明度滑桿\""
                 }
             ]
         },
