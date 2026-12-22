@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-outliner",
-        "version": "4.16.6",
+        "version": "4.16.7",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "4.16.6",
+        "supportedVersions": "4.16.7",
         "author": "Chico",
-        "updatedAt": 1797597944103
+        "updatedAt": 1797930272354
     },
     "dict": {
         "main.js": {
