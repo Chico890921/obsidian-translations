@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-book-search-plugin",
-        "version": "0.8.0",
+        "version": "0.15.1",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.8.0",
+        "supportedVersions": "0.15.1",
         "author": "Chico",
-        "updatedAt": 1797777873566
+        "updatedAt": 1797956331750
     },
     "dict": {
         "main.js": {
@@ -21,21 +21,9 @@
                 },
                 {
                     "type": "CallExpression",
-                    "name": "addOption",
-                    "source": "naver (Korean)",
-                    "target": "naver（韓國）"
-                },
-                {
-                    "type": "CallExpression",
                     "name": "error",
                     "source": "Error downloading or saving image:",
                     "target": "下載或儲存圖片時發生錯誤："
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setButtonText",
-                    "source": "Save",
-                    "target": "儲存"
                 },
                 {
                     "type": "CallExpression",
@@ -48,24 +36,6 @@
                     "name": "setButtonText",
                     "source": "Save Key",
                     "target": "儲存金鑰"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setDesc",
-                    "source": "New book notes will be placed here.",
-                    "target": "新書籍筆記會放在這裡。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setDesc",
-                    "source": "Enter the file name format.",
-                    "target": "輸入檔案名稱格式。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setDesc",
-                    "source": "Choose the service provider you want to use to search your books.",
-                    "target": "選擇要用來搜尋書籍的服務提供者。"
                 },
                 {
                     "type": "CallExpression",
@@ -114,24 +84,6 @@
                     "name": "setDesc",
                     "source": "**WARNING** please use this field after you must understand Google Cloud API, such as API key security.",
                     "target": "**警告** 請在了解 Google Cloud API（例如 API 金鑰安全性）後再使用此欄位。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setDesc",
-                    "source": "check whether API key is saved. It does not guarantee that the API key is valid or invalid.",
-                    "target": "檢查 API 金鑰是否已儲存。這不保證 API 金鑰有效或無效。"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setName",
-                    "source": "Client ID",
-                    "target": "用戶端 ID"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setName",
-                    "source": "Client Secret",
-                    "target": "用戶端密鑰"
                 },
                 {
                     "type": "CallExpression",
@@ -226,12 +178,6 @@
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
-                    "source": "Example: folder1/folder2",
-                    "target": "範例：folder1/folder2"
-                },
-                {
-                    "type": "CallExpression",
-                    "name": "setPlaceholder",
                     "source": "Example: {{title}} - {{author}}",
                     "target": "範例：{{title}} - {{author}}"
                 },
@@ -274,18 +220,6 @@
                 {
                     "type": "NewExpression",
                     "name": "Notice",
-                    "source": "API key exist.",
-                    "target": "API 金鑰已存在。"
-                },
-                {
-                    "type": "NewExpression",
-                    "name": "Notice",
-                    "source": "API key does not exist.",
-                    "target": "API 金鑰不存在。"
-                },
-                {
-                    "type": "NewExpression",
-                    "name": "Notice",
                     "source": "API key Saved",
                     "target": "API 金鑰已儲存"
                 },
@@ -310,12 +244,6 @@
                 {
                     "type": "ObjectProperty",
                     "name": "text",
-                    "source": "Service Provider Setting",
-                    "target": "服務提供者設定"
-                },
-                {
-                    "type": "ObjectProperty",
-                    "name": "text",
                     "source": "Files will be available as templates.",
                     "target": "檔案將作為範本提供。"
                 },
@@ -324,12 +252,6 @@
                     "name": "text",
                     "source": "Example Template",
                     "target": "範例範本"
-                },
-                {
-                    "type": "ObjectProperty",
-                    "name": "text",
-                    "source": "Set your Books API key.",
-                    "target": "設定圖書 API 金鑰。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -354,6 +276,240 @@
                     "name": "setPlaceholder",
                     "source": "Example: templates/template-file",
                     "target": "範例：templates/template-file"
+                },
+                {
+                    "source": "kakao (Korean)",
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "target": "Kakao（韓國）"
+                },
+                {
+                    "source": "New book notes will be placed here. Variables work, e.g. Books/{{author}}.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "新建的書籍筆記會存放在這裡。路徑可使用變數，例如 Books/{{author}}。"
+                },
+                {
+                    "source": "Enter the file name format. Use / to create subfolders, e.g. {{author}}/{{title}}.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "輸入檔名格式。用 / 建立子資料夾，例如 {{author}}/{{title}}。"
+                },
+                {
+                    "source": "The \"Append book to note\" command adds each book to the end of this note, and creates it if needed. Variables work, e.g. Daily/{{DATE:YYYY-MM-DD}}.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "「將書籍加入筆記末尾」指令會把每本書的資料加到這篇筆記末尾。若筆記不存在，外掛會自動建立。路徑可使用變數，例如 Daily/{{DATE:YYYY-MM-DD}}。"
+                },
+                {
+                    "source": "Choose the service provider you want to use to search your books. Open Library works without an API key; Google Books requires one.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "選擇搜尋書籍時使用的服務。Open Library 無須 API 金鑰，Google 圖書則需要。"
+                },
+                {
+                    "source": "Fill the search box with the text selected in the editor.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "自動將編輯器中選取的文字填入搜尋欄。"
+                },
+                {
+                    "source": "Sends a real request to Kakao to check whether your saved REST API key works.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "向 Kakao 傳送實際請求，確認已儲存的 REST API 金鑰能否使用。"
+                },
+                {
+                    "source": "Sends a real request to Google Books to check whether your saved API key works.",
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "target": "向 Google 圖書傳送實際請求，確認已儲存的 API 金鑰能否使用。"
+                },
+                {
+                    "source": "Note to append to",
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "target": "要附加書籍資料的筆記"
+                },
+                {
+                    "source": "Use Selected Text as Search Query",
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "target": "以選取的文字搜尋"
+                },
+                {
+                    "source": "Kakao REST API Key",
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "target": "Kakao REST API 金鑰"
+                },
+                {
+                    "source": "Kakao Status Check",
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "target": "檢查 Kakao 連線"
+                },
+                {
+                    "source": "Example: Books/{{author}}",
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "target": "範例：Books/{{author}}"
+                },
+                {
+                    "source": "Example: Antilibrary",
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "target": "範例：Antilibrary"
+                },
+                {
+                    "source": "High-resolution cover check failed, keeping the thumbnail.",
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "target": "無法確認是否有高解析度封面，將繼續使用縮圖。"
+                },
+                {
+                    "source": "Enter a key first",
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "target": "請先輸入金鑰。"
+                },
+                {
+                    "source": "Kakao API key Saved",
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "target": "已儲存 Kakao API 金鑰。"
+                },
+                {
+                    "source": "Service provider switched to Open Library. Search again.",
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "target": "已切換至 Open Library，請重新搜尋。"
+                },
+                {
+                    "source": "Could not save the setting. Choose Open Library in the plugin settings.",
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "target": "無法儲存設定。請在外掛設定中選擇 Open Library。"
+                },
+                {
+                    "source": "Kakao REST API key works. / 카카오 REST API 키가 정상 동작합니다.",
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "target": "Kakao REST API 金鑰可正常使用。"
+                },
+                {
+                    "source": "Insert book at cursor",
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "target": "在游標處插入書籍資料"
+                },
+                {
+                    "source": "Append book to note",
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "target": "將書籍加入筆記末尾"
+                },
+                {
+                    "source": "Needed for the \"kakao\" service provider. Create an app in Kakao Developers and copy its REST API key. Do not share your key with anyone.",
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "target": "使用 Kakao 搜尋時需要這把金鑰。請在 Kakao Developers 建立應用程式，並複製該應用程式的 REST API 金鑰。請勿與他人共用金鑰。"
+                },
+                {
+                    "source": "For security reason, saved key is not shown in this field after saved.",
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "target": "為了安全起見，儲存後此欄位不會顯示金鑰。"
+                },
+                {
+                    "source": "Set your Books API key. Google Books does not allow searches without one.",
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "target": "請設定 Google 圖書 API 金鑰。沒有金鑰就無法使用 Google 圖書搜尋。"
+                },
+                {
+                    "source": "Switch to Open Library",
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "target": "切換至 Open Library"
+                },
+                {
+                    "type": "VariableDeclarator",
+                    "name": "fr",
+                    "source": "Google Books no longer allows searches without an API key. Add your own key in the plugin settings (Google API Settings), or switch the service provider to Open Library (no key needed) or Kakao (needs a free Kakao key).",
+                    "target": "使用 Google 圖書搜尋必須提供 API 金鑰。請在外掛的「Google API 設定」中輸入自己的金鑰，或改用 Open Library（無須金鑰）或 Kakao（須申請免費金鑰）。"
+                },
+                {
+                    "type": "VariableDeclarator",
+                    "name": "Bt",
+                    "source": "카카오 REST API 키를 설정해 주세요. 카카오 디벨로퍼스에서 앱을 만들면 발급됩니다. / Set your Kakao REST API key in the plugin settings (Kakao API Settings).",
+                    "target": "請在 Kakao Developers 建立應用程式以取得 REST API 金鑰，然後在外掛的「Kakao API 設定」中輸入金鑰。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createHeader",
+                    "source": "Append to Note Settings",
+                    "target": "附加至筆記的設定"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Append template file",
+                    "target": "附加內容範本檔案"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Example: templates/append-template",
+                    "target": "範例：templates/append-template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createHeader",
+                    "source": "Kakao API Settings",
+                    "target": "Kakao API 設定"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Checking...",
+                    "target": "檢查中…"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "showNotice",
+                    "source": "Switch to editing view to insert a book at the cursor.",
+                    "target": "請切換至編輯模式，才能在游標處插入書籍資料。"
+                },
+                {
+                    "type": "VariableDeclarator",
+                    "name": "g",
+                    "source": "The note changed during the search, so nothing was inserted.",
+                    "target": "搜尋期間已切換筆記，因此未插入書籍資料。"
+                },
+                {
+                    "type": "VariableDeclarator",
+                    "name": "d",
+                    "source": "Nothing to insert: the template has no text below the frontmatter.",
+                    "target": "範本的 YAML 屬性區塊下方沒有正文，無法插入書籍資料。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "showNotice",
+                    "source": "Set the note to append to in the Book Search settings first.",
+                    "target": "請先在 Book Search 設定中指定「要附加書籍資料的筆記」。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "showNotice",
+                    "source": "The note to append to has no name for this book. Check the setting.",
+                    "target": "無法根據這本書的資料產生目標筆記的檔名。請檢查「要附加書籍資料的筆記」設定。"
+                },
+                {
+                    "type": "VariableDeclarator",
+                    "name": "p",
+                    "source": "Nothing to append: the template has no text below the frontmatter.",
+                    "target": "範本的 YAML 屬性區塊下方沒有正文，無法附加書籍資料。"
                 }
             ],
             "regex": [
@@ -394,10 +550,6 @@
                     "target": "Error(\"不支援此服務提供者。\")"
                 },
                 {
-                    "source": "\"네이버 개발자센터에서 \\\"Client ID\\\"와 \\\"Client Secret\\\"를 발급받아 설정해주세요.\"",
-                    "target": "\"請至 Naver 開發人員中心申請用戶端 ID 和用戶端密鑰，並在設定中填入。\""
-                },
-                {
                     "source": "Notice(\"Failed to read the daily note template\")",
                     "target": "Notice(\"無法讀取每日筆記範本。\")"
                 },
@@ -406,12 +558,124 @@
                     "target": "Error(\"範本語法有誤。\")"
                 },
                 {
-                    "source": "Error(`Request failed, status ${n.status}`)",
-                    "target": "Error(`請求失敗，狀態碼為 ${n.status}。`)"
+                    "source": "\"The request quota for your API key has been exceeded. Try again later, or switch the service provider to Open Library in the plugin settings.\"",
+                    "target": "\"你的 API 金鑰已超過請求配額。請稍後再試，或在外掛設定中將服務提供者改為 Open Library。\""
                 },
                 {
-                    "source": "Error(`Failed to download image: ${n.status}`)",
-                    "target": "Error(`無法下載圖片，狀態碼為 ${n.status}。`)"
+                    "source": "\"Check that your Google Books API key is correct and that the Books API is enabled for it in Google Cloud.\"",
+                    "target": "\"請確認 Google 圖書 API 金鑰正確，且已在 Google Cloud 為該金鑰所屬的專案啟用 Books API。\""
+                },
+                {
+                    "source": "\"Google rejected the request. If you set an API key it may be invalid; otherwise set a valid Google Books API key in the plugin settings.\"",
+                    "target": "\"Google 拒絕了請求。若已設定 API 金鑰，金鑰可能無效。若尚未設定，請在外掛設定中輸入有效的 Google 圖書 API 金鑰。\""
+                },
+                {
+                    "source": "\"Google did not authorize the request. Check your Google Books API key in the plugin settings.\"",
+                    "target": "\"Google 未授權這項請求。請檢查外掛設定中的 Google 圖書 API 金鑰。\""
+                },
+                {
+                    "source": "\"Google Books is temporarily unavailable. Try again later.\"",
+                    "target": "\"Google 圖書暫時無法使用，請稍後再試。\""
+                },
+                {
+                    "source": "\"Check your network connection and the plugin settings.\"",
+                    "target": "\"請檢查網路連線與外掛設定。\""
+                },
+                {
+                    "source": "\"API key works.\"",
+                    "target": "\"API 金鑰可正常使用。\""
+                },
+                {
+                    "source": "\"Request succeeded (no API key set).\"",
+                    "target": "\"請求成功（未設定 API 金鑰）。\""
+                },
+                {
+                    "source": "\"카카오가 요청을 인증하지 못했습니다. 설정(Kakao API Settings)의 REST API 키가 맞는지 확인하세요. 앱 키 중 \\\"REST API 키\\\"여야 합니다. / Kakao did not authorize the request. Check that the REST API key in the plugin settings is correct (it must be the REST API key, not another app key).\"",
+                    "target": "\"Kakao 未授權這項請求。請檢查「Kakao API 設定」中的金鑰，並確認使用的是 REST API 金鑰，其他類型的應用程式金鑰不適用。\""
+                },
+                {
+                    "source": "\"요청이 올바르지 않습니다. 검색어를 확인하세요. / The request was rejected. Check your search query.\"",
+                    "target": "\"Kakao 拒絕了請求。請檢查搜尋字詞。\""
+                },
+                {
+                    "source": "\"카카오 API 호출 한도(책 검색 하루 30,000건)를 초과했습니다. 잠시 후 다시 시도하거나 서비스 제공자를 Google로 바꾸세요. / The Kakao request quota (30,000 book searches per day) has been exceeded. Try again later, or switch the service provider to Google.\"",
+                    "target": "\"已超過 Kakao 每日 30,000 次書籍搜尋的配額。請稍後再試，或將服務提供者改為 Google。\""
+                },
+                {
+                    "source": "\"카카오 서버가 일시적으로 응답하지 않습니다. 잠시 후 다시 시도하세요. / Kakao is temporarily unavailable. Try again later.\"",
+                    "target": "\"Kakao 暫時無法使用，請稍後再試。\""
+                },
+                {
+                    "source": "\"네트워크 연결과 플러그인 설정을 확인하세요. / Check your network connection and the plugin settings.\"",
+                    "target": "\"請檢查網路連線與外掛設定。\""
+                },
+                {
+                    "source": "`Request failed, status ${e}. ${fr}`",
+                    "target": "`請求失敗，狀態碼為 ${e}。${fr}`"
+                },
+                {
+                    "source": "`Request failed. ${(o=n==null?void 0:n.message)!=null?o:n}`",
+                    "target": "`請求失敗。${(o=n==null?void 0:n.message)!=null?o:n}`"
+                },
+                {
+                    "source": "`\\uCE74\\uCE74\\uC624 \\uC571\\uC5D0\\uC11C \\uC774 API\\uB97C \\uC0AC\\uC6A9\\uD560 \\uC218 \\uC5C6\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624 \\uB514\\uBCA8\\uB85C\\uD37C\\uC2A4(${Ko})\\uC5D0\\uC11C \\uC571\\uC774 \\uD65C\\uC131\\uD654\\uB418\\uC5B4 \\uC788\\uB294\\uC9C0 \\uD655\\uC778\\uD558\\uC138\\uC694. / Kakao denied access. Check in Kakao Developers that your app is active.`",
+                    "target": "`Kakao 拒絕存取此 API。請前往 Kakao Developers（${Ko}）確認應用程式已啟用。`"
+                },
+                {
+                    "source": "`Request failed. ${(t=o==null?void 0:o.message)!=null?t:o}`",
+                    "target": "`請求失敗。${(t=o==null?void 0:o.message)!=null?t:o}`"
+                },
+                {
+                    "source": "`Request failed, status ${t}`",
+                    "target": "`請求失敗，狀態碼為 ${t}`"
+                },
+                {
+                    "source": "`Text added for each book. When empty: ${st}. {{noteName}} is the file name of the book note; a {{title}} link breaks when the file name format differs from the title.`",
+                    "target": "`每本書要附加的內容。留空時使用 ${st}。{{noteName}} 代表書籍筆記的檔名。若檔名與書名不同，使用 {{title}} 建立的連結會失效。`"
+                },
+                {
+                    "source": "`Failed to read the daily note template '${n}'`",
+                    "target": "`無法讀取每日筆記範本「${n}」。`"
+                },
+                {
+                    "source": "`\\uB124\\uC774\\uBC84 \\uCC45 \\uAC80\\uC0C9 API\\uB294 ${Eo}\\uC5D0 \\uC885\\uB8CC\\uB418\\uC5B4 \\uC9C0\\uC6D0\\uC774 \\uC81C\\uAC70\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624(Kakao) \\uCC45 \\uAC80\\uC0C9\\uC744 \\uC4F0\\uB824\\uBA74 \\uC124\\uC815\\uC5D0\\uC11C \\uCE74\\uCE74\\uC624 REST API \\uD0A4\\uB97C \\uC785\\uB825\\uD558\\uACE0 \\uC11C\\uBE44\\uC2A4 \\uC81C\\uACF5\\uC790\\uB97C kakao\\uB85C \\uC120\\uD0DD\\uD558\\uC138\\uC694. \\uB610\\uB294 Google(API \\uD0A4 \\uD544\\uC694), Open Library\\uB97C \\uC120\\uD0DD\\uD560 \\uC218 \\uC788\\uC2B5\\uB2C8\\uB2E4. / The Naver book search API was shut down on ${Eo} and support for it has been removed. To use Kakao book search, enter a Kakao REST API key in the settings and select the kakao provider, or choose Google (API key required) or Open Library.`",
+                    "target": "`Naver 書籍搜尋服務異動（${Eo}）\\nNaver 已於 ${Eo} 終止書籍搜尋 API 服務，外掛已移除相關支援。若要改用 Kakao，請在設定中輸入 Kakao REST API 金鑰，並將服務提供者改為 Kakao。也可以選擇 Google（需要 API 金鑰）或 Open Library。`"
+                },
+                {
+                    "source": "`Failed to download image: ${i.status}`",
+                    "target": "`無法下載圖片，狀態碼為 ${i.status}。`"
+                },
+                {
+                    "source": "`Failed to save the cover image: ${i instanceof Error?i.message:String(i)}`",
+                    "target": "`無法儲存封面圖片。${i instanceof Error?i.message:String(i)}`"
+                },
+                {
+                    "source": "`Templater could not process the template: ${i}`",
+                    "target": "`Templater 無法處理範本。${i}`"
+                },
+                {
+                    "source": "`The append template \"${t}\" is missing or empty.`",
+                    "target": "`找不到附加內容範本「${t}」，或範本內容為空。`"
+                },
+                {
+                    "source": "`Added to ${d.path}`",
+                    "target": "`已加入 ${d.path}`"
+                },
+                {
+                    "source": "`${To}\n(Service provider was switched to ${this.settings.serviceProvider}.)`",
+                    "target": "`${To}\n（服務提供者已切換為 ${this.settings.serviceProvider}。）`"
+                },
+                {
+                    "source": "`${o.message}. ${pr(o.status,!!this.apiKey)}`",
+                    "target": "`${o.message}。${pr(o.status,!!this.apiKey)}`"
+                },
+                {
+                    "source": "`${n.message}. ${pr(n.status,!!e)}`",
+                    "target": "`${n.message}。${pr(n.status,!!e)}`"
+                },
+                {
+                    "source": "`${o.message}. ${gr(o.status)}`",
+                    "target": "`${o.message}。${gr(o.status)}`"
                 }
             ]
         },
