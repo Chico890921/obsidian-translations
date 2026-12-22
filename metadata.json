@@ -368,13 +368,13 @@
         "plugin": "obsidian-outliner",
         "type": "plugin",
         "language": "zh-tw",
-        "version": "4.16.7",
-        "supported_versions": "4.16.7",
+        "version": "4.16.8",
+        "supported_versions": "4.16.8",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
-        "hash": "06726610067266100672661006726610",
+        "hash": "7a4bb1b97a4bb1b97a4bb1b97a4bb1b9",
         "created_at": "2026-05-25T03:48:09.000Z",
-        "updated_at": "2026-12-22T09:05:50.719Z"
+        "updated_at": "2026-12-22T14:14:45.079Z"
     },
     {
         "id": "yjeEvNanhN3OFH4dAT52tX-1U9vFLjqJ",
