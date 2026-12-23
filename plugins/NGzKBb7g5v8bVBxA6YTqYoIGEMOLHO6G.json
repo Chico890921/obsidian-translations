@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-outliner",
-        "version": "4.16.10",
+        "version": "4.17.0",
         "title": "[zh-tw] Outliner",
         "description": "Outliner Localization & Tweaks",
         "language": "zh-tw",
-        "supportedVersions": "4.16.10",
+        "supportedVersions": "4.17.0",
         "author": "Chico",
-        "updatedAt": 1797982021475
+        "updatedAt": 1798045609844
     },
     "dict": {
         "main.js": {
@@ -276,6 +276,36 @@
                     "name": "Notice",
                     "source": "Outliner cannot drag this list structure. Check indented text or code blocks, or move the item with cut and paste.",
                     "target": "Outliner 無法拖曳這種結構的清單。請檢查縮排文字或程式碼區塊，或改用剪下和貼上來移動項目。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Ordered list renumbering",
+                    "target": "編號清單的重新編號方式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Choose how Outliner renumbers ordered lists when items are added, moved or indented. This does not disable Obsidian’s own Smart lists behavior.",
+                    "target": "選擇新增、移動或縮排清單項目時，Outliner 如何重新編號。這項設定不會停用 Obsidian 內建的「智慧清單」功能。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "start-from-1",
+                    "source": "Always start from 1",
+                    "target": "一律從 1 開始編號"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "keep-first-number",
+                    "source": "Start from the first item's number",
+                    "target": "從各層第一個項目的編號開始"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "disabled",
+                    "source": "Don't renumber automatically",
+                    "target": "不自動重新編號"
                 }
             ],
             "regex": [
