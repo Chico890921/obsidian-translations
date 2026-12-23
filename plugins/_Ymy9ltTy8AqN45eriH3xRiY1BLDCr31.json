@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-tasks-plugin",
-        "version": "8.7.0",
+        "version": "8.8.0",
         "title": "[zh-tw] Tasks",
         "description": "Tasks 繁體中文翻譯",
         "language": "zh-tw",
-        "supportedVersions": "8.7.0",
+        "supportedVersions": "8.8.0",
         "author": "Chico",
-        "updatedAt": 1795864958295
+        "updatedAt": 1798045784608
     },
     "dict": {
         "main.js": {
@@ -5409,7 +5409,7 @@
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "oS",
+                    "name": "$S",
                     "source": "Toggle task done",
                     "target": "切換任務完成狀態"
                 },
@@ -5421,25 +5421,25 @@
                 },
                 {
                     "type": "CallExpression",
-                    "name": "Ir",
+                    "name": "Ur",
                     "source": "Recurs",
                     "target": "重複規則"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "Ir",
+                    "name": "Ur",
                     "source": "Status",
                     "target": "狀態"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "Ir",
+                    "name": "Ur",
                     "source": "Description",
                     "target": "描述"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "Ir",
+                    "name": "Ur",
                     "source": "Only future dates:",
                     "target": "僅使用未來日期："
                 },
@@ -8164,8 +8164,8 @@
                     "target": "heading:\"任務輸入\""
                 },
                 {
-                    "source": "f=te=>te.charAt(0).toUpperCase()+te.slice(1).replace(\"_\",\" \")",
-                    "target": "f=te=>({__proto__:null,priority:\"Priority\",recurrence:\"Recurrence\",due:\"Due\",scheduled:\"Scheduled\",start:\"Start\",before_this:\"Before this\",after_this:\"After this\",status:\"Status\",created:\"Created\",done:\"Done\",cancelled:\"Cancelled\"})[te]??(te.charAt(0).toUpperCase()+te.slice(1).replace(\"_\",\" \"))"
+                    "source": "p=X=>X.charAt(0).toUpperCase()+X.slice(1).replace(\"_\",\" \")",
+                    "target": "p=X=>({__proto__:null,priority:\"Priority\",recurrence:\"Recurrence\",due:\"Due\",scheduled:\"Scheduled\",start:\"Start\",before_this:\"Before this\",after_this:\"After this\",status:\"Status\",created:\"Created\",done:\"Done\",cancelled:\"Cancelled\"})[X]??(X.charAt(0).toUpperCase()+X.slice(1).replace(\"_\",\" \"))"
                 },
                 {
                     "source": "priority:\"Priority\"",
@@ -8212,8 +8212,8 @@
                     "target": "__proto__:null,priority:\"優先順序\",recurrence:\"重複規則\",due:\"截止日期\",scheduled:\"排定日期\",start:\"開始日期\",before_this:\"前置任務\",after_this:\"後續任務\",status:\"狀態\",created:\"建立日期\",done:\"完成日期\",cancelled:\"取消日期\""
                 },
                 {
-                    "source": "Q(()=>jr(e(),o()))",
-                    "target": "Q(()=>jr(({__proto__:null,due:\"due\",scheduled:\"scheduled\",start:\"start\",created:\"created\",done:\"done\",cancelled:\"cancelled\"})[e()]??e(),o()))"
+                    "source": "K(()=>Ur(e(),o()))",
+                    "target": "K(()=>Ur(({__proto__:null,due:\"due\",scheduled:\"scheduled\",start:\"start\",created:\"created\",done:\"done\",cancelled:\"cancelled\"})[e()]??e(),o()))"
                 },
                 {
                     "source": "due:\"due\"",
@@ -8240,36 +8240,36 @@
                     "target": "cancelled:\"取消日期\""
                 },
                 {
-                    "source": "h().substring(0,O())",
-                    "target": "h()+\" (\""
+                    "source": "m().substring(0,O())",
+                    "target": "m()+\" (\""
                 },
                 {
-                    "source": "h().substring(O(),O()+1)",
+                    "source": "m().substring(O(),O()+1)",
                     "target": "b().toUpperCase()"
                 },
                 {
-                    "source": "h().substring(O()+1)",
+                    "source": "m().substring(O()+1)",
                     "target": "\")\""
                 },
                 {
-                    "source": "var q=MV(),X=pt(q),G=Me(X);Vn(G,l)",
-                    "target": "var q=MV(),X=pt(q),G=Me(X);Vn(G,()=>l().replace(/<i>invalid [a-z]+ date<\\/i>/g,\"<i>日期無效</i>\"))"
+                    "source": "var Y=QV(),$=pt(Y),Q=Ae($);Gn(Q,l)",
+                    "target": "var Y=QV(),$=pt(Y),Q=Ae($);Gn(Q,()=>l().replace(/<i>invalid [a-z]+ date<\\/i>/g,\"<i>日期無效</i>\"))"
                 },
                 {
-                    "source": "function nA(r){return`task${r!==1?\"s\":\"\"}`}",
-                    "target": "function nA(r){return`個任務${r!==1?\"\":\"\"}`}"
+                    "source": "function mA(r){return`task${r!==1?\"s\":\"\"}`}",
+                    "target": "function mA(r){return`個任務${r!==1?\"\":\"\"}`}"
                 },
                 {
-                    "source": "function Rh(r,t){return r===t?`${r} ${nA(r)}`:`${r} of ${t} ${nA(t)}`}",
-                    "target": "function Rh(r,t){return r===t?`${r} ${nA(r)}`:`${r} / ${t} ${nA(t)}`}"
+                    "source": "function qh(r,t){return r===t?`${r} ${mA(r)}`:`${r} of ${t} ${mA(t)}`}",
+                    "target": "function qh(r,t){return r===t?`${r} ${mA(r)}`:`${r} / ${t} ${mA(t)}`}"
                 },
                 {
-                    "source": "wP(d,c,t,n,\"Clear\",",
-                    "target": "wP(d,c,t,n,\"清除\","
+                    "source": "qP(d,c,t,n,\"Clear\",",
+                    "target": "qP(d,c,t,n,\"清除\","
                 },
                 {
-                    "source": "wP(d,c,t,n,\"Today\",",
-                    "target": "wP(d,c,t,n,\"今天\","
+                    "source": "qP(d,c,t,n,\"Today\",",
+                    "target": "qP(d,c,t,n,\"今天\","
                 },
                 {
                     "source": ">Priority</label>",
@@ -8344,8 +8344,8 @@
                     "target": ">還原預設順序</button>"
                 },
                 {
-                    "source": "`Change Priority to: ${Nn.priorityNameUsingNormal(this.newPriority)}`",
-                    "target": "`將優先順序變更為：${({Highest:\"最高\",High:\"高\",Medium:\"中\",Normal:\"一般\",Low:\"低\",Lowest:\"最低\"})[Nn.priorityNameUsingNormal(this.newPriority)]??Nn.priorityNameUsingNormal(this.newPriority)}`"
+                    "source": "`Change Priority to: ${In.priorityNameUsingNormal(this.newPriority)}`",
+                    "target": "`將優先順序變更為：${({Highest:\"最高\",High:\"高\",Medium:\"中\",Normal:\"一般\",Low:\"低\",Lowest:\"最低\"})[In.priorityNameUsingNormal(this.newPriority)]??In.priorityNameUsingNormal(this.newPriority)}`"
                 },
                 {
                     "source": "\"Increase Priority\"",
@@ -8372,12 +8372,68 @@
                     "target": "`\n你可以在 Tasks 設定中定義「${r}」的查詢指令。`"
                 },
                 {
-                    "source": "`\nDid you mean:\n  ${lM(i)}`",
-                    "target": "`\n你是否要找以下預設集？\n  ${lM(i)}`"
+                    "source": "`\nDid you mean:\n  ${_M(i)}`",
+                    "target": "`\n你是否要找以下預設集？\n  ${_M(i)}`"
                 },
                 {
-                    "source": "`\nThe following presets are defined in the Tasks settings:\n  ${lM(t)}`",
-                    "target": "`\nTasks 設定中已定義下列預設集：\n  ${lM(t)}`"
+                    "source": "`\nThe following presets are defined in the Tasks settings:\n  ${_M(t)}`",
+                    "target": "`\nTasks 設定中已定義下列預設集：\n  ${_M(t)}`"
+                },
+                {
+                    "source": "function cp(r){return Io(r.replace(\"Date\",\" date\"))}",
+                    "target": "function cp(r){return({__proto__:null,createdDate:\"建立日期\",startDate:\"開始日期\",scheduledDate:\"排定日期\",dueDate:\"截止日期\",doneDate:\"完成日期\",cancelledDate:\"取消日期\"})[r]??Io(r.replace(\"Date\",\" date\"))}"
+                },
+                {
+                    "source": "`Add ${t}: ${this.relativeDayName()}`",
+                    "target": "`新增${t}：${this.relativeDayName()}`"
+                },
+                {
+                    "source": "`Change ${t} to: ${this.relativeDayName()}`",
+                    "target": "`將${t}變更為${this.relativeDayName()}`"
+                },
+                {
+                    "source": "switch(this.daysFromToday){case 0:return\"Today\"",
+                    "target": "switch(this.daysFromToday){case 0:return\"今天\""
+                },
+                {
+                    "source": "case 1:return\"Tomorrow\"",
+                    "target": "case 1:return\"明天\""
+                },
+                {
+                    "source": "case-1:return\"Yesterday\"",
+                    "target": "case-1:return\"昨天\""
+                },
+                {
+                    "source": "`Today ${this.daysFromToday>0?\"+\":\"\"}${this.daysFromToday} days`",
+                    "target": "`今天 ${this.daysFromToday>0?\"+\":\"\"}${this.daysFromToday} 天`"
+                },
+                {
+                    "source": "`Move ${cp(this.dateFieldToEdit)} by: ${t}${Math.abs(this.amount)} ${e}`",
+                    "target": "`調整${cp(this.dateFieldToEdit)}：${t}${Math.abs(this.amount)} ${({__proto__:null,day:\"天\",days:\"天\",week:\"週\",weeks:\"週\"})[e]??e}`"
+                },
+                {
+                    "source": "`Remove ${cp(r)}`",
+                    "target": "`移除${cp(r)}`"
+                },
+                {
+                    "source": "\"Cannot change date: line is not a task or does not match global filter\"",
+                    "target": "\"無法變更日期：此行不是任務，或不符合全域篩選條件\""
+                },
+                {
+                    "source": "parsedRecurrence:\"<i>not recurring</>\"",
+                    "target": "parsedRecurrence:\"<i>不重複</>\""
+                },
+                {
+                    "source": "parsedRecurrence:\"<i>due, scheduled or start date required</i>\"",
+                    "target": "parsedRecurrence:\"<i>請設定截止日期、排定日期或開始日期</i>\""
+                },
+                {
+                    "source": "parsedRecurrence:\"<i>invalid recurrence rule</i>\"",
+                    "target": "parsedRecurrence:\"<i>重複規則無效</i>\""
+                },
+                {
+                    "source": "\"Filter results\"",
+                    "target": "\"篩選結果\""
                 }
             ]
         },
