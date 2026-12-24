@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-book-search-plugin",
-        "version": "0.17.0",
+        "version": "0.18.0",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.17.0",
+        "supportedVersions": "0.18.0",
         "author": "Chico",
-        "updatedAt": 1798027271354
+        "updatedAt": 1798129439419
     },
     "dict": {
         "main.js": {
@@ -648,16 +648,16 @@
                     "target": "\"請檢查網路連線與外掛設定。\""
                 },
                 {
-                    "source": "`Request failed, status ${e}. ${Pr}`",
-                    "target": "`請求失敗，狀態碼為 ${e}。${Pr}`"
+                    "source": "`Request failed, status ${e}. ${Ar}`",
+                    "target": "`請求失敗，狀態碼為 ${e}。${Ar}`"
                 },
                 {
                     "source": "`Request failed. ${(o=n==null?void 0:n.message)!=null?o:n}`",
                     "target": "`請求失敗。${(o=n==null?void 0:n.message)!=null?o:n}`"
                 },
                 {
-                    "source": "`\\uCE74\\uCE74\\uC624 \\uC571\\uC5D0\\uC11C \\uC774 API\\uB97C \\uC0AC\\uC6A9\\uD560 \\uC218 \\uC5C6\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624 \\uB514\\uBCA8\\uB85C\\uD37C\\uC2A4(${dn})\\uC5D0\\uC11C \\uC571\\uC774 \\uD65C\\uC131\\uD654\\uB418\\uC5B4 \\uC788\\uB294\\uC9C0 \\uD655\\uC778\\uD558\\uC138\\uC694. / Kakao denied access. Check in Kakao Developers that your app is active.`",
-                    "target": "`Kakao 拒絕存取此 API。請前往 Kakao Developers（${dn}）確認應用程式已啟用。`"
+                    "source": "`\\uCE74\\uCE74\\uC624 \\uC571\\uC5D0\\uC11C \\uC774 API\\uB97C \\uC0AC\\uC6A9\\uD560 \\uC218 \\uC5C6\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624 \\uB514\\uBCA8\\uB85C\\uD37C\\uC2A4(${xn})\\uC5D0\\uC11C \\uC571\\uC774 \\uD65C\\uC131\\uD654\\uB418\\uC5B4 \\uC788\\uB294\\uC9C0 \\uD655\\uC778\\uD558\\uC138\\uC694. / Kakao denied access. Check in Kakao Developers that your app is active.`",
+                    "target": "`Kakao 拒絕存取此 API。請前往 Kakao Developers（${xn}）確認應用程式已啟用。`"
                 },
                 {
                     "source": "`Request failed. ${(t=o==null?void 0:o.message)!=null?t:o}`",
@@ -676,8 +676,8 @@
                     "target": "`無法讀取每日筆記範本「${n}」。`"
                 },
                 {
-                    "source": "`\\uB124\\uC774\\uBC84 \\uCC45 \\uAC80\\uC0C9 API\\uB294 ${Qo}\\uC5D0 \\uC885\\uB8CC\\uB418\\uC5B4 \\uC9C0\\uC6D0\\uC774 \\uC81C\\uAC70\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624(Kakao) \\uCC45 \\uAC80\\uC0C9\\uC744 \\uC4F0\\uB824\\uBA74 \\uC124\\uC815\\uC5D0\\uC11C \\uCE74\\uCE74\\uC624 REST API \\uD0A4\\uB97C \\uC785\\uB825\\uD558\\uACE0 \\uC11C\\uBE44\\uC2A4 \\uC81C\\uACF5\\uC790\\uB97C kakao\\uB85C \\uC120\\uD0DD\\uD558\\uC138\\uC694. \\uB610\\uB294 Google(API \\uD0A4 \\uD544\\uC694), Open Library\\uB97C \\uC120\\uD0DD\\uD560 \\uC218 \\uC788\\uC2B5\\uB2C8\\uB2E4. / The Naver book search API was shut down on ${Qo} and support for it has been removed. To use Kakao book search, enter a Kakao REST API key in the settings and select the kakao provider, or choose Google (API key required) or Open Library.`",
-                    "target": "`Naver 書籍搜尋服務異動（${Qo}）\\nNaver 已於 ${Qo} 終止書籍搜尋 API 服務，外掛已移除相關支援。若要改用 Kakao，請在設定中輸入 Kakao REST API 金鑰，並將服務提供者改為 Kakao。也可以選擇 Google（需要 API 金鑰）或 Open Library。`"
+                    "source": "`\\uB124\\uC774\\uBC84 \\uCC45 \\uAC80\\uC0C9 API\\uB294 ${on}\\uC5D0 \\uC885\\uB8CC\\uB418\\uC5B4 \\uC9C0\\uC6D0\\uC774 \\uC81C\\uAC70\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624(Kakao) \\uCC45 \\uAC80\\uC0C9\\uC744 \\uC4F0\\uB824\\uBA74 \\uC124\\uC815\\uC5D0\\uC11C \\uCE74\\uCE74\\uC624 REST API \\uD0A4\\uB97C \\uC785\\uB825\\uD558\\uACE0 \\uC11C\\uBE44\\uC2A4 \\uC81C\\uACF5\\uC790\\uB97C kakao\\uB85C \\uC120\\uD0DD\\uD558\\uC138\\uC694. \\uB610\\uB294 Google(API \\uD0A4 \\uD544\\uC694), Open Library\\uB97C \\uC120\\uD0DD\\uD560 \\uC218 \\uC788\\uC2B5\\uB2C8\\uB2E4. / The Naver book search API was shut down on ${on} and support for it has been removed. To use Kakao book search, enter a Kakao REST API key in the settings and select the kakao provider, or choose Google (API key required) or Open Library.`",
+                    "target": "`Naver 書籍搜尋服務異動（${on}）\\nNaver 已於 ${on} 終止書籍搜尋 API 服務，外掛已移除相關支援。若要改用 Kakao，請在設定中輸入 Kakao REST API 金鑰，並將服務提供者改為 Kakao。也可以選擇 Google（需要 API 金鑰）或 Open Library。`"
                 },
                 {
                     "source": "`Failed to download image: ${i.status}`",
@@ -696,24 +696,24 @@
                     "target": "`找不到附加內容範本「${t}」，或範本內容為空。`"
                 },
                 {
-                    "source": "`Added to ${y.path}`",
-                    "target": "`已加入 ${y.path}`"
+                    "source": "`Added to ${b.path}`",
+                    "target": "`已加入 ${b.path}`"
                 },
                 {
-                    "source": "`${Zo}\n(Service provider was switched to ${this.settings.serviceProvider}.)`",
-                    "target": "`${Zo}\n（服務提供者已切換為 ${this.settings.serviceProvider}。）`"
+                    "source": "`${nn}\n(Service provider was switched to ${this.settings.serviceProvider}.)`",
+                    "target": "`${nn}\n（服務提供者已切換為 ${this.settings.serviceProvider}。）`"
                 },
                 {
-                    "source": "`${o.message}. ${kr(o.status,!!this.apiKey)}`",
-                    "target": "`${o.message}。${kr(o.status,!!this.apiKey)}`"
+                    "source": "`${o.message}. ${Tr(o.status,!!this.apiKey)}`",
+                    "target": "`${o.message}。${Tr(o.status,!!this.apiKey)}`"
                 },
                 {
-                    "source": "`${n.message}. ${kr(n.status,!!e)}`",
-                    "target": "`${n.message}。${kr(n.status,!!e)}`"
+                    "source": "`${n.message}. ${Tr(n.status,!!e)}`",
+                    "target": "`${n.message}。${Tr(n.status,!!e)}`"
                 },
                 {
-                    "source": "`${o.message}. ${Ar(o.status)}`",
-                    "target": "`${o.message}。${Ar(o.status)}`"
+                    "source": "`${o.message}. ${Br(o.status)}`",
+                    "target": "`${o.message}。${Br(o.status)}`"
                 },
                 {
                     "source": "`Keep \"${t}\"`",
@@ -728,8 +728,8 @@
                     "target": "`「${o}」已存在`"
                 },
                 {
-                    "source": "`Adds new properties. Text is replaced only above the keep line ${ar}.`",
-                    "target": "`補上缺少的屬性。若筆記中有單獨一行的保留標記 ${ar}，只會替換該行上方的正文。`"
+                    "source": "`Adds new properties. Text is replaced only above the keep line ${cr}.`",
+                    "target": "`補上缺少的屬性。若筆記中有單獨一行的保留標記 ${cr}，只會替換該行上方的正文。`"
                 },
                 {
                     "source": "?\"property\":\"properties\"",
@@ -756,16 +756,16 @@
                     "target": "\"保留標記是在更新期間加入的，因此未變更正文。請再更新一次。\""
                 },
                 {
-                    "source": "`${i} The text was not changed: the note has no ${ar} line.`",
-                    "target": "`${i}筆記中沒有獨立成行的保留標記 ${ar}，因此未變更正文。`"
+                    "source": "`${i} The text was not changed: the note has no ${cr} line.`",
+                    "target": "`${i}筆記中沒有獨立成行的保留標記 ${cr}，因此未變更正文。`"
                 },
                 {
                     "source": "`The template \"${n}\" is missing or empty.`",
                     "target": "`找不到範本「${n}」，或範本內容為空。`"
                 },
                 {
-                    "source": "`Templater could not process the template, so the text of the note was not changed: ${p}`",
-                    "target": "`Templater 無法處理範本，因此未變更筆記正文。${p}`"
+                    "source": "`Templater could not process the template, so the text of the note was not changed: ${l}`",
+                    "target": "`Templater 無法處理範本，因此未變更筆記正文。${l}`"
                 }
             ]
         },
