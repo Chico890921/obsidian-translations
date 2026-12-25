@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-book-search-plugin",
-        "version": "0.18.0",
+        "version": "0.18.1",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.18.0",
+        "supportedVersions": "0.18.1",
         "author": "Chico",
-        "updatedAt": 1798129439419
+        "updatedAt": 1798180395046
     },
     "dict": {
         "main.js": {
@@ -766,6 +766,14 @@
                 {
                     "source": "`Templater could not process the template, so the text of the note was not changed: ${l}`",
                     "target": "`Templater 無法處理範本，因此未變更筆記正文。${l}`"
+                },
+                {
+                    "source": "`Nothing was inserted: the template \"${o}\" is missing or gave no text.`",
+                    "target": "`未插入中繼資料。找不到範本「${o}」，或範本未產生任何文字。`"
+                },
+                {
+                    "source": "`The new note is empty: the template \"${o}\" is missing or gave no text.`",
+                    "target": "`新建的筆記沒有內容。找不到範本「${o}」，或範本未產生任何文字。`"
                 }
             ]
         },
