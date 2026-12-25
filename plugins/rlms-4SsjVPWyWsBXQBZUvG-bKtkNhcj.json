@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-book-search-plugin",
-        "version": "0.18.1",
+        "version": "0.19.0",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.18.1",
+        "supportedVersions": "0.19.0",
         "author": "Chico",
-        "updatedAt": 1798180395046
+        "updatedAt": 1798191727023
     },
     "dict": {
         "main.js": {
@@ -38,134 +38,134 @@
                     "target": "儲存金鑰"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "source": "Sets the preferred locale to use when searching for books.",
                     "target": "設定搜尋書籍時使用的偏好區域設定。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "toggleRow",
                     "source": "Enable or disable the automatic opening of the note on creation.",
                     "target": "啟用或停用建立時自動開啟筆記。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "toggleRow",
                     "source": "Toggle to show or hide cover images in the search results.",
                     "target": "切換是否在搜尋結果中顯示封面圖片。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "toggleRow",
                     "source": "Toggle to enable or disable asking for the locale every time a search is made.",
                     "target": "切換是否在每次搜尋時詢問區域設定。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "toggleRow",
                     "source": "Toggle to show or hide page curl effect in cover images.",
                     "target": "切換是否在封面圖片中顯示頁角捲曲效果。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "toggleRow",
                     "source": "Toggle to enable or disable saving cover images in notes.",
                     "target": "切換是否在筆記中儲存封面圖片。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "pathRow",
                     "source": "Specify the path where cover images should be saved.",
                     "target": "指定封面圖片的儲存路徑。"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "source": "Make sure you understand Google Cloud API key security before you use this field.",
                     "target": "使用此欄位前，請先了解如何安全地使用 Google Cloud API 金鑰。"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "pathRow",
                     "source": "New file location",
                     "target": "新檔案位置"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "New file name",
                     "target": "新檔案名稱"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "pathRow",
                     "source": "Template file",
                     "target": "範本檔案"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "Service provider",
                     "target": "服務提供者"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "Preferred locale",
                     "target": "偏好區域設定"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "toggleRow",
                     "source": "Open new book note",
                     "target": "開啟新書籍筆記"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "toggleRow",
                     "source": "Show cover images in search",
                     "target": "在搜尋中顯示封面圖片"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "toggleRow",
                     "source": "Ask for locale",
                     "target": "詢問區域設定"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "toggleRow",
                     "source": "Enable cover image edge curl effect",
                     "target": "啟用封面圖片頁角捲曲效果"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "toggleRow",
                     "source": "Enable cover image save",
                     "target": "啟用封面圖片儲存"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "pathRow",
                     "source": "Cover image path",
                     "target": "封面圖片路徑"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "About the Google API key",
                     "target": "關於 Google API 金鑰"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "Status check",
                     "target": "狀態檢查"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "Set API key",
                     "target": "設定 API 金鑰"
                 },
@@ -183,7 +183,7 @@
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setPlaceholder",
+                    "name": "pathRow",
                     "source": "Enter the path (e.g., Images/Covers)",
                     "target": "輸入路徑（例如 Images/Covers）"
                 },
@@ -218,8 +218,8 @@
                     "target": "沒有作用中的 leaf"
                 },
                 {
-                    "type": "NewExpression",
-                    "name": "Notice",
+                    "type": "CallExpression",
+                    "name": "renderKey",
                     "source": "API key saved",
                     "target": "API 金鑰已儲存"
                 },
@@ -273,7 +273,7 @@
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setPlaceholder",
+                    "name": "pathRow",
                     "source": "Example: templates/template-file",
                     "target": "範例：templates/template-file"
                 },
@@ -286,79 +286,79 @@
                 {
                     "source": "New book notes will be placed here. Variables work, e.g. Books/{{author}}.",
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "pathRow",
                     "target": "新建的書籍筆記會存放在這裡。路徑可使用變數，例如 Books/{{author}}。"
                 },
                 {
                     "source": "Enter the file name format. Use / to create subfolders, e.g. {{author}}/{{title}}.",
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "target": "輸入檔名格式。用 / 建立子資料夾，例如 {{author}}/{{title}}。"
                 },
                 {
                     "source": "The \"Append book to note\" command adds each book to the end of this note, and creates it if needed. Variables work, e.g. Daily/{{DATE:YYYY-MM-DD}}.",
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "pathRow",
                     "target": "「將書籍加入筆記末尾」指令會把每本書的資料加到這篇筆記末尾。若筆記不存在，外掛會自動建立。路徑可使用變數，例如 Daily/{{DATE:YYYY-MM-DD}}。"
                 },
                 {
                     "source": "Choose the service provider you want to use to search your books. Open Library works without an API key; Google Books requires one.",
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "target": "選擇搜尋書籍時使用的服務。Open Library 無須 API 金鑰，Google 圖書則需要。"
                 },
                 {
                     "source": "Fill the search box with the text selected in the editor.",
                     "type": "CallExpression",
-                    "name": "setDesc",
+                    "name": "toggleRow",
                     "target": "自動將編輯器中選取的文字填入搜尋欄。"
                 },
                 {
                     "source": "Sends a real request to Kakao to check whether your saved REST API key works.",
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "target": "向 Kakao 傳送實際請求，確認已儲存的 REST API 金鑰能否使用。"
                 },
                 {
                     "source": "Sends a real request to Google Books to check whether your saved API key works.",
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "target": "向 Google 圖書傳送實際請求，確認已儲存的 API 金鑰能否使用。"
                 },
                 {
                     "source": "Note to append to",
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "pathRow",
                     "target": "要附加書籍資料的筆記"
                 },
                 {
                     "source": "Use selected text as search query",
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "toggleRow",
                     "target": "以選取的文字搜尋"
                 },
                 {
                     "source": "Kakao REST API key",
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "target": "Kakao REST API 金鑰"
                 },
                 {
                     "source": "Kakao status check",
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "target": "檢查 Kakao 連線"
                 },
                 {
                     "source": "Example: Books/{{author}}",
                     "type": "CallExpression",
-                    "name": "setPlaceholder",
+                    "name": "pathRow",
                     "target": "範例：Books/{{author}}"
                 },
                 {
                     "source": "Example: Antilibrary",
                     "type": "CallExpression",
-                    "name": "setPlaceholder",
+                    "name": "pathRow",
                     "target": "範例：Antilibrary"
                 },
                 {
@@ -375,8 +375,8 @@
                 },
                 {
                     "source": "Kakao API key saved",
-                    "type": "NewExpression",
-                    "name": "Notice",
+                    "type": "CallExpression",
+                    "name": "renderKey",
                     "target": "已儲存 Kakao API 金鑰。"
                 },
                 {
@@ -435,37 +435,37 @@
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "Pr",
+                    "name": "Ar",
                     "source": "Google Books no longer allows searches without an API key. Add your own key in the plugin settings (Google API), or switch the service provider to Open Library (no key needed) or Kakao (needs a free Kakao key).",
                     "target": "使用 Google 圖書搜尋必須提供 API 金鑰。請在外掛的「Google API 設定」中輸入自己的金鑰，或改用 Open Library（無須金鑰）或 Kakao（須申請免費金鑰）。"
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "Mt",
+                    "name": "$t",
                     "source": "카카오 REST API 키를 설정해 주세요. 카카오 디벨로퍼스에서 앱을 만들면 발급됩니다. / Set your Kakao REST API key in the plugin settings (Kakao API).",
                     "target": "請在 Kakao Developers 建立應用程式以取得 REST API 金鑰，然後在外掛的「Kakao API 設定」中輸入金鑰。"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "createHeader",
+                    "type": "ObjectProperty",
+                    "name": "heading",
                     "source": "Append to note",
                     "target": "附加至筆記"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setName",
+                    "name": "pathRow",
                     "source": "Append template file",
                     "target": "附加內容範本檔案"
                 },
                 {
                     "type": "CallExpression",
-                    "name": "setPlaceholder",
+                    "name": "pathRow",
                     "source": "Example: templates/append-template",
                     "target": "範例：templates/append-template"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "createHeader",
+                    "type": "ObjectProperty",
+                    "name": "heading",
                     "source": "Kakao API",
                     "target": "Kakao API 設定"
                 },
@@ -483,7 +483,7 @@
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "f",
+                    "name": "u",
                     "source": "The note changed during the search, so nothing was inserted.",
                     "target": "搜尋期間已切換筆記，因此未插入書籍資料。"
                 },
@@ -512,14 +512,14 @@
                     "target": "範本的 YAML 屬性區塊下方沒有正文，無法附加書籍資料。"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setName",
+                    "type": "ObjectProperty",
+                    "name": "name",
                     "source": "Your categories",
                     "target": "自訂分類"
                 },
                 {
-                    "type": "CallExpression",
-                    "name": "setDesc",
+                    "type": "ObjectProperty",
+                    "name": "desc",
                     "source": "One category per line. When set, you choose one of them for each book, and it replaces the categories from the service. Leave empty to turn this off.",
                     "target": "每行輸入一個分類。設定後，你可以為每本書選擇一個分類，取代書籍搜尋服務提供的分類。留空即可停用。"
                 },
@@ -560,8 +560,8 @@
                     "target": "Notice(`找不到「${this.query}」的搜尋結果`)"
                 },
                 {
-                    "source": "createHeader(\"Google API\"",
-                    "target": "createHeader(\"Google API 設定\""
+                    "source": "heading:\"Google API\"",
+                    "target": "heading:\"Google API 設定\""
                 },
                 {
                     "source": "SEARCH_BUTTON_TEXT=\"Search\"",
@@ -592,8 +592,8 @@
                     "target": "Notice(\"無法讀取每日筆記範本。\")"
                 },
                 {
-                    "source": "Error(\"Bad template syntax\")",
-                    "target": "Error(\"範本語法有誤。\")"
+                    "source": "Error(\"Bad template syntax\",",
+                    "target": "Error(\"範本語法有誤。\","
                 },
                 {
                     "source": "\"The request quota for your API key has been exceeded. Try again later, or switch the service provider to Open Library in the plugin settings.\"",
@@ -696,8 +696,8 @@
                     "target": "`找不到附加內容範本「${t}」，或範本內容為空。`"
                 },
                 {
-                    "source": "`Added to ${b.path}`",
-                    "target": "`已加入 ${b.path}`"
+                    "source": "`Added to ${y.path}`",
+                    "target": "`已加入 ${y.path}`"
                 },
                 {
                     "source": "`${nn}\n(Service provider was switched to ${this.settings.serviceProvider}.)`",
@@ -774,6 +774,14 @@
                 {
                     "source": "`The new note is empty: the template \"${o}\" is missing or gave no text.`",
                     "target": "`新建的筆記沒有內容。找不到範本「${o}」，或範本未產生任何文字。`"
+                },
+                {
+                    "source": "heading:\"Search\"",
+                    "target": "heading:\"搜尋\""
+                },
+                {
+                    "source": "heading:\"Cover images\"",
+                    "target": "heading:\"封面圖片\""
                 }
             ]
         },
