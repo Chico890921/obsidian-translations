@@ -303,13 +303,13 @@
         "plugin": "obsidian-book-search-plugin",
         "type": "plugin",
         "language": "zh-tw",
-        "version": "0.19.0",
-        "supported_versions": "0.19.0",
+        "version": "0.19.1",
+        "supported_versions": "0.19.1",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
-        "hash": "1337a0c21337a0c21337a0c21337a0c2",
+        "hash": "2933c5362933c5362933c5362933c536",
         "created_at": "2026-05-25T03:46:28.304Z",
-        "updated_at": "2026-12-25T09:45:21.690Z"
+        "updated_at": "2026-12-26T00:53:41.258Z"
     },
     {
         "id": "6uax2E-Nmts47B7cXBByaHehqEU-HaGr",

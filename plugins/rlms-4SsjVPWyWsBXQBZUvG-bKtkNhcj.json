@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-book-search-plugin",
-        "version": "0.19.0",
+        "version": "0.19.1",
         "title": "[zh-tw] Book Search",
         "description": "Book Search 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.19.0",
+        "supportedVersions": "0.19.1",
         "author": "Chico",
-        "updatedAt": 1798191727023
+        "updatedAt": 1798246249643
     },
     "dict": {
         "main.js": {
@@ -435,13 +435,13 @@
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "Ar",
+                    "name": "Cr",
                     "source": "Google Books no longer allows searches without an API key. Add your own key in the plugin settings (Google API), or switch the service provider to Open Library (no key needed) or Kakao (needs a free Kakao key).",
                     "target": "使用 Google 圖書搜尋必須提供 API 金鑰。請在外掛的「Google API 設定」中輸入自己的金鑰，或改用 Open Library（無須金鑰）或 Kakao（須申請免費金鑰）。"
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "$t",
+                    "name": "Dt",
                     "source": "카카오 REST API 키를 설정해 주세요. 카카오 디벨로퍼스에서 앱을 만들면 발급됩니다. / Set your Kakao REST API key in the plugin settings (Kakao API).",
                     "target": "請在 Kakao Developers 建立應用程式以取得 REST API 金鑰，然後在外掛的「Kakao API 設定」中輸入金鑰。"
                 },
@@ -489,7 +489,7 @@
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "m",
+                    "name": "g",
                     "source": "Nothing to insert: the template has no text below the frontmatter.",
                     "target": "範本的 YAML 屬性區塊下方沒有正文，無法插入書籍資料。"
                 },
@@ -507,7 +507,7 @@
                 },
                 {
                     "type": "VariableDeclarator",
-                    "name": "m",
+                    "name": "g",
                     "source": "Nothing to append: the template has no text below the frontmatter.",
                     "target": "範本的 YAML 屬性區塊下方沒有正文，無法附加書籍資料。"
                 },
@@ -648,16 +648,16 @@
                     "target": "\"請檢查網路連線與外掛設定。\""
                 },
                 {
-                    "source": "`Request failed, status ${e}. ${Ar}`",
-                    "target": "`請求失敗，狀態碼為 ${e}。${Ar}`"
+                    "source": "`Request failed, status ${e}. ${Cr}`",
+                    "target": "`請求失敗，狀態碼為 ${e}。${Cr}`"
                 },
                 {
                     "source": "`Request failed. ${(o=n==null?void 0:n.message)!=null?o:n}`",
                     "target": "`請求失敗。${(o=n==null?void 0:n.message)!=null?o:n}`"
                 },
                 {
-                    "source": "`\\uCE74\\uCE74\\uC624 \\uC571\\uC5D0\\uC11C \\uC774 API\\uB97C \\uC0AC\\uC6A9\\uD560 \\uC218 \\uC5C6\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624 \\uB514\\uBCA8\\uB85C\\uD37C\\uC2A4(${xn})\\uC5D0\\uC11C \\uC571\\uC774 \\uD65C\\uC131\\uD654\\uB418\\uC5B4 \\uC788\\uB294\\uC9C0 \\uD655\\uC778\\uD558\\uC138\\uC694. / Kakao denied access. Check in Kakao Developers that your app is active.`",
-                    "target": "`Kakao 拒絕存取此 API。請前往 Kakao Developers（${xn}）確認應用程式已啟用。`"
+                    "source": "`\\uCE74\\uCE74\\uC624 \\uC571\\uC5D0\\uC11C \\uC774 API\\uB97C \\uC0AC\\uC6A9\\uD560 \\uC218 \\uC5C6\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624 \\uB514\\uBCA8\\uB85C\\uD37C\\uC2A4(${En})\\uC5D0\\uC11C \\uC571\\uC774 \\uD65C\\uC131\\uD654\\uB418\\uC5B4 \\uC788\\uB294\\uC9C0 \\uD655\\uC778\\uD558\\uC138\\uC694. / Kakao denied access. Check in Kakao Developers that your app is active.`",
+                    "target": "`Kakao 拒絕存取此 API。請前往 Kakao Developers（${En}）確認應用程式已啟用。`"
                 },
                 {
                     "source": "`Request failed. ${(t=o==null?void 0:o.message)!=null?t:o}`",
@@ -676,8 +676,8 @@
                     "target": "`無法讀取每日筆記範本「${n}」。`"
                 },
                 {
-                    "source": "`\\uB124\\uC774\\uBC84 \\uCC45 \\uAC80\\uC0C9 API\\uB294 ${on}\\uC5D0 \\uC885\\uB8CC\\uB418\\uC5B4 \\uC9C0\\uC6D0\\uC774 \\uC81C\\uAC70\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624(Kakao) \\uCC45 \\uAC80\\uC0C9\\uC744 \\uC4F0\\uB824\\uBA74 \\uC124\\uC815\\uC5D0\\uC11C \\uCE74\\uCE74\\uC624 REST API \\uD0A4\\uB97C \\uC785\\uB825\\uD558\\uACE0 \\uC11C\\uBE44\\uC2A4 \\uC81C\\uACF5\\uC790\\uB97C kakao\\uB85C \\uC120\\uD0DD\\uD558\\uC138\\uC694. \\uB610\\uB294 Google(API \\uD0A4 \\uD544\\uC694), Open Library\\uB97C \\uC120\\uD0DD\\uD560 \\uC218 \\uC788\\uC2B5\\uB2C8\\uB2E4. / The Naver book search API was shut down on ${on} and support for it has been removed. To use Kakao book search, enter a Kakao REST API key in the settings and select the kakao provider, or choose Google (API key required) or Open Library.`",
-                    "target": "`Naver 書籍搜尋服務異動（${on}）\\nNaver 已於 ${on} 終止書籍搜尋 API 服務，外掛已移除相關支援。若要改用 Kakao，請在設定中輸入 Kakao REST API 金鑰，並將服務提供者改為 Kakao。也可以選擇 Google（需要 API 金鑰）或 Open Library。`"
+                    "source": "`\\uB124\\uC774\\uBC84 \\uCC45 \\uAC80\\uC0C9 API\\uB294 ${sn}\\uC5D0 \\uC885\\uB8CC\\uB418\\uC5B4 \\uC9C0\\uC6D0\\uC774 \\uC81C\\uAC70\\uB418\\uC5C8\\uC2B5\\uB2C8\\uB2E4. \\uCE74\\uCE74\\uC624(Kakao) \\uCC45 \\uAC80\\uC0C9\\uC744 \\uC4F0\\uB824\\uBA74 \\uC124\\uC815\\uC5D0\\uC11C \\uCE74\\uCE74\\uC624 REST API \\uD0A4\\uB97C \\uC785\\uB825\\uD558\\uACE0 \\uC11C\\uBE44\\uC2A4 \\uC81C\\uACF5\\uC790\\uB97C kakao\\uB85C \\uC120\\uD0DD\\uD558\\uC138\\uC694. \\uB610\\uB294 Google(API \\uD0A4 \\uD544\\uC694), Open Library\\uB97C \\uC120\\uD0DD\\uD560 \\uC218 \\uC788\\uC2B5\\uB2C8\\uB2E4. / The Naver book search API was shut down on ${sn} and support for it has been removed. To use Kakao book search, enter a Kakao REST API key in the settings and select the kakao provider, or choose Google (API key required) or Open Library.`",
+                    "target": "`Naver 書籍搜尋服務異動（${sn}）\\nNaver 已於 ${sn} 終止書籍搜尋 API 服務，外掛已移除相關支援。若要改用 Kakao，請在設定中輸入 Kakao REST API 金鑰，並將服務提供者改為 Kakao。也可以選擇 Google（需要 API 金鑰）或 Open Library。`"
                 },
                 {
                     "source": "`Failed to download image: ${i.status}`",
@@ -700,20 +700,20 @@
                     "target": "`已加入 ${y.path}`"
                 },
                 {
-                    "source": "`${nn}\n(Service provider was switched to ${this.settings.serviceProvider}.)`",
-                    "target": "`${nn}\n（服務提供者已切換為 ${this.settings.serviceProvider}。）`"
+                    "source": "`${an}\n(Service provider was switched to ${this.settings.serviceProvider}.)`",
+                    "target": "`${an}\n（服務提供者已切換為 ${this.settings.serviceProvider}。）`"
                 },
                 {
-                    "source": "`${o.message}. ${Tr(o.status,!!this.apiKey)}`",
-                    "target": "`${o.message}。${Tr(o.status,!!this.apiKey)}`"
+                    "source": "`${o.message}. ${Pr(o.status,!!this.apiKey)}`",
+                    "target": "`${o.message}。${Pr(o.status,!!this.apiKey)}`"
                 },
                 {
-                    "source": "`${n.message}. ${Tr(n.status,!!e)}`",
-                    "target": "`${n.message}。${Tr(n.status,!!e)}`"
+                    "source": "`${n.message}. ${Pr(n.status,!!e)}`",
+                    "target": "`${n.message}。${Pr(n.status,!!e)}`"
                 },
                 {
-                    "source": "`${o.message}. ${Br(o.status)}`",
-                    "target": "`${o.message}。${Br(o.status)}`"
+                    "source": "`${o.message}. ${Ir(o.status)}`",
+                    "target": "`${o.message}。${Ir(o.status)}`"
                 },
                 {
                     "source": "`Keep \"${t}\"`",
