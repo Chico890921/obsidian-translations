@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-tasks-plugin",
-        "version": "8.8.0",
+        "version": "8.8.1",
         "title": "[zh-tw] Tasks",
         "description": "Tasks 繁體中文翻譯",
         "language": "zh-tw",
-        "supportedVersions": "8.8.0",
+        "supportedVersions": "8.8.1",
         "author": "Chico",
-        "updatedAt": 1798045784608
+        "updatedAt": 1798397374034
     },
     "dict": {
         "main.js": {
