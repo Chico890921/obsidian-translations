@@ -1,0 +1,50 @@
+name: 更新繁體中文翻譯清單
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - metadata.json
+      - scripts/update_readme.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-translations-readme
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/main
+
+      - name: 產生清單並提交 README 的變更
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            python3 scripts/update_readme.py
+            if git diff --quiet -- README.md; then
+              echo "翻譯清單已是最新版本。"
+              exit 0
+            fi
+
+            git -c core.whitespace=cr-at-eol diff --check -- README.md
+            base=$(git rev-parse HEAD)
+            git commit -m "更新繁體中文翻譯清單" -- README.md
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+
+            # 只有 main 已前進時才重算，保留同時推送的翻譯和手動編輯。
+            if [[ "$attempt" == 3 ]]; then exit 1; fi
+            git fetch --depth=1 origin main
+            if [[ "$(git rev-parse FETCH_HEAD)" == "$base" ]]; then exit 1; fi
+            git switch --detach FETCH_HEAD
+          done
