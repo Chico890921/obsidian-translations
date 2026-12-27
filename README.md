@@ -29,7 +29,7 @@
 | [Editing Toolbar](plugins/BWPdoVqk3H7GSWslKlAt39dB7PWzTngg.json) | 4.1.16 | 2026-12-10 | `editing-toolbar` |
 | [Editor Width Slider](plugins/9W07W20JeSZ3A7wSoD1exasJzEF1XqVy.json) | 1.0.5 | 2026-07-29 | `editor-width-slider` |
 | [Enhanced Symbols Prettifier](plugins/gU-PJtBQOorD4PumqbMkWFzZi3nKP3ua.json) | 1.5.0 | 2026-07-29 | `enhanced-symbols-prettifier` |
-| [Excalidraw](plugins/YZ-s0OrQtbQz0DdiEXR0q2H1_MEgKEBc.json) | 2.30.1 | 2026-12-16 | `obsidian-excalidraw-plugin` |
+| [Excalidraw](plugins/YZ-s0OrQtbQz0DdiEXR0q2H1_MEgKEBc.json) | 2.30.2 | 2026-12-27 | `obsidian-excalidraw-plugin` |
 | [File Explorer Note Count](plugins/Xm1XAdLwW4dOWyFbDWieq5f5eRRPd1cP.json) | 1.2.4 | 2026-07-29 | `file-explorer-note-count` |
 | [Git](plugins/f7q3PIT4oDpstmykvFKwIDj8eNbGUTkc.json) | 2.45.0 | 2026-12-18 | `obsidian-git` |
 | [GitHub Stars Manager](plugins/61eDw4MCz8g_v0zcxdE8gUpwPHsQqVdF.json) | 0.1.3 | 2026-10-08 | `github-stars-manager` |
