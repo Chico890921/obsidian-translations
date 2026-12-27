@@ -54,7 +54,7 @@
 | [Scroll to Top](plugins/TbwC9tHLSOXpjAd3iWGgy3O00P1kyl0k.json) | 2.1.6 | 2026-09-11 | `obsidian-scroll-to-top-plugin` |
 | [Side-Notes](plugins/ZurAviHq9agmh-PHqRzCqcDziwYi95Wl.json) | 0.6.3 | 2026-12-16 | `side-notes` |
 | [Sidenotes](plugins/flWKi0tSAdUoy92naUJCRNY0daultP_9.json) | 0.3.8 | 2026-07-29 | `sidenotes` |
-| [Tasks](plugins/_Ymy9ltTy8AqN45eriH3xRiY1BLDCr31.json) | 8.8.0 | 2026-12-23 | `obsidian-tasks-plugin` |
+| [Tasks](plugins/_Ymy9ltTy8AqN45eriH3xRiY1BLDCr31.json) | 8.8.1 | 2026-12-27 | `obsidian-tasks-plugin` |
 | [Templater](plugins/SnkCSC-YnvaoZCgzbYY061NMs5mjSJ6k.json) | 2.27.0 | 2026-11-11 | `templater-obsidian` |
 | [TextFold Bridge](plugins/VbfxtJN5KCOU4jue3wzV4a6KAov7pNBh.json) | 0.6.4 | 2026-11-16 | `textfold-bridge` |
 | [Transcode](plugins/hIoCBpG2_ZJgmqd51tCGB4zmvSThapAk.json) | 1.3.5 | 2026-07-29 | `coder` |
