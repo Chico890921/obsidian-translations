@@ -23,7 +23,7 @@
 | [Code Space](plugins/-MiwgJnONQxSAiZ9H2Hw5E8H-1vi10Fd.json) | 2.6.3 | 2026-10-23 | `code-space` |
 | [Codeblock Customizer](plugins/guqgGvFyH9U2R45qOlwhj3EsaWO6Ywqq.json) | 1.5.3 | 2026-12-21 | `codeblock-customizer` |
 | [Columns](plugins/6uax2E-Nmts47B7cXBByaHehqEU-HaGr.json) | 1.6.1 | 2026-07-29 | `obsidian-columns` |
-| [Commander](plugins/pZiXTXqMidGfmeYPqI8_ibwNT1400CH8.json) | 0.7.3 | 2026-12-10 | `cmdr` |
+| [Commander](plugins/pZiXTXqMidGfmeYPqI8_ibwNT1400CH8.json) | 0.7.4 | 2026-12-28 | `cmdr` |
 | [Custom Cursor](plugins/5zUQHwgIO8zt7365bgU4zqsSOueZS-dU.json) | 1.0.1 | 2026-07-29 | `custom-cursor` |
 | [Dataview](plugins/CHbjyqRjPlwR-RVGlwGPviU2jgHAWbsD.json) | 0.5.68 | 2026-07-29 | `dataview` |
 | [Editing Toolbar](plugins/BWPdoVqk3H7GSWslKlAt39dB7PWzTngg.json) | 4.1.16 | 2026-12-10 | `editing-toolbar` |
