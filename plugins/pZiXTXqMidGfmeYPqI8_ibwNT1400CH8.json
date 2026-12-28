@@ -2,13 +2,13 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "cmdr",
-        "version": "0.7.3",
+        "version": "0.7.4",
         "title": "[zh-tw] Commander",
         "description": "Commander 繁體中文化與微調",
         "language": "zh-tw",
-        "supportedVersions": "0.7.3",
+        "supportedVersions": "0.7.4",
         "author": "Chico",
-        "updatedAt": 1796935138717
+        "updatedAt": 1798430892646
     },
     "dict": {
         "main.js": {
@@ -114,8 +114,8 @@
                     "target": "\"迴圈：\""
                 },
                 {
-                    "source": "h(\"button\",{onClick:b},\"Add Command\")",
-                    "target": "h(\"button\",{onClick:b},\"新增命令\")"
+                    "source": "},\"Add Command\")",
+                    "target": "},\"新增命令\")"
                 },
                 {
                     "source": "\"Add Delay\"",
