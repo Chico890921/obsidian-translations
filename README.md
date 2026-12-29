@@ -44,7 +44,7 @@
 | [Live Sidenotes](plugins/Uwqo-HTrenUfYqOKkWO7Eg9fvyCocOJU.json) | 1.0.3 | 2026-12-02 | `sidenotes` |
 | [Media Extended](plugins/bGvbzaPSd2CZLhgs1t3tuHPF7xVx1lSV.json) | 4.2.14 | 2026-12-20 | `media-extended` |
 | [Notebook Navigator](plugins/dE_FyJudUD9zQlatxyz4Cbn5JIm2Z6uX.json) | 3.6.2 | 2026-12-16 | `notebook-navigator` |
-| [Outliner](plugins/NGzKBb7g5v8bVBxA6YTqYoIGEMOLHO6G.json) | 4.17.1 | 2026-12-25 | `obsidian-outliner` |
+| [Outliner](plugins/NGzKBb7g5v8bVBxA6YTqYoIGEMOLHO6G.json) | 2026.12.0 | 2026-12-29 | `obsidian-outliner` |
 | [Paper Clipper](plugins/bXEJLeiCFAKIckwNuuIcNl8Dx5-Ied9R.json) | 0.3.0 | 2026-07-29 | `paper-clipper` |
 | [Papers](plugins/G-wM1abJD8amqKpPDqpfZObW8WFlqOEX.json) | 1.1.0 | 2026-07-29 | `papers` |
 | [Paste image rename](plugins/yjeEvNanhN3OFH4dAT52tX-1U9vFLjqJ.json) | 1.7.3 | 2026-10-28 | `obsidian-paste-image-rename` |
