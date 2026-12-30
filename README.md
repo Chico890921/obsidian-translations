@@ -49,7 +49,7 @@
 | [Papers](plugins/G-wM1abJD8amqKpPDqpfZObW8WFlqOEX.json) | 1.1.0 | 2026-07-29 | `papers` |
 | [Paste image rename](plugins/yjeEvNanhN3OFH4dAT52tX-1U9vFLjqJ.json) | 1.7.3 | 2026-10-28 | `obsidian-paste-image-rename` |
 | [PDF++](plugins/F3dWJ_oTdltolPDS3j1ROS-vFkzriJbe.json) | 0.40.31 | 2026-09-30 | `pdf-plus` |
-| [QuickAdd](plugins/WFOyzIIwz_70QVDlv27N8alHg1l0uzMZ.json) | 2.37.1 | 2026-12-25 | `quickadd` |
+| [QuickAdd](plugins/WFOyzIIwz_70QVDlv27N8alHg1l0uzMZ.json) | 2.38.0 | 2026-12-30 | `quickadd` |
 | [Recent Files](plugins/7wlqiwi6iwUBeXbFfdHLBs6AYcH7cul-.json) | 1.7.10 | 2026-09-19 | `recent-files-obsidian` |
 | [Scroll to Top](plugins/TbwC9tHLSOXpjAd3iWGgy3O00P1kyl0k.json) | 2.1.6 | 2026-09-11 | `obsidian-scroll-to-top-plugin` |
 | [Side-Notes](plugins/ZurAviHq9agmh-PHqRzCqcDziwYi95Wl.json) | 0.6.3 | 2026-12-16 | `side-notes` |
