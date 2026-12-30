@@ -485,13 +485,13 @@
         "plugin": "quickadd",
         "type": "plugin",
         "language": "zh-tw",
-        "version": "2.37.1",
-        "supported_versions": "2.37.1",
+        "version": "2.38.0",
+        "supported_versions": "2.38.0",
         "title": "[zh-tw] QuickAdd",
         "description": "QuickAdd 繁體中文化與微調",
-        "hash": "6b8ec6ff6b8ec6ff6b8ec6ff6b8ec6ff",
+        "hash": "29fdc10229fdc10229fdc10229fdc102",
         "created_at": "2026-05-25T03:50:33.992Z",
-        "updated_at": "2026-12-25T12:48:40.687Z"
+        "updated_at": "2026-12-30T05:09:58.614Z"
     },
     {
         "id": "7wlqiwi6iwUBeXbFfdHLBs6AYcH7cul-",
