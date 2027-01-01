@@ -41,7 +41,7 @@
 | [Link Favicons](plugins/rIjo-YcTD6SaIBo67mAEzwjvCgEWHs9z.json) | 1.8.5 | 2026-07-23 | `link-favicon` |
 | [Linter](plugins/Ee6L7cvMreVEUk1q6CRQO3CVmIG1KG8j.json) | 1.35.0 | 2026-10-31 | `obsidian-linter` |
 | [List Callouts](plugins/n94tjal3G6mt73BBULJs41jkheZI1zl7.json) | 1.2.9 | 2026-09-30 | `obsidian-list-callouts` |
-| [Live Sidenotes](plugins/Uwqo-HTrenUfYqOKkWO7Eg9fvyCocOJU.json) | 1.0.3 | 2026-12-02 | `sidenotes` |
+| [Live Sidenotes](plugins/Uwqo-HTrenUfYqOKkWO7Eg9fvyCocOJU.json) | 1.1.0 | 2027-01-01 | `sidenotes` |
 | [Media Extended](plugins/bGvbzaPSd2CZLhgs1t3tuHPF7xVx1lSV.json) | 4.2.14 | 2026-12-20 | `media-extended` |
 | [Notebook Navigator](plugins/dE_FyJudUD9zQlatxyz4Cbn5JIm2Z6uX.json) | 3.6.2 | 2026-12-16 | `notebook-navigator` |
 | [Outliner](plugins/NGzKBb7g5v8bVBxA6YTqYoIGEMOLHO6G.json) | 2026.12.0 | 2026-12-29 | `obsidian-outliner` |
