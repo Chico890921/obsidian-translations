@@ -705,13 +705,13 @@
         "id": "Uwqo-HTrenUfYqOKkWO7Eg9fvyCocOJU",
         "plugin": "sidenotes",
         "language": "zh-tw",
-        "version": "1.0.3",
-        "supported_versions": "1.0.3",
+        "version": "1.1.0",
+        "supported_versions": "1.1.0",
         "title": "[zh-tw] Live Sidenotes",
         "description": "Live Sidenotes 繁體中文翻譯",
-        "hash": "5cbfdd295cbfdd295cbfdd295cbfdd29",
+        "hash": "5c6d63225c6d63225c6d63225c6d6322",
         "created_at": "2026-12-02T16:46:14.682Z",
-        "updated_at": "2026-12-02T16:46:14.682Z",
+        "updated_at": "2027-01-01T23:32:22.310Z",
         "type": "plugin"
     }
 ]
